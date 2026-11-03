@@ -1,0 +1,89 @@
+{
+  "task": "task1_binary",
+  "model": "M1",
+  "run": "clip_cosine_lr5e4_seed45",
+  "phase": "sealed_test_one_time",
+  "evaluated": "2026-10-28 22:06:24",
+  "test_path": "C:\\IDS_task1_binary\\phase2_gate2d_materialized_r2\\m1_test.npz",
+  "test_sha256": "9e7f9f59eb73175e12d14a3ebca23f7729e14527d42ff09f74c232e7d403b46b",
+  "test_rows": 12560,
+  "test_class_counts": {
+    "normal": 6810,
+    "malicious": 5750
+  },
+  "checkpoint": {
+    "file": "C:\\IDS_task1_binary\\ids_v2_framework\\runs\\task1_binary\\M1\\train_clip_cosine_lr5e4_seed45\\best.pt",
+    "epoch": 10,
+    "selected_by": "full-validation macro-F1",
+    "validation_metrics": {
+      "val_loss": 0.002614,
+      "tp": 5884,
+      "tn": 6726,
+      "fp": 11,
+      "fn": 20,
+      "accuracy": 0.997548,
+      "precision_malicious": 0.998134,
+      "recall_malicious": 0.996612,
+      "f1_malicious": 0.997373,
+      "precision_normal": 0.997035,
+      "recall_normal": 0.998367,
+      "f1_normal": 0.997701,
+      "macro_f1": 0.997537,
+      "fpr": 0.001633,
+      "pred_malicious_frac": 0.46634
+    }
+  },
+  "decision_rule": "argmax (no threshold tuning)",
+  "precision": "bf16_autocast eval",
+  "identity": {
+    "experiment_id": "m1_bf16_v2",
+    "task": "task1_binary",
+    "schema": 2,
+    "model": "M1",
+    "dataset": "NSL-KDD",
+    "input_shape": [
+      1,
+      12,
+      12
+    ],
+    "model_source_sha256": "b93039ea51e98324d27ed0b424cb839283e853eea662f0f2189d37d10a4a256a",
+    "train_sha256": "f16a9104805fbb25daa9793405d41712dc208a73886b6c06fcb130ea329d7c23",
+    "val_sha256": "9f059c0ae4c4cd103bbfe7f44b5384a13be90834ed658a0b32c4b300ad907565",
+    "precision": "bf16_autocast_fp32_params_fp32_loss",
+    "optimizer": "Adam(fused)",
+    "lr": 0.0005,
+    "betas": [
+      0.99,
+      0.9999
+    ],
+    "weight_decay": 0.0,
+    "clip": 1.0,
+    "batch": 64,
+    "seed": 45,
+    "loss": "focal gamma=2 alpha=None",
+    "lr_schedule": "warmup_cosine",
+    "warmup_batches": 1000,
+    "min_lr_frac": 0.05,
+    "epochs": 10,
+    "shuffle": "np.random.default_rng(SEED + epoch).permutation(N)",
+    "selection": "max full-val macro-F1, ties -> lower val loss; patience=3, min_delta=0.001"
+  },
+  "test_metrics": {
+    "tp": 5723,
+    "tn": 6805,
+    "fp": 5,
+    "fn": 27,
+    "accuracy": 0.997452,
+    "precision_malicious": 0.999127,
+    "recall_malicious": 0.995304,
+    "f1_malicious": 0.997212,
+    "precision_normal": 0.996048,
+    "recall_normal": 0.999266,
+    "f1_normal": 0.997654,
+    "macro_f1": 0.997433,
+    "fpr": 0.000734,
+    "pred_malicious_frac": 0.456051,
+    "test_loss": 0.001897,
+    "balanced_accuracy": 0.997285
+  }
+}

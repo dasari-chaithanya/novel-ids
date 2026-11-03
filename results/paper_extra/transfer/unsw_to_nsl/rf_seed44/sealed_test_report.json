@@ -1,0 +1,73 @@
+{
+ "task": 1,
+ "input": "M3 B1 (12 harmonised features)",
+ "algo": "rf",
+ "seed": 44,
+ "train_source": "unsw",
+ "target": "nsl",
+ "hyperparameters": {
+  "n_estimators": 100,
+  "max_features": "sqrt",
+  "min_samples_leaf": 1,
+  "max_samples_large": 0.25,
+  "n_jobs": 12
+ },
+ "train_rows": 2031909,
+ "train_identity": {
+  "data_sha256": "667c815b070b7f3f559c915b46ad531fbe94f3326eb45266366e7013deabe329",
+  "labels_sha256": "b733fa199c3f995d246853412138b21df3147b032c825111a78bd6317337f13d"
+ },
+ "test_sha256": "e35d99dd649bd7c40ac5194b93bc277ad1dd89cd922380055a45eabe48badb28",
+ "selection": "XGBoost early stopping on source-domain validation rows only",
+ "phase": "sealed_test_one_time",
+ "fit_seconds": 37.1,
+ "evaluated": "2026-10-31 21:40:48",
+ "validation_metrics_source": {
+  "tp": 29973,
+  "tn": 221238,
+  "fp": 803,
+  "fn": 1091,
+  "accuracy": 0.992517,
+  "precision_malicious": 0.973908,
+  "recall_malicious": 0.964879,
+  "f1_malicious": 0.969373,
+  "precision_normal": 0.995093,
+  "recall_normal": 0.996384,
+  "f1_normal": 0.995738,
+  "macro_f1": 0.982555,
+  "fpr": 0.003616,
+  "pred_malicious_frac": 0.121594
+ },
+ "test_in_domain": {
+  "tp": 30520,
+  "tn": 222240,
+  "fp": 847,
+  "fn": 1136,
+  "accuracy": 0.992216,
+  "precision_malicious": 0.972997,
+  "recall_malicious": 0.964114,
+  "f1_malicious": 0.968535,
+  "precision_normal": 0.994914,
+  "recall_normal": 0.996203,
+  "f1_normal": 0.995558,
+  "macro_f1": 0.982047,
+  "fpr": 0.003797,
+  "pred_malicious_frac": 0.123132
+ },
+ "test_cross_domain": {
+  "tp": 60,
+  "tn": 6254,
+  "fp": 556,
+  "fn": 5690,
+  "accuracy": 0.502707,
+  "precision_malicious": 0.097403,
+  "recall_malicious": 0.010435,
+  "f1_malicious": 0.01885,
+  "precision_normal": 0.52361,
+  "recall_normal": 0.918355,
+  "f1_normal": 0.666951,
+  "macro_f1": 0.342901,
+  "fpr": 0.081645,
+  "pred_malicious_frac": 0.049045
+ }
+}

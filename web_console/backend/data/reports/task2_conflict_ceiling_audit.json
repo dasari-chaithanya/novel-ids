@@ -1,0 +1,535 @@
+{
+  "note": "Task 2 conditions C1 + C2 (read-only; train/validation only, sealed tests not read).",
+  "sealed_tests_read": false,
+  "gate2d_raw_token_reference": {
+    "unsw_catconf_groups": 2346,
+    "unsw_catconf_rows": 40609,
+    "scope": "Gate 2D raw-token group keys, all UNSW rows (train+val+test) before preprocessing"
+  },
+  "models": {
+    "m1": {
+      "train": {
+        "X": {
+          "rows": 100758,
+          "unique_inputs": 100751,
+          "conflicting_groups": 0,
+          "rows_in_conflicting_groups": 0,
+          "groups_with_2_labels": 0,
+          "groups_with_3plus_labels": 0,
+          "top_label_patterns": {},
+          "accuracy_ceiling": 1.0,
+          "recall_ceiling_per_class": {
+            "Normal": 1.0,
+            "DoS/DDoS": 1.0,
+            "Recon": 1.0,
+            "Exploits": 1.0
+          },
+          "majority_vote_oracle": {
+            "tie_rule": "lowest class index",
+            "per_class": {
+              "Normal": {
+                "support": 53789,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "DoS/DDoS": {
+                "support": 36771,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "Recon": {
+                "support": 9354,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "Exploits": {
+                "support": 844,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1_over_supported_classes": 1.0
+          }
+        }
+      },
+      "val": {
+        "X": {
+          "rows": 12641,
+          "unique_inputs": 12640,
+          "conflicting_groups": 0,
+          "rows_in_conflicting_groups": 0,
+          "groups_with_2_labels": 0,
+          "groups_with_3plus_labels": 0,
+          "top_label_patterns": {},
+          "accuracy_ceiling": 1.0,
+          "recall_ceiling_per_class": {
+            "Normal": 1.0,
+            "DoS/DDoS": 1.0,
+            "Recon": 1.0,
+            "Exploits": 1.0
+          },
+          "majority_vote_oracle": {
+            "tie_rule": "lowest class index",
+            "per_class": {
+              "Normal": {
+                "support": 6737,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "DoS/DDoS": {
+                "support": 4605,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "Recon": {
+                "support": 1198,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "Exploits": {
+                "support": 101,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1_over_supported_classes": 1.0
+          }
+        }
+      }
+    },
+    "m2": {
+      "train": {
+        "X": {
+          "rows": 2031909,
+          "unique_inputs": 1635107,
+          "conflicting_groups": 1841,
+          "rows_in_conflicting_groups": 32433,
+          "groups_with_2_labels": 327,
+          "groups_with_3plus_labels": 1514,
+          "top_label_patterns": {
+            "DoS/DDoS + Recon + Exploits + Backdoors + Generic/Fuzzers": 1272,
+            "DoS/DDoS + Recon + Exploits + Generic/Fuzzers": 195,
+            "Exploits + Generic/Fuzzers": 87,
+            "Normal + Generic/Fuzzers": 84,
+            "DoS/DDoS + Exploits": 60,
+            "Recon + Exploits": 48,
+            "DoS/DDoS + Exploits + Generic/Fuzzers": 30,
+            "Recon + Generic/Fuzzers": 25
+          },
+          "accuracy_ceiling": 0.990893,
+          "recall_ceiling_per_class": {
+            "Normal": 1.0,
+            "DoS/DDoS": 0.5995,
+            "Recon": 0.7497,
+            "Exploits": 0.9285,
+            "Backdoors": 0.1544,
+            "Generic/Fuzzers": 0.9854
+          },
+          "majority_vote_oracle": {
+            "tie_rule": "lowest class index",
+            "per_class": {
+              "Normal": {
+                "support": 1773462,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "DoS/DDoS": {
+                "support": 13023,
+                "precision": 0.5023,
+                "recall": 0.5995,
+                "f1": 0.5466
+              },
+              "Recon": {
+                "support": 13318,
+                "precision": 0.9873,
+                "recall": 0.7488,
+                "f1": 0.8517
+              },
+              "Exploits": {
+                "support": 37008,
+                "precision": 0.7552,
+                "recall": 0.8797,
+                "f1": 0.8127
+              },
+              "Backdoors": {
+                "support": 1865,
+                "precision": 0.9964,
+                "recall": 0.1475,
+                "f1": 0.2569
+              },
+              "Generic/Fuzzers": {
+                "support": 193233,
+                "precision": 0.9999,
+                "recall": 0.9799,
+                "f1": 0.9898
+              }
+            },
+            "macro_f1_over_supported_classes": 0.743
+          }
+        }
+      },
+      "val": {
+        "X": {
+          "rows": 253105,
+          "unique_inputs": 204685,
+          "conflicting_groups": 222,
+          "rows_in_conflicting_groups": 3950,
+          "groups_with_2_labels": 34,
+          "groups_with_3plus_labels": 188,
+          "top_label_patterns": {
+            "DoS/DDoS + Recon + Exploits + Backdoors + Generic/Fuzzers": 155,
+            "DoS/DDoS + Recon + Exploits + Generic/Fuzzers": 29,
+            "Exploits + Generic/Fuzzers": 19,
+            "Recon + Exploits": 4,
+            "DoS/DDoS + Exploits": 4,
+            "DoS/DDoS + Generic/Fuzzers": 3,
+            "Normal + Generic/Fuzzers": 3,
+            "DoS/DDoS + Exploits + Generic/Fuzzers": 2
+          },
+          "accuracy_ceiling": 0.991174,
+          "recall_ceiling_per_class": {
+            "Normal": 1.0,
+            "DoS/DDoS": 0.5681,
+            "Recon": 0.7536,
+            "Exploits": 0.9299,
+            "Backdoors": 0.15,
+            "Generic/Fuzzers": 0.9849
+          },
+          "majority_vote_oracle": {
+            "tie_rule": "lowest class index",
+            "per_class": {
+              "Normal": {
+                "support": 222041,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "DoS/DDoS": {
+                "support": 1607,
+                "precision": 0.5223,
+                "recall": 0.5681,
+                "f1": 0.5443
+              },
+              "Recon": {
+                "support": 1644,
+                "precision": 0.9952,
+                "recall": 0.7536,
+                "f1": 0.8577
+              },
+              "Exploits": {
+                "support": 4582,
+                "precision": 0.7473,
+                "recall": 0.8959,
+                "f1": 0.8149
+              },
+              "Backdoors": {
+                "support": 220,
+                "precision": 1.0,
+                "recall": 0.15,
+                "f1": 0.2609
+              },
+              "Generic/Fuzzers": {
+                "support": 23011,
+                "precision": 0.9999,
+                "recall": 0.9795,
+                "f1": 0.9896
+              }
+            },
+            "macro_f1_over_supported_classes": 0.7446
+          }
+        }
+      }
+    },
+    "m3": {
+      "train": {
+        "X (B1 input)": {
+          "rows": 2132667,
+          "unique_inputs": 1074651,
+          "conflicting_groups": 1176,
+          "rows_in_conflicting_groups": 96528,
+          "groups_with_2_labels": 816,
+          "groups_with_3plus_labels": 360,
+          "top_label_patterns": {
+            "Normal + Generic/Fuzzers": 308,
+            "DoS/DDoS + Recon + Exploits + Backdoors + Generic/Fuzzers": 209,
+            "Exploits + Generic/Fuzzers": 174,
+            "Normal + Exploits": 73,
+            "DoS/DDoS + Exploits": 64,
+            "DoS/DDoS + Recon": 61,
+            "Normal + Exploits + Generic/Fuzzers": 57,
+            "Recon + Exploits": 46
+          },
+          "accuracy_ceiling": 0.987902,
+          "recall_ceiling_per_class": {
+            "Normal": 0.9996,
+            "DoS/DDoS": 0.7844,
+            "Recon": 0.7373,
+            "Exploits": 0.9933,
+            "Backdoors": 0.1544,
+            "Generic/Fuzzers": 0.9711
+          },
+          "majority_vote_oracle": {
+            "tie_rule": "lowest class index",
+            "per_class": {
+              "Normal": {
+                "support": 1827251,
+                "precision": 0.9981,
+                "recall": 0.9996,
+                "f1": 0.9989
+              },
+              "DoS/DDoS": {
+                "support": 49794,
+                "precision": 0.9197,
+                "recall": 0.7841,
+                "f1": 0.8465
+              },
+              "Recon": {
+                "support": 22672,
+                "precision": 0.9853,
+                "recall": 0.7364,
+                "f1": 0.8428
+              },
+              "Exploits": {
+                "support": 37852,
+                "precision": 0.6719,
+                "recall": 0.9852,
+                "f1": 0.799
+              },
+              "Backdoors": {
+                "support": 1865,
+                "precision": 0.9964,
+                "recall": 0.1475,
+                "f1": 0.2569
+              },
+              "Generic/Fuzzers": {
+                "support": 193233,
+                "precision": 0.9976,
+                "recall": 0.9677,
+                "f1": 0.9824
+              }
+            },
+            "macro_f1_over_supported_classes": 0.7877
+          }
+        },
+        "X+M (B2 input)": {
+          "rows": 2132667,
+          "unique_inputs": 1074651,
+          "conflicting_groups": 1176,
+          "rows_in_conflicting_groups": 96528,
+          "groups_with_2_labels": 816,
+          "groups_with_3plus_labels": 360,
+          "top_label_patterns": {
+            "Normal + Generic/Fuzzers": 308,
+            "DoS/DDoS + Recon + Exploits + Backdoors + Generic/Fuzzers": 209,
+            "Exploits + Generic/Fuzzers": 174,
+            "Normal + Exploits": 73,
+            "DoS/DDoS + Exploits": 64,
+            "DoS/DDoS + Recon": 61,
+            "Normal + Exploits + Generic/Fuzzers": 57,
+            "Recon + Exploits": 46
+          },
+          "accuracy_ceiling": 0.987902,
+          "recall_ceiling_per_class": {
+            "Normal": 0.9996,
+            "DoS/DDoS": 0.7844,
+            "Recon": 0.7373,
+            "Exploits": 0.9933,
+            "Backdoors": 0.1544,
+            "Generic/Fuzzers": 0.9711
+          },
+          "majority_vote_oracle": {
+            "tie_rule": "lowest class index",
+            "per_class": {
+              "Normal": {
+                "support": 1827251,
+                "precision": 0.9981,
+                "recall": 0.9996,
+                "f1": 0.9989
+              },
+              "DoS/DDoS": {
+                "support": 49794,
+                "precision": 0.9197,
+                "recall": 0.7841,
+                "f1": 0.8465
+              },
+              "Recon": {
+                "support": 22672,
+                "precision": 0.9853,
+                "recall": 0.7364,
+                "f1": 0.8428
+              },
+              "Exploits": {
+                "support": 37852,
+                "precision": 0.6719,
+                "recall": 0.9852,
+                "f1": 0.799
+              },
+              "Backdoors": {
+                "support": 1865,
+                "precision": 0.9964,
+                "recall": 0.1475,
+                "f1": 0.2569
+              },
+              "Generic/Fuzzers": {
+                "support": 193233,
+                "precision": 0.9976,
+                "recall": 0.9677,
+                "f1": 0.9824
+              }
+            },
+            "macro_f1_over_supported_classes": 0.7877
+          }
+        }
+      },
+      "val": {
+        "X (B1 input)": {
+          "rows": 265746,
+          "unique_inputs": 156339,
+          "conflicting_groups": 170,
+          "rows_in_conflicting_groups": 8827,
+          "groups_with_2_labels": 113,
+          "groups_with_3plus_labels": 57,
+          "top_label_patterns": {
+            "DoS/DDoS + Recon + Exploits + Backdoors + Generic/Fuzzers": 44,
+            "Normal + Generic/Fuzzers": 43,
+            "DoS/DDoS + Recon": 29,
+            "Exploits + Generic/Fuzzers": 20,
+            "Normal + DoS/DDoS + Recon": 4,
+            "DoS/DDoS + Generic/Fuzzers": 4,
+            "Recon + Exploits": 4,
+            "DoS/DDoS + Exploits": 4
+          },
+          "accuracy_ceiling": 0.988557,
+          "recall_ceiling_per_class": {
+            "Normal": 0.9996,
+            "DoS/DDoS": 0.7888,
+            "Recon": 0.7442,
+            "Exploits": 0.9972,
+            "Backdoors": 0.15,
+            "Generic/Fuzzers": 0.9738
+          },
+          "majority_vote_oracle": {
+            "tie_rule": "lowest class index",
+            "per_class": {
+              "Normal": {
+                "support": 228778,
+                "precision": 0.9985,
+                "recall": 0.9996,
+                "f1": 0.9991
+              },
+              "DoS/DDoS": {
+                "support": 6212,
+                "precision": 0.9261,
+                "recall": 0.7886,
+                "f1": 0.8519
+              },
+              "Recon": {
+                "support": 2842,
+                "precision": 0.9911,
+                "recall": 0.7438,
+                "f1": 0.8498
+              },
+              "Exploits": {
+                "support": 4683,
+                "precision": 0.6763,
+                "recall": 0.9921,
+                "f1": 0.8043
+              },
+              "Backdoors": {
+                "support": 220,
+                "precision": 1.0,
+                "recall": 0.15,
+                "f1": 0.2609
+              },
+              "Generic/Fuzzers": {
+                "support": 23011,
+                "precision": 0.9973,
+                "recall": 0.9701,
+                "f1": 0.9835
+              }
+            },
+            "macro_f1_over_supported_classes": 0.7916
+          }
+        },
+        "X+M (B2 input)": {
+          "rows": 265746,
+          "unique_inputs": 156339,
+          "conflicting_groups": 170,
+          "rows_in_conflicting_groups": 8827,
+          "groups_with_2_labels": 113,
+          "groups_with_3plus_labels": 57,
+          "top_label_patterns": {
+            "DoS/DDoS + Recon + Exploits + Backdoors + Generic/Fuzzers": 44,
+            "Normal + Generic/Fuzzers": 43,
+            "DoS/DDoS + Recon": 29,
+            "Exploits + Generic/Fuzzers": 20,
+            "Normal + DoS/DDoS + Recon": 4,
+            "DoS/DDoS + Generic/Fuzzers": 4,
+            "Recon + Exploits": 4,
+            "DoS/DDoS + Exploits": 4
+          },
+          "accuracy_ceiling": 0.988557,
+          "recall_ceiling_per_class": {
+            "Normal": 0.9996,
+            "DoS/DDoS": 0.7888,
+            "Recon": 0.7442,
+            "Exploits": 0.9972,
+            "Backdoors": 0.15,
+            "Generic/Fuzzers": 0.9738
+          },
+          "majority_vote_oracle": {
+            "tie_rule": "lowest class index",
+            "per_class": {
+              "Normal": {
+                "support": 228778,
+                "precision": 0.9985,
+                "recall": 0.9996,
+                "f1": 0.9991
+              },
+              "DoS/DDoS": {
+                "support": 6212,
+                "precision": 0.9261,
+                "recall": 0.7886,
+                "f1": 0.8519
+              },
+              "Recon": {
+                "support": 2842,
+                "precision": 0.9911,
+                "recall": 0.7438,
+                "f1": 0.8498
+              },
+              "Exploits": {
+                "support": 4683,
+                "precision": 0.6763,
+                "recall": 0.9921,
+                "f1": 0.8043
+              },
+              "Backdoors": {
+                "support": 220,
+                "precision": 1.0,
+                "recall": 0.15,
+                "f1": 0.2609
+              },
+              "Generic/Fuzzers": {
+                "support": 23011,
+                "precision": 0.9973,
+                "recall": 0.9701,
+                "f1": 0.9835
+              }
+            },
+            "macro_f1_over_supported_classes": 0.7916
+          }
+        }
+      }
+    }
+  }
+}

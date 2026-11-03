@@ -1,0 +1,139 @@
+{
+ "python": "3.10.11",
+ "platform": "Windows-10-10.0.26300-SP0",
+ "partitions": {
+  "M1_train": {
+   "rows": 100758,
+   "cells": 144,
+   "data_sha256": "f16a9104805fbb25daa9793405d41712dc208a73886b6c06fcb130ea329d7c23",
+   "labels_sha256": "593c312fe4b50caa2427ebbe620f13e5bad7cea1af741da67d458a5981cfc371",
+   "class_counts": {
+    "Normal": 53789,
+    "DoS/DDoS": 36771,
+    "Recon": 9354,
+    "Exploits": 844
+   }
+  },
+  "M1_val": {
+   "rows": 12641,
+   "cells": 144,
+   "data_sha256": "9f059c0ae4c4cd103bbfe7f44b5384a13be90834ed658a0b32c4b300ad907565",
+   "labels_sha256": "71eb8e36c1278ab56501ef4f4814fd987a668ec53b0f8dd8f7ff7df38247d063",
+   "class_counts": {
+    "Normal": 6737,
+    "DoS/DDoS": 4605,
+    "Recon": 1198,
+    "Exploits": 101
+   }
+  },
+  "M2_train": {
+   "rows": 2031909,
+   "cells": 225,
+   "data_sha256": "8b0b71bb72aff1d30f6b1c1d8a0fb2c2070ce5718766be454b8e6218b7b74445",
+   "labels_sha256": "2b8fe83fc5718e70a91f207027313e616a2309f5b9ddf35706f54b03ec9846c5",
+   "class_counts": {
+    "Normal": 1773462,
+    "DoS/DDoS": 13023,
+    "Recon": 13318,
+    "Exploits": 37008,
+    "Backdoors": 1865,
+    "Generic/Fuzzers": 193233
+   }
+  },
+  "M2_val": {
+   "rows": 253105,
+   "cells": 225,
+   "data_sha256": "2f9a84d258d1633d7ac3a2fa8c0952f15067408977927ac16c9acd7fae9209ee",
+   "labels_sha256": "6b18b7a613bf055e1be97cec9b54973ed44b0defe4466b1bb56da2da510f7ee5",
+   "class_counts": {
+    "Normal": 222041,
+    "DoS/DDoS": 1607,
+    "Recon": 1644,
+    "Exploits": 4582,
+    "Backdoors": 220,
+    "Generic/Fuzzers": 23011
+   }
+  },
+  "M3_train": {
+   "rows": 2132667,
+   "cells": 12,
+   "data_sha256": "667c815b070b7f3f559c915b46ad531fbe94f3326eb45266366e7013deabe329",
+   "labels_sha256": "b733fa199c3f995d246853412138b21df3147b032c825111a78bd6317337f13d",
+   "class_counts": {
+    "Normal": 1827251,
+    "DoS/DDoS": 49794,
+    "Recon": 22672,
+    "Exploits": 37852,
+    "Backdoors": 1865,
+    "Generic/Fuzzers": 193233
+   }
+  },
+  "M3_val": {
+   "rows": 265746,
+   "cells": 12,
+   "data_sha256": "2acf0130dc7abca85dbe20d9c30b24ece3a75b1b86de4f29e81e88d0696cc65b",
+   "labels_sha256": "287a3bb80103d3e16c888c56352e5b559052d185ed163b518ce6cace5fe7756a",
+   "class_counts": {
+    "Normal": 228778,
+    "DoS/DDoS": 6212,
+    "Recon": 2842,
+    "Exploits": 4683,
+    "Backdoors": 220,
+    "Generic/Fuzzers": 23011
+   }
+  }
+ },
+ "checks": [
+  {
+   "check": "M3 train row_ids == M1 train + M2 train",
+   "pass": true
+  },
+  {
+   "check": "M3 val row_ids == M1 val + M2 val",
+   "pass": true
+  },
+  {
+   "check": "sealed test m1_test.npz SHA-256 matches manifest",
+   "pass": true,
+   "sha256": "9e7f9f59eb73175e12d14a3ebca23f7729e14527d42ff09f74c232e7d403b46b"
+  },
+  {
+   "check": "sealed test m2_test.npz SHA-256 matches manifest",
+   "pass": true,
+   "sha256": "80e4aef027b0989eab401a5b4f88e54f14e9da50168db1e14d295f1c31896711"
+  },
+  {
+   "check": "sealed test m3_test.npz SHA-256 matches manifest",
+   "pass": true,
+   "sha256": "e35d99dd649bd7c40ac5194b93bc277ad1dd89cd922380055a45eabe48badb28"
+  },
+  {
+   "check": "KDDTest+ every label maps to the V2 taxonomy",
+   "pass": true
+  },
+  {
+   "check": "M1 IDS-MTran checkpoints for seeds 42-46, both tasks",
+   "pass": true,
+   "missing": []
+  },
+  {
+   "check": "seed-42 tree baselines present",
+   "pass": true,
+   "missing": []
+  }
+ ],
+ "libraries": {
+  "numpy": "1.26.4",
+  "sklearn": "1.4.2",
+  "xgboost": "3.2.0"
+ },
+ "kddtest": {
+  "path": "D:\\AI_projects\\cyber\\IDS\\cross_dataset\\data\\raw\\NSL-KDD\\KDDTest+.txt",
+  "sha256": "fa46b0935342616aa83b7c2578db355b6a7aaabbc492248172c7a1e8b7ab8f84",
+  "rows": 22544,
+  "unmapped_labels": 0,
+  "encoder": "D:\\AI_projects\\cyber\\IDS\\ids-mtran-web\\backend\\app\\gate2d.py",
+  "encoder_parity": "PASS"
+ },
+ "all_pass": true
+}

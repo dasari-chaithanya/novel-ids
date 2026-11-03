@@ -1,0 +1,360 @@
+{
+ "task": 2,
+ "model": "M3",
+ "algo": "rf",
+ "name": "Random forest",
+ "seed": 42,
+ "hyperparameters": {
+  "n_estimators": 100,
+  "max_features": "sqrt",
+  "min_samples_leaf": 1,
+  "max_samples_large": 0.25,
+  "n_jobs": 12
+ },
+ "input": "flattened Gate 2D tensor (12 harmonised features, B1)",
+ "sampling": "natural prevalence",
+ "n_classes": 6,
+ "train_rows": 2132667,
+ "train_identity": {
+  "data_sha256": "667c815b070b7f3f559c915b46ad531fbe94f3326eb45266366e7013deabe329",
+  "labels_sha256": "b733fa199c3f995d246853412138b21df3147b032c825111a78bd6317337f13d"
+ },
+ "val_identity": {
+  "data_sha256": "2acf0130dc7abca85dbe20d9c30b24ece3a75b1b86de4f29e81e88d0696cc65b",
+  "labels_sha256": "287a3bb80103d3e16c888c56352e5b559052d185ed163b518ce6cace5fe7756a"
+ },
+ "fit_seconds": 31.3,
+ "val_predict_rows_per_s": 675957,
+ "best_iteration": null,
+ "validation_metrics": {
+  "accuracy": 0.979672,
+  "macro_f1": 0.737953,
+  "weighted_f1": 0.979731,
+  "supported_classes": 6,
+  "per_class": {
+   "Normal": {
+    "support": 228778,
+    "predicted": 229513,
+    "precision": 0.993878,
+    "recall": 0.997071,
+    "f1": 0.995472
+   },
+   "DoS/DDoS": {
+    "support": 6212,
+    "predicted": 5055,
+    "precision": 0.911771,
+    "recall": 0.741951,
+    "f1": 0.818141
+   },
+   "Recon": {
+    "support": 2842,
+    "predicted": 2041,
+    "precision": 0.947085,
+    "recall": 0.680155,
+    "f1": 0.791726
+   },
+   "Exploits": {
+    "support": 4683,
+    "predicted": 6885,
+    "precision": 0.60581,
+    "recall": 0.890668,
+    "f1": 0.721127
+   },
+   "Backdoors": {
+    "support": 220,
+    "predicted": 19,
+    "precision": 0.947368,
+    "recall": 0.081818,
+    "f1": 0.150628
+   },
+   "Generic/Fuzzers": {
+    "support": 23011,
+    "predicted": 22233,
+    "precision": 0.967256,
+    "recall": 0.934553,
+    "f1": 0.950623
+   }
+  },
+  "confusion_matrix": [
+   [
+    228108,
+    24,
+    13,
+    94,
+    1,
+    538
+   ],
+   [
+    172,
+    4609,
+    15,
+    1379,
+    0,
+    37
+   ],
+   [
+    85,
+    327,
+    1933,
+    490,
+    0,
+    7
+   ],
+   [
+    227,
+    70,
+    71,
+    4171,
+    0,
+    144
+   ],
+   [
+    6,
+    4,
+    2,
+    188,
+    18,
+    2
+   ],
+   [
+    915,
+    21,
+    7,
+    563,
+    0,
+    21505
+   ]
+  ],
+  "attack_vs_normal": {
+   "precision": 0.981509,
+   "recall": 0.961994,
+   "fpr": 0.002929,
+   "tp": 35563,
+   "fp": 670,
+   "fn": 1405,
+   "tn": 228108
+  },
+  "nsl": {
+   "rows": 12641,
+   "accuracy": 0.961158,
+   "macro_f1": 0.934124,
+   "weighted_f1": 0.95953,
+   "supported_classes": 4,
+   "per_class": {
+    "Normal": {
+     "support": 6737,
+     "predicted": 6845,
+     "precision": 0.980131,
+     "recall": 0.995844,
+     "f1": 0.987925
+    },
+    "DoS/DDoS": {
+     "support": 4605,
+     "predicted": 4823,
+     "precision": 0.92909,
+     "recall": 0.973073,
+     "f1": 0.950573
+    },
+    "Recon": {
+     "support": 1198,
+     "predicted": 879,
+     "precision": 0.98521,
+     "recall": 0.722871,
+     "f1": 0.833895
+    },
+    "Exploits": {
+     "support": 101,
+     "predicted": 94,
+     "precision": 1.0,
+     "recall": 0.930693,
+     "f1": 0.964103
+    },
+    "Backdoors": {
+     "support": 0,
+     "predicted": 0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "note": "N/A (no support)"
+    },
+    "Generic/Fuzzers": {
+     "support": 0,
+     "predicted": 0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "note": "N/A (no support)"
+    }
+   },
+   "confusion_matrix": [
+    [
+     6709,
+     24,
+     4,
+     0,
+     0,
+     0
+    ],
+    [
+     115,
+     4481,
+     9,
+     0,
+     0,
+     0
+    ],
+    [
+     14,
+     318,
+     866,
+     0,
+     0,
+     0
+    ],
+    [
+     7,
+     0,
+     0,
+     94,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "attack_vs_normal": {
+    "precision": 0.995169,
+    "recall": 0.976965,
+    "fpr": 0.004156,
+    "tp": 5768,
+    "fp": 28,
+    "fn": 136,
+    "tn": 6709
+   }
+  },
+  "unsw": {
+   "rows": 253105,
+   "accuracy": 0.980597,
+   "macro_f1": 0.618939,
+   "weighted_f1": 0.978858,
+   "supported_classes": 6,
+   "per_class": {
+    "Normal": {
+     "support": 222041,
+     "predicted": 222668,
+     "precision": 0.994301,
+     "recall": 0.997109,
+     "f1": 0.995703
+    },
+    "DoS/DDoS": {
+     "support": 1607,
+     "predicted": 232,
+     "precision": 0.551724,
+     "recall": 0.079652,
+     "f1": 0.139206
+    },
+    "Recon": {
+     "support": 1644,
+     "predicted": 1162,
+     "precision": 0.918244,
+     "recall": 0.649027,
+     "f1": 0.760513
+    },
+    "Exploits": {
+     "support": 4582,
+     "predicted": 6791,
+     "precision": 0.600353,
+     "recall": 0.889786,
+     "f1": 0.716961
+    },
+    "Backdoors": {
+     "support": 220,
+     "predicted": 19,
+     "precision": 0.947368,
+     "recall": 0.081818,
+     "f1": 0.150628
+    },
+    "Generic/Fuzzers": {
+     "support": 23011,
+     "predicted": 22233,
+     "precision": 0.967256,
+     "recall": 0.934553,
+     "f1": 0.950623
+    }
+   },
+   "confusion_matrix": [
+    [
+     221399,
+     0,
+     9,
+     94,
+     1,
+     538
+    ],
+    [
+     57,
+     128,
+     6,
+     1379,
+     0,
+     37
+    ],
+    [
+     71,
+     9,
+     1067,
+     490,
+     0,
+     7
+    ],
+    [
+     220,
+     70,
+     71,
+     4077,
+     0,
+     144
+    ],
+    [
+     6,
+     4,
+     2,
+     188,
+     18,
+     2
+    ],
+    [
+     915,
+     21,
+     7,
+     563,
+     0,
+     21505
+    ]
+   ],
+   "attack_vs_normal": {
+    "precision": 0.978907,
+    "recall": 0.959149,
+    "fpr": 0.002891,
+    "tp": 29795,
+    "fp": 642,
+    "fn": 1269,
+    "tn": 221399
+   }
+  }
+ }
+}

@@ -1,0 +1,100 @@
+2026-10-31 21:23:50  KDDBREAK: KDDTest+ recall on attack types seen vs unseen in KDDTrain+
+2026-10-31 21:24:01    task1 full          detect seen 0.784  unseen 0.428  false alarm 0.056
+2026-10-31 21:24:01    task2 full          detect seen 0.794  unseen 0.446  false alarm 0.078
+2026-10-31 21:24:01    task1 mlp           detect seen 0.786  unseen 0.434  false alarm 0.074
+2026-10-31 21:24:02    task2 mlp           detect seen 0.777  unseen 0.279  false alarm 0.053
+2026-10-31 21:24:02    task1 cnn           detect seen 0.797  unseen 0.437  false alarm 0.073
+2026-10-31 21:24:02    task2 cnn           detect seen 0.777  unseen 0.349  false alarm 0.037
+2026-10-31 21:24:02    task1 lstm_rows     detect seen 0.770  unseen 0.268  false alarm 0.076
+2026-10-31 21:24:02    task2 lstm_rows     detect seen 0.759  unseen 0.335  false alarm 0.079
+2026-10-31 21:24:02    task1 transformer   detect seen 0.801  unseen 0.451  false alarm 0.078
+2026-10-31 21:24:03    task2 transformer   detect seen 0.787  unseen 0.301  false alarm 0.069
+2026-10-31 21:24:03    task1 no_cfe        detect seen 0.789  unseen 0.456  false alarm 0.068
+2026-10-31 21:24:03    task2 no_cfe        detect seen 0.773  unseen 0.450  false alarm 0.060
+2026-10-31 21:24:03    task1 no_pwp        detect seen 0.769  unseen 0.377  false alarm 0.056
+2026-10-31 21:24:03    task2 no_pwp        detect seen 0.780  unseen 0.340  false alarm 0.066
+2026-10-31 21:24:03    task1 single_branch detect seen 0.776  unseen 0.399  false alarm 0.057
+2026-10-31 21:24:03    task2 single_branch detect seen 0.769  unseen 0.362  false alarm 0.066
+2026-10-31 21:24:07    task1 xgb           detect seen 0.774  unseen 0.395  false alarm 0.028
+2026-10-31 21:24:09    task2 xgb           detect seen 0.771  unseen 0.347  false alarm 0.028
+2026-10-31 21:24:11    task1 rf            detect seen 0.768  unseen 0.267  false alarm 0.027
+2026-10-31 21:24:13    task2 rf            detect seen 0.763  unseen 0.204  false alarm 0.026
+2026-10-31 21:24:13  kddbreak finished in 23s
+2026-10-31 21:24:19  MCNEMAR: IDS-MTran vs CNN / MLP / XGBoost, same rows, exact test per seed
+2026-10-31 21:24:39    task1 seed 42: internal_test|cnn p=1 (7/7)  internal_test|mlp p=1 (5/5)  internal_test|xgb p=3.81e-06 (0/19)  kddtest|cnn p=1.39e-08 (361/531)  kddtest|mlp p=1.79e-35 (167/477)  kddtest|xgb p=8.63e-28 (435/820)
+2026-10-31 21:24:41    task1 seed 43: internal_test|cnn p=1 (9/10)  internal_test|mlp p=0.481 (11/7)  internal_test|xgb p=7.63e-06 (0/18)  kddtest|cnn p=6.81e-13 (1078/769)  kddtest|mlp p=1.96e-27 (933/521)  kddtest|xgb p=3.83e-18 (654/376)
+2026-10-31 21:24:43    task1 seed 44: internal_test|cnn p=1 (13/12)  internal_test|mlp p=0.424 (10/15)  internal_test|xgb p=1.55e-06 (1/24)  kddtest|cnn p=2.03e-19 (1000/636)  kddtest|mlp p=3.27e-38 (852/399)  kddtest|xgb p=0.0769 (796/726)
+2026-10-31 21:24:46    task1 seed 45: internal_test|cnn p=0.189 (7/14)  internal_test|mlp p=0.0614 (9/20)  internal_test|xgb p=1.86e-09 (0/30)  kddtest|cnn p=4.57e-05 (474/609)  kddtest|mlp p=1.03e-43 (235/638)  kddtest|xgb p=2.56e-24 (472/839)
+2026-10-31 21:24:48    task1 seed 46: internal_test|cnn p=0.405 (9/14)  internal_test|mlp p=0.248 (17/10)  internal_test|xgb p=2.38e-07 (0/23)  kddtest|cnn p=6.04e-15 (598/900)  kddtest|mlp p=4.13e-56 (751/259)  kddtest|xgb p=4.1e-07 (386/257)
+2026-10-31 21:24:50    task2 seed 42: internal_test|cnn p=0.134 (7/15)  internal_test|mlp p=0.0652 (24/12)  internal_test|xgb p=4.77e-07 (0/22)  kddtest|cnn p=2.3e-20 (653/1032)  kddtest|mlp p=1.8e-08 (914/688)  kddtest|xgb p=0.522 (775/749)
+2026-10-31 21:24:52    task2 seed 43: internal_test|cnn p=1.49e-08 (0/27)  internal_test|mlp p=0.0576 (11/23)  internal_test|xgb p=2.91e-11 (0/36)  kddtest|cnn p=3e-17 (616/950)  kddtest|mlp p=0.00621 (705/605)  kddtest|xgb p=9.15e-23 (384/707)
+2026-10-31 21:24:54    task2 seed 44: internal_test|cnn p=0.109 (2/8)  internal_test|mlp p=0.503 (12/8)  internal_test|xgb p=7.63e-06 (0/18)  kddtest|cnn p=0.842 (1023/1013)  kddtest|mlp p=0.00293 (1006/876)  kddtest|xgb p=0.000511 (585/711)
+2026-10-31 21:24:57    task2 seed 45: internal_test|cnn p=8.43e-06 (3/27)  internal_test|mlp p=0.522 (17/22)  internal_test|xgb p=5.82e-11 (0/35)  kddtest|cnn p=3.03e-122 (1092/258)  kddtest|mlp p=5.28e-52 (1155/537)  kddtest|xgb p=1.57e-06 (803/621)
+2026-10-31 21:24:59    task2 seed 46: internal_test|cnn p=0.00132 (7/26)  internal_test|mlp p=0.337 (16/23)  internal_test|xgb p=2.1e-09 (1/34)  kddtest|cnn p=1.03e-18 (474/787)  kddtest|mlp p=1.16e-50 (996/436)  kddtest|xgb p=6.52e-09 (623/846)
+2026-10-31 21:24:59  mcnemar finished in 40s
+2026-10-31 21:25:08  EFFICIENCY: params, FLOPs, throughput, latency (M1 models on KDDTest+ rows)
+2026-10-31 21:27:05    full           317,986 params     6.16 MFLOPs  GPU     7,493/s  CPU      255/s  lat CPU 8.568 ms GPU 7.263 ms
+2026-10-31 21:27:06    mlp             70,274 params     0.14 MFLOPs  GPU 1,220,065/s  CPU  935,587/s  lat CPU 0.281 ms GPU 0.35 ms
+2026-10-31 21:27:08    cnn             56,194 params     8.05 MFLOPs  GPU   201,133/s  CPU   20,766/s  lat CPU 0.684 ms GPU 0.89 ms
+2026-10-31 21:27:09    lstm_rows       53,378 params     1.25 MFLOPs  GPU   722,886/s  CPU   94,852/s  lat CPU 0.542 ms GPU 0.897 ms
+2026-10-31 21:27:44    transformer    100,226 params     0.02 MFLOPs  GPU    25,575/s  CPU      776/s  lat CPU 3.65 ms GPU 2.356 ms
+2026-10-31 21:29:59    no_cfe         305,506 params     2.62 MFLOPs  GPU     7,960/s  CPU      201/s  lat CPU 12.562 ms GPU 17.165 ms
+2026-10-31 21:32:04    no_pwp         317,986 params     6.16 MFLOPs  GPU     7,651/s  CPU      221/s  lat CPU 13.99 ms GPU 6.984 ms
+2026-10-31 21:32:27    single_branch  115,074 params     0.67 MFLOPs  GPU    24,301/s  CPU    1,375/s  lat CPU 3.796 ms GPU 2.506 ms
+2026-10-31 21:32:28    xgb           CPU  907,693/s  lat CPU 0.499 ms  fit 2.3 s
+2026-10-31 21:32:33    rf            CPU  352,949/s  lat CPU 32.072 ms  fit 2.5 s
+2026-10-31 21:32:33    lr            CPU 1,747,705/s  lat CPU 0.06 ms  fit 1.1 s
+2026-10-31 21:32:33  efficiency finished in 444s
+2026-10-31 21:32:57  EFFICIENCY: params, FLOPs, throughput, latency (M1 models on KDDTest+ rows)
+2026-10-31 21:34:09  TRANSFER: Task 1 on the 12 shared features (M3 B1 input), single-source training
+2026-10-31 21:34:17    nsl->unsw xgb seed 42: in-domain 0.984893  cross 0.530354  fit 1s
+2026-10-31 21:34:18    nsl->unsw xgb seed 43: in-domain 0.984973  cross 0.481723  fit 1s
+2026-10-31 21:34:20    nsl->unsw xgb seed 44: in-domain 0.984973  cross 0.490599  fit 1s
+2026-10-31 21:34:22    nsl->unsw xgb seed 45: in-domain 0.984973  cross 0.551978  fit 2s
+2026-10-31 21:34:24    nsl->unsw xgb seed 46: in-domain 0.984973  cross 0.468398  fit 2s
+2026-10-31 21:34:26    nsl->unsw rf seed 42: in-domain 0.984893  cross 0.48573  fit 1s
+2026-10-31 21:34:26    full           317,986 params   122.94 MFLOPs  GPU     7,492/s  CPU      363/s  lat CPU 13.782 ms GPU 20.975 ms
+2026-10-31 21:34:27    nsl->unsw rf seed 43: in-domain 0.984812  cross 0.462715  fit 1s
+2026-10-31 21:34:28    mlp             70,274 params     0.14 MFLOPs  GPU   380,425/s  CPU  228,371/s  lat CPU 0.521 ms GPU 1.298 ms
+2026-10-31 21:34:29    nsl->unsw rf seed 44: in-domain 0.984893  cross 0.47445  fit 1s
+2026-10-31 21:34:31    nsl->unsw rf seed 45: in-domain 0.984893  cross 0.475265  fit 2s
+2026-10-31 21:34:33    nsl->unsw rf seed 46: in-domain 0.984893  cross 0.466169  fit 2s
+2026-10-31 21:34:36    cnn             56,194 params     8.05 MFLOPs  GPU   188,188/s  CPU    3,954/s  lat CPU 1.057 ms GPU 2.892 ms
+2026-10-31 21:34:38    lstm_rows       53,378 params     1.25 MFLOPs  GPU   257,721/s  CPU   27,129/s  lat CPU 1.37 ms GPU 2.978 ms
+2026-10-31 21:34:45    unsw->nsl xgb seed 42: in-domain 0.98172  cross 0.333564  fit 12s
+2026-10-31 21:34:54    unsw->nsl xgb seed 43: in-domain 0.981571  cross 0.330376  fit 8s
+2026-10-31 21:35:02    unsw->nsl xgb seed 44: in-domain 0.981607  cross 0.346613  fit 8s
+2026-10-31 21:35:20    unsw->nsl xgb seed 45: in-domain 0.981712  cross 0.322936  fit 17s
+2026-10-31 21:35:29    transformer    100,226 params    38.95 MFLOPs  GPU     8,665/s  CPU      603/s  lat CPU 4.49 ms GPU 4.357 ms
+2026-10-31 21:35:44    unsw->nsl xgb seed 46: in-domain 0.98142  cross 0.331194  fit 23s
+2026-10-31 21:38:21    unsw->nsl rf seed 42: in-domain 0.981918  cross 0.376552  fit 155s
+2026-10-31 21:40:10    unsw->nsl rf seed 43: in-domain 0.982216  cross 0.362501  fit 108s
+2026-10-31 21:40:48    unsw->nsl rf seed 44: in-domain 0.982047  cross 0.342901  fit 37s
+2026-10-31 21:40:52    no_cfe         305,506 params   119.40 MFLOPs  GPU     3,449/s  CPU       83/s  lat CPU 21.535 ms GPU 27.512 ms
+2026-10-31 21:41:21    unsw->nsl rf seed 45: in-domain 0.982044  cross 0.454518  fit 32s
+2026-10-31 21:42:03    unsw->nsl rf seed 46: in-domain 0.982051  cross 0.367374  fit 40s
+2026-10-31 21:42:03  transfer finished in 474s
+2026-10-31 21:43:40    no_pwp         317,986 params   122.94 MFLOPs  GPU     7,464/s  CPU      164/s  lat CPU 13.108 ms GPU 16.729 ms
+2026-10-31 21:44:24    single_branch  115,074 params    39.60 MFLOPs  GPU    23,959/s  CPU      612/s  lat CPU 2.918 ms GPU 3.148 ms
+2026-10-31 21:44:25    xgb           CPU  234,772/s  lat CPU 0.895 ms  fit 2.3 s
+2026-10-31 21:44:31    rf            CPU  214,721/s  lat CPU 34.708 ms  fit 2.5 s
+2026-10-31 21:44:31    lr            CPU 1,383,713/s  lat CPU 0.09 ms  fit 1.1 s
+2026-10-31 21:44:31  efficiency finished in 694s
+2026-10-31 21:45:17  BALANCED: Task 2 XGBoost, class-balanced sample weights n / (K * n_k), M3 then M2
+2026-10-31 21:47:37    M3 seed 42: balanced test macro-F1 0.705632  (natural 0.737102)  fit 127s
+2026-10-31 21:49:18    M3 seed 43: balanced test macro-F1 0.705584  (natural 0.738324)  fit 98s
+2026-10-31 21:51:08    M3 seed 44: balanced test macro-F1 0.705448  (natural 0.736541)  fit 106s
+2026-10-31 21:53:25    M3 seed 45: balanced test macro-F1 0.707041  (natural 0.740015)  fit 133s
+2026-10-31 21:55:21    M3 seed 46: balanced test macro-F1 0.705711  (natural 0.737775)  fit 112s
+2026-10-31 22:04:18    M2 seed 42: balanced test macro-F1 0.662085  (natural 0.678832)  fit 507s
+2026-10-31 22:13:39    M2 seed 43: balanced test macro-F1 0.662903  (natural 0.676572)  fit 540s
+2026-10-31 22:22:55    M2 seed 44: balanced test macro-F1 0.662753  (natural 0.677021)  fit 535s
+2026-10-31 22:31:36    M2 seed 45: balanced test macro-F1 0.662505  (natural 0.676773)  fit 502s
+2026-10-31 22:40:15    M2 seed 46: balanced test macro-F1 0.66537  (natural 0.680129)  fit 498s
+2026-10-31 22:40:15  balanced finished in 3298s
+2026-10-31 22:40:40  REPORT
+2026-10-31 22:40:44    wrote CSVs + extra_audit.md
+2026-10-31 22:40:44  report finished in 3s
+2026-10-31 22:40:57  REPORT
+2026-10-31 22:40:59    wrote CSVs + extra_audit.md
+2026-10-31 22:40:59  report finished in 2s

@@ -1,0 +1,79 @@
+{
+ "task": 1,
+ "model": "M3",
+ "algo": "rf",
+ "name": "Random forest",
+ "seed": 42,
+ "hyperparameters": {
+  "n_estimators": 100,
+  "max_features": "sqrt",
+  "min_samples_leaf": 1,
+  "max_samples_large": 0.25,
+  "n_jobs": 12
+ },
+ "input": "flattened Gate 2D tensor (12 harmonised features, B1)",
+ "sampling": "natural prevalence",
+ "n_classes": 2,
+ "train_rows": 2132667,
+ "train_identity": {
+  "data_sha256": "667c815b070b7f3f559c915b46ad531fbe94f3326eb45266366e7013deabe329",
+  "labels_sha256": "b733fa199c3f995d246853412138b21df3147b032c825111a78bd6317337f13d"
+ },
+ "val_identity": {
+  "data_sha256": "2acf0130dc7abca85dbe20d9c30b24ece3a75b1b86de4f29e81e88d0696cc65b",
+  "labels_sha256": "287a3bb80103d3e16c888c56352e5b559052d185ed163b518ce6cace5fe7756a"
+ },
+ "fit_seconds": 29.7,
+ "val_predict_rows_per_s": 1232884,
+ "best_iteration": null,
+ "validation_metrics": {
+  "tp": 35732,
+  "tn": 227948,
+  "fp": 830,
+  "fn": 1236,
+  "accuracy": 0.992226,
+  "precision_malicious": 0.977299,
+  "recall_malicious": 0.966566,
+  "f1_malicious": 0.971903,
+  "precision_normal": 0.994607,
+  "recall_normal": 0.996372,
+  "f1_normal": 0.995489,
+  "macro_f1": 0.983696,
+  "fpr": 0.003628,
+  "pred_malicious_frac": 0.137583,
+  "nsl": {
+   "rows": 12641,
+   "tp": 5769,
+   "tn": 6709,
+   "fp": 28,
+   "fn": 135,
+   "accuracy": 0.987105,
+   "precision_malicious": 0.99517,
+   "recall_malicious": 0.977134,
+   "f1_malicious": 0.98607,
+   "precision_normal": 0.980275,
+   "recall_normal": 0.995844,
+   "f1_normal": 0.987998,
+   "macro_f1": 0.987034,
+   "fpr": 0.004156,
+   "pred_malicious_frac": 0.458587
+  },
+  "unsw": {
+   "rows": 253105,
+   "tp": 29963,
+   "tn": 221239,
+   "fp": 802,
+   "fn": 1101,
+   "accuracy": 0.992481,
+   "precision_malicious": 0.973931,
+   "recall_malicious": 0.964557,
+   "f1_malicious": 0.969222,
+   "precision_normal": 0.995048,
+   "recall_normal": 0.996388,
+   "f1_normal": 0.995718,
+   "macro_f1": 0.98247,
+   "fpr": 0.003612,
+   "pred_malicious_frac": 0.12155
+  }
+ }
+}

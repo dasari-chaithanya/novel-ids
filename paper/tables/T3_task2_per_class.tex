@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Task 2 (attack family), sealed internal test: macro-F1 and per-family F1 (seed 42)}
+\label{tab:T3_task2_per_class}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Input & Model & Macro-F1 & Normal & DoS/DDoS & Recon & Exploits & Backdoors & Generic/Fuzzers \\
+\midrule
+M1 & IDS-MTran & 0.9806 & 0.998 & 1.000 & 0.995 & 0.929 & --- & --- \\
+ & XGBoost & 0.9986 & 1.000 & 1.000 & 1.000 & 0.995 & --- & --- \\
+M2 & IDS-MTran & 0.6518 & 0.995 & 0.453 & 0.707 & 0.650 & 0.164 & 0.942 \\
+ & XGBoost & 0.6788 & 0.997 & 0.406 & 0.764 & 0.740 & 0.204 & 0.962 \\
+M3 & IDS-MTran & 0.7103 & 0.994 & 0.794 & 0.770 & 0.659 & 0.106 & 0.939 \\
+ & XGBoost & 0.7371 & 0.995 & 0.797 & 0.766 & 0.708 & 0.208 & 0.949 \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\footnotesize Five-seed means: M1 IDS-MTran 0.9755 $\pm$ 0.0059; XGBoost M1 0.9986, M2 0.6779, M3 0.7380.
+\end{table}

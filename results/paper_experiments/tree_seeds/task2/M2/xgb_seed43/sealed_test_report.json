@@ -1,0 +1,249 @@
+{
+ "task": 2,
+ "model": "M2",
+ "algo": "xgb",
+ "seed": 43,
+ "hyperparameters": {
+  "n_estimators": 1000,
+  "max_depth": 8,
+  "learning_rate": 0.1,
+  "subsample": 0.8,
+  "colsample_bytree": 0.8,
+  "tree_method": "hist",
+  "device": "cuda",
+  "early_stopping_rounds": 30,
+  "max_bin": 256
+ },
+ "sampling": "natural prevalence",
+ "train_identity": {
+  "data_sha256": "8b0b71bb72aff1d30f6b1c1d8a0fb2c2070ce5718766be454b8e6218b7b74445",
+  "labels_sha256": "2b8fe83fc5718e70a91f207027313e616a2309f5b9ddf35706f54b03ec9846c5"
+ },
+ "val_identity": {
+  "data_sha256": "2f9a84d258d1633d7ac3a2fa8c0952f15067408977927ac16c9acd7fae9209ee",
+  "labels_sha256": "6b18b7a613bf055e1be97cec9b54973ed44b0defe4466b1bb56da2da510f7ee5"
+ },
+ "test_sha256": "80e4aef027b0989eab401a5b4f88e54f14e9da50168db1e14d295f1c31896711",
+ "phase": "sealed_test_one_time",
+ "fit_seconds": 281.7,
+ "test_predict_rows_per_s": 42372,
+ "evaluated": "2026-10-29 00:36:59",
+ "validation_metrics": {
+  "accuracy": 0.983963,
+  "macro_f1": 0.662241,
+  "weighted_f1": 0.983499,
+  "supported_classes": 6,
+  "per_class": {
+   "Normal": {
+    "support": 222041,
+    "predicted": 222222,
+    "precision": 0.996989,
+    "recall": 0.997802,
+    "f1": 0.997396
+   },
+   "DoS/DDoS": {
+    "support": 1607,
+    "predicted": 1214,
+    "precision": 0.441516,
+    "recall": 0.333541,
+    "f1": 0.380007
+   },
+   "Recon": {
+    "support": 1644,
+    "predicted": 1200,
+    "precision": 0.908333,
+    "recall": 0.663017,
+    "f1": 0.766526
+   },
+   "Exploits": {
+    "support": 4582,
+    "predicted": 5797,
+    "precision": 0.670347,
+    "recall": 0.848101,
+    "f1": 0.74882
+   },
+   "Backdoors": {
+    "support": 220,
+    "predicted": 16,
+    "precision": 0.875,
+    "recall": 0.063636,
+    "f1": 0.118644
+   },
+   "Generic/Fuzzers": {
+    "support": 23011,
+    "predicted": 22656,
+    "precision": 0.969589,
+    "recall": 0.95463,
+    "f1": 0.962051
+   }
+  },
+  "confusion_matrix": [
+   [
+    221553,
+    2,
+    4,
+    52,
+    0,
+    430
+   ],
+   [
+    8,
+    536,
+    5,
+    996,
+    0,
+    62
+   ],
+   [
+    50,
+    117,
+    1090,
+    358,
+    0,
+    29
+   ],
+   [
+    75,
+    383,
+    94,
+    3886,
+    1,
+    143
+   ],
+   [
+    2,
+    54,
+    0,
+    125,
+    14,
+    25
+   ],
+   [
+    534,
+    122,
+    7,
+    380,
+    1,
+    21967
+   ]
+  ],
+  "attack_vs_normal": {
+   "precision": 0.984198,
+   "recall": 0.978464,
+   "fpr": 0.002198,
+   "tp": 30395,
+   "fp": 488,
+   "fn": 669,
+   "tn": 221553
+  }
+ },
+ "test_metrics": {
+  "accuracy": 0.983383,
+  "macro_f1": 0.676572,
+  "weighted_f1": 0.983067,
+  "supported_classes": 6,
+  "per_class": {
+   "Normal": {
+    "support": 223087,
+    "predicted": 223321,
+    "precision": 0.996812,
+    "recall": 0.997857,
+    "f1": 0.997334
+   },
+   "DoS/DDoS": {
+    "support": 1723,
+    "predicted": 1473,
+    "precision": 0.432451,
+    "recall": 0.369704,
+    "f1": 0.398623
+   },
+   "Recon": {
+    "support": 1702,
+    "predicted": 1204,
+    "precision": 0.921927,
+    "recall": 0.652174,
+    "f1": 0.763937
+   },
+   "Exploits": {
+    "support": 4620,
+    "predicted": 5752,
+    "precision": 0.668289,
+    "recall": 0.832035,
+    "f1": 0.741226
+   },
+   "Backdoors": {
+    "support": 244,
+    "predicted": 31,
+    "precision": 0.870968,
+    "recall": 0.110656,
+    "f1": 0.196364
+   },
+   "Generic/Fuzzers": {
+    "support": 23367,
+    "predicted": 22962,
+    "precision": 0.970429,
+    "recall": 0.95361,
+    "f1": 0.961946
+   }
+  },
+  "confusion_matrix": [
+   [
+    222609,
+    4,
+    7,
+    42,
+    0,
+    425
+   ],
+   [
+    11,
+    637,
+    8,
+    1006,
+    2,
+    59
+   ],
+   [
+    40,
+    143,
+    1110,
+    385,
+    0,
+    24
+   ],
+   [
+    81,
+    474,
+    75,
+    3844,
+    0,
+    146
+   ],
+   [
+    1,
+    70,
+    0,
+    121,
+    27,
+    25
+   ],
+   [
+    579,
+    145,
+    4,
+    354,
+    2,
+    22283
+   ]
+  ],
+  "attack_vs_normal": {
+   "precision": 0.984788,
+   "recall": 0.977508,
+   "fpr": 0.002143,
+   "tp": 30944,
+   "fp": 478,
+   "fn": 712,
+   "tn": 222609
+  }
+ }
+}

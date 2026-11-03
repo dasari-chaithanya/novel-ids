@@ -1,0 +1,118 @@
+{
+  "passed": 28,
+  "total": 28,
+  "checks": [
+    {
+      "name": "1. M1 logits shape",
+      "pass": true
+    },
+    {
+      "name": "1. M2 logits shape",
+      "pass": true
+    },
+    {
+      "name": "1. M3 logits shape",
+      "pass": true
+    },
+    {
+      "name": "1. M3-B2 logits shape (with mask)",
+      "pass": true
+    },
+    {
+      "name": "2. every documented raw label maps to its documented class",
+      "pass": true
+    },
+    {
+      "name": "2. class names in index order",
+      "pass": true
+    },
+    {
+      "name": "2. m1 val sidecar matches raw labels (2,000 random rows)",
+      "pass": true
+    },
+    {
+      "name": "2. m2 val sidecar matches raw labels (2,000 random rows)",
+      "pass": true
+    },
+    {
+      "name": "2. m3 val sidecar matches raw labels (2,000 random rows)",
+      "pass": true
+    },
+    {
+      "name": "2. M1 sidecars contain only classes 0-3",
+      "pass": true
+    },
+    {
+      "name": "3. focal loss equals closed form",
+      "pass": true
+    },
+    {
+      "name": "3. gamma=0 equals cross-entropy",
+      "pass": true
+    },
+    {
+      "name": "3. rejects float targets",
+      "pass": true
+    },
+    {
+      "name": "3. rejects one-hot targets",
+      "pass": true
+    },
+    {
+      "name": "3. rejects length mismatch",
+      "pass": true
+    },
+    {
+      "name": "4. per-class F1 values",
+      "pass": true
+    },
+    {
+      "name": "4. macro-F1 = unweighted mean",
+      "pass": true
+    },
+    {
+      "name": "4. weighted-F1 = support-weighted mean",
+      "pass": true
+    },
+    {
+      "name": "4. accuracy",
+      "pass": true
+    },
+    {
+      "name": "4. attack-vs-normal (any attack class counts as attack)",
+      "pass": true
+    },
+    {
+      "name": "5. classes without support are N/A",
+      "pass": true
+    },
+    {
+      "name": "5. macro-F1 averages supported classes only",
+      "pass": true
+    },
+    {
+      "name": "5. predictions into an unsupported class still count as errors",
+      "pass": true
+    },
+    {
+      "name": "6. confusion matrix is n_classes x n_classes",
+      "pass": true
+    },
+    {
+      "name": "6. rows = true class, columns = predicted",
+      "pass": true
+    },
+    {
+      "name": "7. higher macro-F1 wins",
+      "pass": true
+    },
+    {
+      "name": "7. exact tie -> lower validation loss wins",
+      "pass": true
+    },
+    {
+      "name": "7. runner source references no *_test.npz",
+      "pass": true
+    }
+  ]
+}

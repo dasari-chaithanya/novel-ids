@@ -1,0 +1,60 @@
+{
+  "identity": {
+    "experiment_id": "m2_mc_bf16_v2",
+    "task": "task2_multiclass",
+    "schema": 2,
+    "model": "M2",
+    "n_classes": 6,
+    "classes": [
+      "Normal",
+      "DoS/DDoS",
+      "Recon",
+      "Exploits",
+      "Backdoors",
+      "Generic/Fuzzers"
+    ],
+    "mask_mode": null,
+    "variant": null,
+    "model_source_sha256": "b93039ea51e98324d27ed0b424cb839283e853eea662f0f2189d37d10a4a256a",
+    "train_sha256": "8b0b71bb72aff1d30f6b1c1d8a0fb2c2070ce5718766be454b8e6218b7b74445",
+    "val_sha256": "2f9a84d258d1633d7ac3a2fa8c0952f15067408977927ac16c9acd7fae9209ee",
+    "train_labels_sha256": "2b8fe83fc5718e70a91f207027313e616a2309f5b9ddf35706f54b03ec9846c5",
+    "val_labels_sha256": "6b18b7a613bf055e1be97cec9b54973ed44b0defe4466b1bb56da2da510f7ee5",
+    "sampler": "natural, default_rng(SEED + epoch)",
+    "precision": "bf16_autocast_fp32_params_fp32_loss",
+    "optimizer": "Adam(fused)",
+    "lr": 0.0005,
+    "betas": [
+      0.99,
+      0.9999
+    ],
+    "weight_decay": 0.0,
+    "clip": 1.0,
+    "batch": 64,
+    "seed": 42,
+    "loss": "multiclass focal gamma=2, unweighted",
+    "lr_schedule": "warmup_cosine",
+    "warmup_batches": 1000,
+    "min_lr_frac": 0.05,
+    "epochs": 10,
+    "deterministic_kernels": false,
+    "selection": "max full-val macro-F1 over supported classes, ties -> lower val loss; patience=3, min_delta=0.001"
+  },
+  "created": "2026-10-25 12:45:11",
+  "train_class_counts": {
+    "Normal": 1773462,
+    "DoS/DDoS": 13023,
+    "Recon": 13318,
+    "Exploits": 37008,
+    "Backdoors": 1865,
+    "Generic/Fuzzers": 193233
+  },
+  "val_class_counts": {
+    "Normal": 222041,
+    "DoS/DDoS": 1607,
+    "Recon": 1644,
+    "Exploits": 4582,
+    "Backdoors": 220,
+    "Generic/Fuzzers": 23011
+  }
+}

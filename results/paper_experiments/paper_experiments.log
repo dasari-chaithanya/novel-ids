@@ -1,0 +1,184 @@
+2026-10-28 23:35:35  PREFLIGHT: input checks (no training)
+2026-10-28 23:35:36    M1/train: 100,758 rows x 144 cells, SHA + label sidecar OK
+2026-10-28 23:35:36    M1/val: 12,641 rows x 144 cells, SHA + label sidecar OK
+2026-10-28 23:35:41    M2/train: 2,031,909 rows x 225 cells, SHA + label sidecar OK
+2026-10-28 23:35:42    M2/val: 253,105 rows x 225 cells, SHA + label sidecar OK
+2026-10-28 23:35:43    M3/train: 2,132,667 rows x 12 cells, SHA + label sidecar OK
+2026-10-28 23:35:43    M3/val: 265,746 rows x 12 cells, SHA + label sidecar OK
+2026-10-28 23:35:44    M3 train = M1 + M2 by row_id: True
+2026-10-28 23:35:45    M3 val = M1 + M2 by row_id: True
+2026-10-28 23:35:45    sealed test m1_test.npz: SHA match True (hash only; not loaded)
+2026-10-28 23:35:45    sealed test m2_test.npz: SHA match True (hash only; not loaded)
+2026-10-28 23:35:45    sealed test m3_test.npz: SHA match True (hash only; not loaded)
+2026-10-28 23:35:45    KDDTest+: 22,544 rows, unmapped labels 0, encoder parity PASS
+2026-10-28 23:35:45  PREFLIGHT PASS  -> C:\IDS_task1_binary\ids_v2_framework\runs\paper_experiments\preflight.json
+2026-10-28 23:35:45  preflight finished in 10s
+2026-10-28 23:37:01  PREFLIGHT: input checks (no training)
+2026-10-28 23:37:03    M1/train: 100,758 rows x 144 cells, SHA + label sidecar OK
+2026-10-28 23:37:03    M1/val: 12,641 rows x 144 cells, SHA + label sidecar OK
+2026-10-28 23:37:07    M2/train: 2,031,909 rows x 225 cells, SHA + label sidecar OK
+2026-10-28 23:37:08    M2/val: 253,105 rows x 225 cells, SHA + label sidecar OK
+2026-10-28 23:37:09    M3/train: 2,132,667 rows x 12 cells, SHA + label sidecar OK
+2026-10-28 23:37:09    M3/val: 265,746 rows x 12 cells, SHA + label sidecar OK
+2026-10-28 23:37:10    M3 train = M1 + M2 by row_id: True
+2026-10-28 23:37:11    M3 val = M1 + M2 by row_id: True
+2026-10-28 23:37:11    sealed test m1_test.npz: SHA match True (hash only; not loaded)
+2026-10-28 23:37:11    sealed test m2_test.npz: SHA match True (hash only; not loaded)
+2026-10-28 23:37:11    sealed test m3_test.npz: SHA match True (hash only; not loaded)
+2026-10-28 23:37:11    KDDTest+: 22,544 rows, unmapped labels 0, encoder parity PASS
+2026-10-28 23:37:11  PREFLIGHT PASS  -> C:\IDS_task1_binary\ids_v2_framework\runs\paper_experiments\preflight.json
+2026-10-28 23:37:11  preflight finished in 10s
+2026-10-28 23:37:11  STAGE 1: random vs duplicate-safe split (train+val rows only; sealed test not read)
+2026-10-28 23:37:12    M1: pool 113,399 rows, 113,391 distinct inputs (0s to hash)
+2026-10-28 23:37:14    M1 task1 random seed 101: macro-F1 0.999113  seen-input share 0.000  fit 2s
+2026-10-28 23:37:18    M1 task2 random seed 101: macro-F1 0.993274  seen-input share 0.000  fit 4s
+2026-10-28 23:37:19    M1 task1 group  seed 101: macro-F1 0.999306  seen-input share 0.000  fit 1s
+2026-10-28 23:37:23    M1 task2 group  seed 101: macro-F1 0.995234  seen-input share 0.000  fit 4s
+2026-10-28 23:37:25    M1 task1 random seed 102: macro-F1 0.998935  seen-input share 0.000  fit 2s
+2026-10-28 23:37:29    M1 task2 random seed 102: macro-F1 0.990907  seen-input share 0.000  fit 4s
+2026-10-28 23:37:30    M1 task1 group  seed 102: macro-F1 0.998937  seen-input share 0.000  fit 2s
+2026-10-28 23:37:34    M1 task2 group  seed 102: macro-F1 0.994051  seen-input share 0.000  fit 4s
+2026-10-28 23:37:36    M1 task1 random seed 103: macro-F1 0.998938  seen-input share 0.000  fit 2s
+2026-10-28 23:37:40    M1 task2 random seed 103: macro-F1 0.997702  seen-input share 0.000  fit 4s
+2026-10-28 23:37:44    M1 task1 group  seed 103: macro-F1 0.998844  seen-input share 0.000  fit 3s
+2026-10-28 23:37:49    M1 task2 group  seed 103: macro-F1 0.993069  seen-input share 0.000  fit 5s
+2026-10-28 23:37:52    M3: pool 2,398,413 rows, 1,197,154 distinct inputs (2s to hash)
+2026-10-28 23:38:01    M3 task1 random seed 101: macro-F1 0.983853  seen-input share 0.541  fit 8s
+2026-10-28 23:38:39    M3 task2 random seed 101: macro-F1 0.732781  seen-input share 0.541  fit 37s
+2026-10-28 23:38:45    M3 task1 group  seed 101: macro-F1 0.993379  seen-input share 0.000  fit 4s
+2026-10-28 23:39:12    M3 task2 group  seed 101: macro-F1 0.651689  seen-input share 0.000  fit 27s
+2026-10-28 23:39:22    M3 task1 random seed 102: macro-F1 0.98297  seen-input share 0.538  fit 8s
+2026-10-28 23:40:11    M3 task2 random seed 102: macro-F1 0.727047  seen-input share 0.538  fit 48s
+2026-10-28 23:40:19    M3 task1 group  seed 102: macro-F1 0.985825  seen-input share 0.000  fit 6s
+2026-10-28 23:40:47    M3 task2 group  seed 102: macro-F1 0.713185  seen-input share 0.000  fit 27s
+2026-10-28 23:40:58    M3 task1 random seed 103: macro-F1 0.982863  seen-input share 0.540  fit 9s
+2026-10-28 23:41:43    M3 task2 random seed 103: macro-F1 0.736809  seen-input share 0.540  fit 43s
+2026-10-28 23:41:51    M3 task1 group  seed 103: macro-F1 0.982787  seen-input share 0.000  fit 6s
+2026-10-28 23:42:10    M3 task2 group  seed 103: macro-F1 0.644506  seen-input share 0.000  fit 19s
+2026-10-28 23:42:36    M2: pool 2,285,014 rows, 1,839,224 distinct inputs (13s to hash)
+2026-10-28 23:43:57    M2 task1 random seed 101: macro-F1 0.990477  seen-input share 0.222  fit 73s
+2026-10-28 23:46:41    M2 task2 random seed 101: macro-F1 0.662381  seen-input share 0.222  fit 158s
+2026-10-28 23:47:46    M2 task1 group  seed 101: macro-F1 0.988875  seen-input share 0.000  fit 57s
+2026-10-28 23:52:08    M2 task2 group  seed 101: macro-F1 0.666504  seen-input share 0.000  fit 254s
+2026-10-28 23:53:31    M2 task1 random seed 102: macro-F1 0.990096  seen-input share 0.222  fit 72s
+2026-10-28 23:56:40    M2 task2 random seed 102: macro-F1 0.657955  seen-input share 0.222  fit 182s
+2026-10-28 23:57:30    M2 task1 group  seed 102: macro-F1 0.988766  seen-input share 0.000  fit 42s
+2026-10-29 00:01:51    M2 task2 group  seed 102: macro-F1 0.657757  seen-input share 0.000  fit 252s
+2026-10-29 00:03:10    M2 task1 random seed 103: macro-F1 0.990091  seen-input share 0.221  fit 67s
+2026-10-29 00:06:10    M2 task2 random seed 103: macro-F1 0.66808  seen-input share 0.221  fit 172s
+2026-10-29 00:07:09    M2 task1 group  seed 103: macro-F1 0.988811  seen-input share 0.000  fit 47s
+2026-10-29 00:10:41    M2 task2 group  seed 103: macro-F1 0.678848  seen-input share 0.000  fit 204s
+2026-10-29 00:10:43  leakage finished in 2012s
+2026-10-29 00:10:43  STAGE 2: identical-input conflict analysis (validation rows only; diagnostic)
+2026-10-29 00:11:05    M2: 2,068 conflicting inputs over train+val; 32,450 train rows, 3,971 val rows inside them
+2026-10-29 00:15:19    M2: macro-F1 all/clean/conflicting (XGB full train) = 0.665247 / 0.803814 / 0.230575
+2026-10-29 00:15:28    M3: 1,314 conflicting inputs over train+val; 96,642 train rows, 11,694 val rows inside them
+2026-10-29 00:16:31    M3: macro-F1 all/clean/conflicting (XGB full train) = 0.735441 / 0.849881 / 0.579893
+2026-10-29 00:16:31    harmonisation: native M2 conflicts 3,971, M3 6,612, added by harmonisation 2,641
+2026-10-29 00:16:31  conflict finished in 348s
+2026-10-29 00:16:31  STAGE 3: XGBoost + random forest, seeds 43-46 (seed 42 reused from runs/baselines)
+2026-10-29 00:16:43    task1 M1 xgb seed 43: val 0.999047  test 0.99984  fit 3s
+2026-10-29 00:16:46    task1 M1 xgb seed 44: val 0.999285  test 0.99984  fit 4s
+2026-10-29 00:16:49    task1 M1 xgb seed 45: val 0.999126  test 0.99984  fit 2s
+2026-10-29 00:16:51    task1 M1 xgb seed 46: val 0.999126  test 0.99984  fit 2s
+2026-10-29 00:16:58    task1 M1 rf seed 43: val 0.998808  test 0.999519  fit 7s
+2026-10-29 00:17:08    task1 M1 rf seed 44: val 0.998888  test 0.999439  fit 10s
+2026-10-29 00:17:19    task1 M1 rf seed 45: val 0.998729  test 0.999599  fit 11s
+2026-10-29 00:17:31    task1 M1 rf seed 46: val 0.998808  test 0.999439  fit 11s
+2026-10-29 00:17:52    task1 M3 xgb seed 43: val 0.9826  test 0.982172  fit 11s
+2026-10-29 00:18:04    task1 M3 xgb seed 44: val 0.982822  test 0.982261  fit 12s
+2026-10-29 00:18:17    task1 M3 xgb seed 45: val 0.982746  test 0.982114  fit 13s
+2026-10-29 00:18:26    task1 M3 xgb seed 46: val 0.982707  test 0.98232  fit 9s
+2026-10-29 00:19:02    task1 M3 rf seed 43: val 0.983639  test 0.983285  fit 35s
+2026-10-29 00:19:31    task1 M3 rf seed 44: val 0.983866  test 0.983287  fit 29s
+2026-10-29 00:20:02    task1 M3 rf seed 45: val 0.983812  test 0.983156  fit 29s
+2026-10-29 00:20:32    task1 M3 rf seed 46: val 0.984032  test 0.983155  fit 30s
+2026-10-29 00:21:31    task1 M2 xgb seed 43: val 0.98877  test 0.989153  fit 46s
+2026-10-29 00:22:23    task1 M2 xgb seed 44: val 0.989089  test 0.988791  fit 48s
+2026-10-29 00:23:04    task1 M2 xgb seed 45: val 0.98905  test 0.98897  fit 38s
+2026-10-29 00:23:56    task1 M2 xgb seed 46: val 0.989337  test 0.989147  fit 49s
+2026-10-29 00:24:28    task1 M2 rf seed 43: val 0.986932  test 0.986622  fit 31s
+2026-10-29 00:25:00    task1 M2 rf seed 44: val 0.986737  test 0.986777  fit 31s
+2026-10-29 00:25:33    task1 M2 rf seed 45: val 0.986712  test 0.986591  fit 32s
+2026-10-29 00:26:03    task1 M2 rf seed 46: val 0.986629  test 0.98668  fit 29s
+2026-10-29 00:26:12    task2 M1 xgb seed 43: val 0.99556  test 0.998606  fit 5s
+2026-10-29 00:26:17    task2 M1 xgb seed 44: val 0.995437  test 0.998606  fit 5s
+2026-10-29 00:26:22    task2 M1 xgb seed 45: val 0.995437  test 0.998606  fit 4s
+2026-10-29 00:26:28    task2 M1 xgb seed 46: val 0.99426  test 0.998606  fit 6s
+2026-10-29 00:26:30    task2 M1 rf seed 43: val 0.989968  test 0.994613  fit 2s
+2026-10-29 00:26:33    task2 M1 rf seed 44: val 0.989878  test 0.992105  fit 3s
+2026-10-29 00:26:35    task2 M1 rf seed 45: val 0.991451  test 0.992105  fit 2s
+2026-10-29 00:26:38    task2 M1 rf seed 46: val 0.991327  test 0.994744  fit 2s
+2026-10-29 00:27:29    task2 M3 xgb seed 43: val 0.736499  test 0.738324  fit 45s
+2026-10-29 00:28:17    task2 M3 xgb seed 44: val 0.736624  test 0.736541  fit 48s
+2026-10-29 00:29:00    task2 M3 xgb seed 45: val 0.736905  test 0.740015  fit 42s
+2026-10-29 00:29:47    task2 M3 xgb seed 46: val 0.736481  test 0.737775  fit 46s
+2026-10-29 00:30:20    task2 M3 rf seed 43: val 0.737639  test 0.742596  fit 31s
+2026-10-29 00:30:51    task2 M3 rf seed 44: val 0.738334  test 0.743212  fit 30s
+2026-10-29 00:31:22    task2 M3 rf seed 45: val 0.736416  test 0.739617  fit 30s
+2026-10-29 00:31:57    task2 M3 rf seed 46: val 0.737557  test 0.742227  fit 33s
+2026-10-29 00:36:59    task2 M2 xgb seed 43: val 0.662241  test 0.676572  fit 282s
+2026-10-29 00:41:41    task2 M2 xgb seed 44: val 0.665009  test 0.677021  fit 269s
+2026-10-29 00:46:25    task2 M2 xgb seed 45: val 0.665082  test 0.676773  fit 272s
+2026-10-29 00:51:31    task2 M2 xgb seed 46: val 0.665121  test 0.680129  fit 293s
+2026-10-29 00:52:01    task2 M2 rf seed 43: val 0.64488  test 0.652889  fit 28s
+2026-10-29 00:52:32    task2 M2 rf seed 44: val 0.637781  test 0.658769  fit 30s
+2026-10-29 00:53:04    task2 M2 rf seed 45: val 0.642336  test 0.661579  fit 31s
+2026-10-29 00:53:37    task2 M2 rf seed 46: val 0.635934  test 0.653652  fit 32s
+2026-10-29 00:53:38  seeds finished in 2227s
+2026-10-29 00:53:38  STAGE 4: frozen M1 models on the official KDDTest+
+2026-10-29 00:53:42    KDDTest+ 22,544 rows; 664 feature-duplicate KDDTrain+ rows; 0 rows with unseen categories
+2026-10-29 00:53:45    task1 idsmtran seed 42: KDDTest+ macro-F1 0.779435  (unseen-only 0.774635)
+2026-10-29 00:53:45    task1 xgb seed 42: KDDTest+ macro-F1 0.796238  (unseen-only 0.791744)
+2026-10-29 00:53:45    task1 rf seed 42: KDDTest+ macro-F1 0.775976  (unseen-only 0.77059)
+2026-10-29 00:53:47    task1 idsmtran seed 43: KDDTest+ macro-F1 0.808321  (unseen-only 0.804401)
+2026-10-29 00:53:48    task1 xgb seed 43: KDDTest+ macro-F1 0.795833  (unseen-only 0.791323)
+2026-10-29 00:53:48    task1 rf seed 43: KDDTest+ macro-F1 0.758378  (unseen-only 0.7522)
+2026-10-29 00:53:50    task1 idsmtran seed 44: KDDTest+ macro-F1 0.798701  (unseen-only 0.794737)
+2026-10-29 00:53:50    task1 xgb seed 44: KDDTest+ macro-F1 0.795242  (unseen-only 0.790706)
+2026-10-29 00:53:50    task1 rf seed 44: KDDTest+ macro-F1 0.779736  (unseen-only 0.774521)
+2026-10-29 00:53:53    task1 idsmtran seed 45: KDDTest+ macro-F1 0.777495  (unseen-only 0.772688)
+2026-10-29 00:53:53    task1 xgb seed 45: KDDTest+ macro-F1 0.79348  (unseen-only 0.788871)
+2026-10-29 00:53:53    task1 rf seed 45: KDDTest+ macro-F1 0.7719  (unseen-only 0.766332)
+2026-10-29 00:53:55    task1 idsmtran seed 46: KDDTest+ macro-F1 0.803816  (unseen-only 0.799781)
+2026-10-29 00:53:56    task1 xgb seed 46: KDDTest+ macro-F1 0.797997  (unseen-only 0.793577)
+2026-10-29 00:53:56    task1 rf seed 46: KDDTest+ macro-F1 0.773915  (unseen-only 0.768485)
+2026-10-29 00:53:56    task1 lr seed 42: KDDTest+ macro-F1 0.745252  (unseen-only 0.739215)
+2026-10-29 00:53:58    task2 idsmtran seed 42: KDDTest+ macro-F1 0.691039  (unseen-only 0.685916)
+2026-10-29 00:53:59    task2 xgb seed 42: KDDTest+ macro-F1 0.633733  (unseen-only 0.628443)
+2026-10-29 00:53:59    task2 rf seed 42: KDDTest+ macro-F1 0.603615  (unseen-only 0.597495)
+2026-10-29 00:54:01    task2 idsmtran seed 43: KDDTest+ macro-F1 0.615103  (unseen-only 0.610008)
+2026-10-29 00:54:01    task2 xgb seed 43: KDDTest+ macro-F1 0.635737  (unseen-only 0.630409)
+2026-10-29 00:54:02    task2 rf seed 43: KDDTest+ macro-F1 0.606208  (unseen-only 0.599473)
+2026-10-29 00:54:04    task2 idsmtran seed 44: KDDTest+ macro-F1 0.658704  (unseen-only 0.653094)
+2026-10-29 00:54:04    task2 xgb seed 44: KDDTest+ macro-F1 0.633465  (unseen-only 0.628235)
+2026-10-29 00:54:05    task2 rf seed 44: KDDTest+ macro-F1 0.60972  (unseen-only 0.603569)
+2026-10-29 00:54:07    task2 idsmtran seed 45: KDDTest+ macro-F1 0.670404  (unseen-only 0.665544)
+2026-10-29 00:54:07    task2 xgb seed 45: KDDTest+ macro-F1 0.633494  (unseen-only 0.628261)
+2026-10-29 00:54:07    task2 rf seed 45: KDDTest+ macro-F1 0.605845  (unseen-only 0.599118)
+2026-10-29 00:54:10    task2 idsmtran seed 46: KDDTest+ macro-F1 0.616585  (unseen-only 0.612266)
+2026-10-29 00:54:10    task2 xgb seed 46: KDDTest+ macro-F1 0.634552  (unseen-only 0.629273)
+2026-10-29 00:54:10    task2 rf seed 46: KDDTest+ macro-F1 0.606803  (unseen-only 0.600289)
+2026-10-29 00:54:10    task2 lr seed 42: KDDTest+ macro-F1 0.608495  (unseen-only 0.603387)
+2026-10-29 00:54:10  kddtest finished in 32s
+2026-10-29 00:54:10  STAGE 5: M3 binary trees with the equal25 stratum balance (sample weights)
+2026-10-29 00:54:31    xgb seed 42: test macro-F1 0.975765  UNSW precision 0.915397
+2026-10-29 00:54:43    xgb seed 43: test macro-F1 0.975722  UNSW precision 0.914101
+2026-10-29 00:54:54    xgb seed 44: test macro-F1 0.975514  UNSW precision 0.913553
+2026-10-29 00:55:08    xgb seed 45: test macro-F1 0.975958  UNSW precision 0.915191
+2026-10-29 00:55:25    xgb seed 46: test macro-F1 0.975861  UNSW precision 0.91567
+2026-10-29 00:55:55    rf seed 42: test macro-F1 0.981893  UNSW precision 0.961786
+2026-10-29 00:56:25    rf seed 43: test macro-F1 0.982133  UNSW precision 0.961736
+2026-10-29 00:56:51    rf seed 44: test macro-F1 0.981936  UNSW precision 0.961563
+2026-10-29 00:57:20    rf seed 45: test macro-F1 0.981989  UNSW precision 0.961224
+2026-10-29 00:57:46    rf seed 46: test macro-F1 0.981845  UNSW precision 0.960653
+2026-10-29 00:57:46  matched finished in 216s
+2026-10-29 00:57:46  REPORT: tables from finished units
+2026-10-29 00:57:46    wrote leakage_study.csv (36 rows)
+2026-10-29 00:57:46    wrote conflict_analysis.csv (162 rows)
+2026-10-29 00:57:47    wrote tree_baselines_5seeds.csv (60 rows)
+2026-10-29 00:57:47    wrote tree_baselines_5seeds_summary.csv (12 rows)
+2026-10-29 00:57:48    wrote kddtest_evaluation.csv (32 rows)
+2026-10-29 00:57:48    wrote matched_sampler_m3.csv (12 rows)
+2026-10-29 00:57:48    wrote experiment_audit.md
+2026-10-29 00:57:48  report finished in 2s

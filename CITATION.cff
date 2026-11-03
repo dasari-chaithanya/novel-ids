@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code, split or results, please cite the paper below."
+title: "How Reliable Are Multi-Scale Transformer Intrusion Detectors? Code, Gate 2D split and results"
+type: software
+license: MIT
+authors:
+  - family-names: "Sidhartha"
+    given-names: "Dasari Chaithanya"
+    affiliation: "Department of Computer Science and Engineering, Keshav Memorial College of Engineering, Hyderabad, India"
+    email: "chaithanyadasari24@gmail.com"
+  - family-names: "Kiran"
+    given-names: "Mulukuntla"
+    affiliation: "Department of Computer Science and Engineering, Keshav Memorial College of Engineering, Hyderabad, India"
+  - family-names: "Lasya Priya"
+    given-names: "Sabavath"
+    affiliation: "Department of Computer Science and Engineering, Keshav Memorial College of Engineering, Hyderabad, India"
+  - family-names: "Varsha Reddy"
+    given-names: "Chitla Sri Sai"
+    affiliation: "Department of Computer Science and Engineering, Keshav Memorial College of Engineering, Hyderabad, India"
+keywords:
+  - intrusion detection
+  - evaluation methodology
+  - data leakage
+  - transformer
+  - NSL-KDD
+  - UNSW-NB15
+preferred-citation:
+  type: article
+  title: "How Reliable Are Multi-Scale Transformer Intrusion Detectors? A Group-Disjoint, Multi-Seed Re-Evaluation of IDS-MTran on NSL-KDD and UNSW-NB15"
+  authors:
+    - family-names: "Sidhartha"
+      given-names: "Dasari Chaithanya"
+    - family-names: "Kiran"
+      given-names: "Mulukuntla"
+    - family-names: "Lasya Priya"
+      given-names: "Sabavath"
+    - family-names: "Varsha Reddy"
+      given-names: "Chitla Sri Sai"
+  year: 2026

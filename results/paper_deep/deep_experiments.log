@@ -1,0 +1,291 @@
+2026-10-29 01:03:44  PREFLIGHT (no training)
+2026-10-29 01:03:48    KDDTest+ 22,544 rows, classes {'Normal': 9711, 'DoS/DDoS': 7460, 'Recon': 2421, 'Exploits': 2952}
+2026-10-29 01:03:51    reproduce Stage 4 task1: 0.779435 vs 0.779435 -> True
+2026-10-29 01:03:53    reproduce Stage 4 task2: 0.691039 vs 0.691039 -> True
+2026-10-29 01:03:53    full          forward OK, 317,986 parameters
+2026-10-29 01:03:53    mlp           forward OK, 70,274 parameters
+2026-10-29 01:03:53    cnn           forward OK, 56,194 parameters
+2026-10-29 01:03:53    lstm          forward OK, 58,562 parameters
+2026-10-29 01:03:53    transformer   forward OK, 100,226 parameters
+2026-10-29 01:03:53    no_cfe        forward OK, 305,506 parameters
+2026-10-29 01:03:54    no_pwp        forward OK, 317,986 parameters
+2026-10-29 01:03:54    single_branch forward OK, 115,074 parameters
+2026-10-29 01:03:54  PREFLIGHT PASS
+2026-10-29 01:03:54  preflight finished in 10s
+2026-10-29 01:07:20  PREFLIGHT (no training)
+2026-10-29 01:07:30    KDDTest+ 22,544 rows, classes {'Normal': 9711, 'DoS/DDoS': 7460, 'Recon': 2421, 'Exploits': 2952}
+2026-10-29 01:07:33    reproduce Stage 4 task1: 0.779435 vs 0.779435 -> True
+2026-10-29 01:07:35    reproduce Stage 4 task2: 0.691039 vs 0.691039 -> True
+2026-10-29 01:07:35    full          forward OK, 317,986 parameters
+2026-10-29 01:07:35    mlp           forward OK, 70,274 parameters
+2026-10-29 01:07:35    cnn           forward OK, 56,194 parameters
+2026-10-29 01:07:35    lstm          forward OK, 58,562 parameters
+2026-10-29 01:07:35    transformer   forward OK, 100,226 parameters
+2026-10-29 01:07:36    no_cfe        forward OK, 305,506 parameters
+2026-10-29 01:07:36    no_pwp        forward OK, 317,986 parameters
+2026-10-29 01:07:36    single_branch forward OK, 115,074 parameters
+2026-10-29 01:07:36  PREFLIGHT PASS
+2026-10-29 01:07:36  preflight finished in 15s
+2026-10-29 01:07:36  TRAIN: 70 runs pending
+2026-10-29 01:07:36    train mlp task1 seed 42
+2026-10-29 01:08:36    done mlp task1 seed 42 in 61s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 9 macroF1=0.99809. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_mlp_seed42
+2026-10-29 01:08:36    train mlp task1 seed 43
+2026-10-29 01:09:59    done mlp task1 seed 43 in 82s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 6 macroF1=0.99738. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_mlp_seed43
+2026-10-29 01:09:59    train mlp task1 seed 44
+2026-10-29 01:11:14    done mlp task1 seed 44 in 75s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 5 macroF1=0.99730. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_mlp_seed44
+2026-10-29 01:11:14    train mlp task1 seed 45
+2026-10-29 01:12:26    done mlp task1 seed 45 in 73s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 5 macroF1=0.99730. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_mlp_seed45
+2026-10-29 01:12:26    train mlp task1 seed 46
+2026-10-29 01:12:59    done mlp task1 seed 46 in 33s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 5 macroF1=0.99722. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_mlp_seed46
+2026-10-29 01:12:59    train cnn task1 seed 42
+2026-10-29 01:14:15    done cnn task1 seed 42 in 76s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 9 macroF1=0.99793. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_cnn_seed42
+2026-10-29 01:14:15    train cnn task1 seed 43
+2026-10-29 01:15:39    done cnn task1 seed 43 in 84s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 10 macroF1=0.99777. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_cnn_seed43
+2026-10-29 01:15:39    train cnn task1 seed 44
+2026-10-29 01:16:38    done cnn task1 seed 44 in 59s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 6 macroF1=0.99706. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_cnn_seed44
+2026-10-29 01:16:38    train cnn task1 seed 45
+2026-10-29 01:17:55    done cnn task1 seed 45 in 76s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 9 macroF1=0.99801. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_cnn_seed45
+2026-10-29 01:17:55    train cnn task1 seed 46
+2026-10-29 01:18:55    done cnn task1 seed 46 in 60s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 7 macroF1=0.99714. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_cnn_seed46
+2026-10-29 01:18:55    train lstm task1 seed 42
+2026-10-29 01:32:27    done lstm task1 seed 42 in 812s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 3 macroF1=0.34766. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_lstm_seed42
+2026-10-29 01:32:27    train lstm task1 seed 43
+2026-10-29 01:45:58    done lstm task1 seed 43 in 812s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 4 macroF1=0.34766. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_lstm_seed43
+2026-10-29 01:45:58    train lstm task1 seed 44
+2026-10-29 01:59:38    done lstm task1 seed 44 in 820s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 2 macroF1=0.34766. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_lstm_seed44
+2026-10-29 01:59:38    train lstm task1 seed 45
+2026-10-29 02:13:11    done lstm task1 seed 45 in 813s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 2 macroF1=0.34766. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_lstm_seed45
+2026-10-29 02:13:11    train lstm task1 seed 46
+2026-10-29 02:26:41    done lstm task1 seed 46 in 810s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 2 macroF1=0.34766. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_lstm_seed46
+2026-10-29 02:26:41    train transformer task1 seed 42
+2026-10-29 02:29:24    done transformer task1 seed 42 in 163s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 7 macroF1=0.99563. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_transformer_seed42
+2026-10-29 02:29:24    train transformer task1 seed 43
+2026-10-29 02:31:35    done transformer task1 seed 43 in 132s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 7 macroF1=0.99444. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_transformer_seed43
+2026-10-29 02:31:35    train transformer task1 seed 44
+2026-10-29 02:34:01    done transformer task1 seed 44 in 145s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 8 macroF1=0.99508. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_transformer_seed44
+2026-10-29 02:34:01    train transformer task1 seed 45
+2026-10-29 02:36:58    done transformer task1 seed 45 in 177s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 9 macroF1=0.99523. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_transformer_seed45
+2026-10-29 02:36:58    train transformer task1 seed 46
+2026-10-29 02:40:04    done transformer task1 seed 46 in 186s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 8 macroF1=0.99269. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_transformer_seed46
+2026-10-29 02:40:04    train no_cfe task1 seed 42
+2026-10-29 02:46:10    done no_cfe task1 seed 42 in 366s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 6 macroF1=0.99738. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_no_cfe_seed42
+2026-10-29 02:46:10    train no_cfe task1 seed 43
+2026-10-29 02:55:10    done no_cfe task1 seed 43 in 540s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 6 macroF1=0.99690. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_no_cfe_seed43
+2026-10-29 02:55:10    train no_cfe task1 seed 44
+2026-10-29 03:01:47    done no_cfe task1 seed 44 in 397s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 8 macroF1=0.99682. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_no_cfe_seed44
+2026-10-29 03:01:47    train no_cfe task1 seed 45
+2026-10-29 03:06:52    done no_cfe task1 seed 45 in 305s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 5 macroF1=0.99603. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_no_cfe_seed45
+2026-10-29 03:06:52    train no_cfe task1 seed 46
+2026-10-29 03:12:30    done no_cfe task1 seed 46 in 338s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 7 macroF1=0.99738. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_no_cfe_seed46
+2026-10-29 03:12:30    train no_pwp task1 seed 42
+2026-10-29 03:20:24    done no_pwp task1 seed 42 in 475s  STOP: epochs_completed. Best epoch 9 macroF1=0.99706. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_no_pwp_seed42
+2026-10-29 03:20:24    train no_pwp task1 seed 43
+2026-10-29 03:27:26    done no_pwp task1 seed 43 in 422s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 8 macroF1=0.99738. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_no_pwp_seed43
+2026-10-29 03:27:26    train no_pwp task1 seed 44
+2026-10-29 03:31:24    done no_pwp task1 seed 44 in 237s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 4 macroF1=0.99539. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_no_pwp_seed44
+2026-10-29 03:31:24    train no_pwp task1 seed 45
+2026-10-29 03:38:27    done no_pwp task1 seed 45 in 423s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 9 macroF1=0.99690. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_no_pwp_seed45
+2026-10-29 03:38:27    train no_pwp task1 seed 46
+2026-10-29 03:45:28    done no_pwp task1 seed 46 in 421s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 9 macroF1=0.99809. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_no_pwp_seed46
+2026-10-29 03:45:28    train single_branch task1 seed 42
+2026-10-29 03:47:16    done single_branch task1 seed 42 in 108s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 6 macroF1=0.99658. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_single_branch_seed42
+2026-10-29 03:47:16    train single_branch task1 seed 43
+2026-10-29 03:49:04    done single_branch task1 seed 43 in 108s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 5 macroF1=0.99579. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_single_branch_seed43
+2026-10-29 03:49:04    train single_branch task1 seed 44
+2026-10-29 03:51:09    done single_branch task1 seed 44 in 125s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 7 macroF1=0.99627. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_single_branch_seed44
+2026-10-29 03:51:09    train single_branch task1 seed 45
+2026-10-29 03:52:57    done single_branch task1 seed 45 in 108s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 5 macroF1=0.99634. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_single_branch_seed45
+2026-10-29 03:52:57    train single_branch task1 seed 46
+2026-10-29 03:55:35    done single_branch task1 seed 46 in 158s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 9 macroF1=0.99762. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_single_branch_seed46
+2026-10-29 03:55:35    train mlp task2 seed 42
+2026-10-29 03:56:15    done mlp task2 seed 42 in 40s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 4 macroF1=0.97630. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_mlp_seed42
+2026-10-29 03:56:15    train mlp task2 seed 43
+2026-10-29 03:57:09    done mlp task2 seed 43 in 54s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 6 macroF1=0.97685. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_mlp_seed43
+2026-10-29 03:57:09    train mlp task2 seed 44
+2026-10-29 03:57:55    done mlp task2 seed 44 in 46s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 8 macroF1=0.97864. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_mlp_seed44
+2026-10-29 03:57:55    train mlp task2 seed 45
+2026-10-29 03:58:35    done mlp task2 seed 45 in 40s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 4 macroF1=0.97823. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_mlp_seed45
+2026-10-29 03:58:35    train mlp task2 seed 46
+2026-10-29 03:59:15    done mlp task2 seed 46 in 39s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 5 macroF1=0.97815. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_mlp_seed46
+2026-10-29 03:59:15    train cnn task2 seed 42
+2026-10-29 04:00:37    done cnn task2 seed 42 in 82s  STOP: epochs_completed. Best epoch 10 macroF1=0.98133. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_cnn_seed42
+2026-10-29 04:00:37    train cnn task2 seed 43
+2026-10-29 04:02:00    done cnn task2 seed 43 in 84s  STOP: epochs_completed. Best epoch 10 macroF1=0.98388. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_cnn_seed43
+2026-10-29 04:02:00    train cnn task2 seed 44
+2026-10-29 04:03:21    done cnn task2 seed 44 in 81s  STOP: epochs_completed. Best epoch 9 macroF1=0.98108. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_cnn_seed44
+2026-10-29 04:03:21    train cnn task2 seed 45
+2026-10-29 04:04:44    done cnn task2 seed 45 in 83s  STOP: epochs_completed. Best epoch 8 macroF1=0.98654. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_cnn_seed45
+2026-10-29 04:04:44    train cnn task2 seed 46
+2026-10-29 04:05:59    done cnn task2 seed 46 in 76s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 9 macroF1=0.97933. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_cnn_seed46
+2026-10-29 04:05:59    train lstm task2 seed 42
+2026-10-29 04:19:30    done lstm task2 seed 42 in 810s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 4 macroF1=0.17383. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_lstm_seed42
+2026-10-29 04:19:30    train lstm task2 seed 43
+2026-10-29 04:32:57    done lstm task2 seed 43 in 808s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 4 macroF1=0.17383. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_lstm_seed43
+2026-10-29 04:32:57    train lstm task2 seed 44
+2026-10-29 04:46:25    done lstm task2 seed 44 in 808s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 4 macroF1=0.17383. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_lstm_seed44
+2026-10-29 04:46:25    train lstm task2 seed 45
+2026-10-29 04:59:44    done lstm task2 seed 45 in 799s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 2 macroF1=0.17383. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_lstm_seed45
+2026-10-29 04:59:44    train lstm task2 seed 46
+2026-10-29 05:13:06    done lstm task2 seed 46 in 803s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 4 macroF1=0.17383. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_lstm_seed46
+2026-10-29 05:13:06    train transformer task2 seed 42
+2026-10-29 05:15:33    done transformer task2 seed 42 in 147s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 6 macroF1=0.94929. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_transformer_seed42
+2026-10-29 05:15:33    train transformer task2 seed 43
+2026-10-29 05:17:29    done transformer task2 seed 43 in 116s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 4 macroF1=0.92552. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_transformer_seed43
+2026-10-29 05:17:29    train transformer task2 seed 44
+2026-10-29 05:20:10    done transformer task2 seed 44 in 160s  STOP: epochs_completed. Best epoch 9 macroF1=0.93210. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_transformer_seed44
+2026-10-29 05:20:10    train transformer task2 seed 45
+2026-10-29 05:22:53    done transformer task2 seed 45 in 164s  STOP: epochs_completed. Best epoch 9 macroF1=0.91871. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_transformer_seed45
+2026-10-29 05:22:53    train transformer task2 seed 46
+2026-10-29 05:25:37    done transformer task2 seed 46 in 163s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 7 macroF1=0.92188. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_transformer_seed46
+2026-10-29 05:25:37    train no_cfe task2 seed 42
+2026-10-29 05:30:16    done no_cfe task2 seed 42 in 280s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 3 macroF1=0.95302. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_no_cfe_seed42
+2026-10-29 05:30:16    train no_cfe task2 seed 43
+2026-10-29 05:37:56    done no_cfe task2 seed 43 in 460s  STOP: epochs_completed. Best epoch 9 macroF1=0.96670. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_no_cfe_seed43
+2026-10-29 05:37:56    train no_cfe task2 seed 44
+2026-10-29 05:45:36    done no_cfe task2 seed 44 in 460s  STOP: epochs_completed. Best epoch 9 macroF1=0.97036. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_no_cfe_seed44
+2026-10-29 05:45:36    train no_cfe task2 seed 45
+2026-10-29 05:53:17    done no_cfe task2 seed 45 in 461s  STOP: epochs_completed. Best epoch 8 macroF1=0.97009. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_no_cfe_seed45
+2026-10-29 05:53:17    train no_cfe task2 seed 46
+2026-10-29 06:01:16    done no_cfe task2 seed 46 in 479s  STOP: epochs_completed. Best epoch 8 macroF1=0.97055. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_no_cfe_seed46
+2026-10-29 06:01:16    train no_pwp task2 seed 42
+2026-10-31 18:17:09  PREFLIGHT (no training)
+2026-10-31 18:17:12    KDDTest+ 22,544 rows, classes {'Normal': 9711, 'DoS/DDoS': 7460, 'Recon': 2421, 'Exploits': 2952}
+2026-10-31 18:17:17    reproduce Stage 4 task1: 0.779435 vs 0.779435 -> True
+2026-10-31 18:17:20    reproduce Stage 4 task2: 0.691039 vs 0.691039 -> True
+2026-10-31 18:17:21    full          forward OK, 317,986 parameters
+2026-10-31 18:17:21    mlp           forward OK, 70,274 parameters
+2026-10-31 18:17:21    cnn           forward OK, 56,194 parameters
+2026-10-31 18:17:21    lstm_rows     forward OK, 53,378 parameters
+2026-10-31 18:17:21    transformer   forward OK, 100,226 parameters
+2026-10-31 18:17:21    no_cfe        forward OK, 305,506 parameters
+2026-10-31 18:17:21    no_pwp        forward OK, 317,986 parameters
+2026-10-31 18:17:21    single_branch forward OK, 115,074 parameters
+2026-10-31 18:17:21  PREFLIGHT PASS
+2026-10-31 18:17:21  preflight finished in 12s
+2026-10-31 18:17:21  TRAIN: 20 runs pending
+2026-10-31 18:17:21    train lstm_rows task1 seed 42
+2026-10-31 18:18:21    done lstm_rows task1 seed 42 in 59s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 8 macroF1=0.99118. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_lstm_rows_seed42
+2026-10-31 18:18:21    train lstm_rows task1 seed 43
+2026-10-31 18:19:32    done lstm_rows task1 seed 43 in 72s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 9 macroF1=0.99150. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_lstm_rows_seed43
+2026-10-31 18:19:32    train lstm_rows task1 seed 44
+2026-10-31 18:21:23    done lstm_rows task1 seed 44 in 110s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 8 macroF1=0.99070. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_lstm_rows_seed44
+2026-10-31 18:21:23    train lstm_rows task1 seed 45
+2026-10-31 18:24:10    done lstm_rows task1 seed 45 in 167s  STOP: epochs_completed. Best epoch 10 macroF1=0.99118. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_lstm_rows_seed45
+2026-10-31 18:24:10    train lstm_rows task1 seed 46
+2026-10-31 18:27:06    done lstm_rows task1 seed 46 in 176s  STOP: epochs_completed. Best epoch 10 macroF1=0.99380. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task1_binary\M1\train_paper_lstm_rows_seed46
+2026-10-31 18:27:06    train lstm_rows task2 seed 42
+2026-10-31 18:30:10    done lstm_rows task2 seed 42 in 184s  STOP: epochs_completed. Best epoch 8 macroF1=0.89689. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_lstm_rows_seed42
+2026-10-31 18:30:10    train lstm_rows task2 seed 43
+2026-10-31 18:32:50    done lstm_rows task2 seed 43 in 160s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 10 macroF1=0.89175. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_lstm_rows_seed43
+2026-10-31 18:32:50    train lstm_rows task2 seed 44
+2026-10-31 18:35:38    done lstm_rows task2 seed 44 in 168s  STOP: epochs_completed. Best epoch 9 macroF1=0.89148. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_lstm_rows_seed44
+2026-10-31 18:35:38    train lstm_rows task2 seed 45
+2026-10-31 18:38:38    done lstm_rows task2 seed 45 in 180s  STOP: epochs_completed. Best epoch 8 macroF1=0.87752. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_lstm_rows_seed45
+2026-10-31 18:38:38    train lstm_rows task2 seed 46
+2026-10-31 18:41:33    done lstm_rows task2 seed 46 in 175s  STOP: epochs_completed. Best epoch 10 macroF1=0.89080. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_lstm_rows_seed46
+2026-10-31 18:41:33    train no_pwp task2 seed 42 (resume)
+2026-10-31 18:45:23    done no_pwp task2 seed 42 in 230s  STOP: epochs_completed. Best epoch 10 macroF1=0.98222. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_no_pwp_seed42
+2026-10-31 18:45:23    train no_pwp task2 seed 43
+2026-10-31 19:53:45    done no_pwp task2 seed 43 in 4102s  STOP: epochs_completed. Best epoch 10 macroF1=0.97929. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_no_pwp_seed43
+2026-10-31 19:53:45    train no_pwp task2 seed 44
+2026-10-31 20:08:24    done no_pwp task2 seed 44 in 880s  STOP: epochs_completed. Best epoch 9 macroF1=0.97426. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_no_pwp_seed44
+2026-10-31 20:08:24    train no_pwp task2 seed 45
+2026-10-31 20:18:31    done no_pwp task2 seed 45 in 607s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 3 macroF1=0.96364. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_no_pwp_seed45
+2026-10-31 20:18:31    train no_pwp task2 seed 46
+2026-10-31 20:37:40    done no_pwp task2 seed 46 in 1149s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 7 macroF1=0.98173. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_no_pwp_seed46
+2026-10-31 20:37:40    train single_branch task2 seed 42
+2026-10-31 20:42:52    done single_branch task2 seed 42 in 312s  STOP: epochs_completed. Best epoch 8 macroF1=0.97175. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_single_branch_seed42
+2026-10-31 20:42:52    train single_branch task2 seed 43
+2026-10-31 20:46:49    done single_branch task2 seed 43 in 237s  STOP: epochs_completed. Best epoch 9 macroF1=0.96192. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_single_branch_seed43
+2026-10-31 20:46:49    train single_branch task2 seed 44
+2026-10-31 20:48:17    done single_branch task2 seed 44 in 89s  STOP: early_stop: 3 epochs without +0.001 macro-F1. Best epoch 1 macroF1=0.90322. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_single_branch_seed44
+2026-10-31 20:48:17    train single_branch task2 seed 45
+2026-10-31 20:52:28    done single_branch task2 seed 45 in 250s  STOP: epochs_completed. Best epoch 10 macroF1=0.96332. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_single_branch_seed45
+2026-10-31 20:52:28    train single_branch task2 seed 46
+2026-10-31 20:55:47    done single_branch task2 seed 46 in 200s  STOP: epochs_completed. Best epoch 9 macroF1=0.96791. RUN=C:\IDS_task1_binary\ids_v2_framework\runs\task2_multiclass\M1\train_paper_single_branch_seed46
+2026-10-31 20:55:47  train finished in 9506s
+2026-10-31 20:55:47  EVALUATE: internal sealed test (once per run) + KDDTest+
+2026-10-31 21:09:35  EVALUATE: internal sealed test (once per run) + KDDTest+
+2026-10-31 21:09:59    task1 full          seed 42: internal 0.9983  KDDTest+ 0.7794
+2026-10-31 21:10:07    task1 full          seed 43: internal 0.9984  KDDTest+ 0.8083
+2026-10-31 21:10:14    task1 full          seed 44: internal 0.9980  KDDTest+ 0.7987
+2026-10-31 21:10:19    task1 full          seed 45: internal 0.9974  KDDTest+ 0.7775
+2026-10-31 21:10:26    task1 full          seed 46: internal 0.9980  KDDTest+ 0.8038
+2026-10-31 21:10:27    task1 mlp           seed 42: internal 0.9983  KDDTest+ 0.7932
+2026-10-31 21:10:27    task1 mlp           seed 43: internal 0.9981  KDDTest+ 0.7902
+2026-10-31 21:10:27    task1 mlp           seed 44: internal 0.9984  KDDTest+ 0.7785
+2026-10-31 21:10:28    task1 mlp           seed 45: internal 0.9983  KDDTest+ 0.7955
+2026-10-31 21:10:28    task1 mlp           seed 46: internal 0.9974  KDDTest+ 0.7822
+2026-10-31 21:10:29    task1 cnn           seed 42: internal 0.9983  KDDTest+ 0.7870
+2026-10-31 21:10:30    task1 cnn           seed 43: internal 0.9985  KDDTest+ 0.7948
+2026-10-31 21:10:31    task1 cnn           seed 44: internal 0.9979  KDDTest+ 0.7825
+2026-10-31 21:10:32    task1 cnn           seed 45: internal 0.9980  KDDTest+ 0.7835
+2026-10-31 21:10:32    task1 cnn           seed 46: internal 0.9984  KDDTest+ 0.8173
+2026-10-31 21:10:33    task1 lstm_rows     seed 42: internal 0.9921  KDDTest+ 0.7531
+2026-10-31 21:10:34    task1 lstm_rows     seed 43: internal 0.9921  KDDTest+ 0.7427
+2026-10-31 21:10:35    task1 lstm_rows     seed 44: internal 0.9919  KDDTest+ 0.7628
+2026-10-31 21:10:35    task1 lstm_rows     seed 45: internal 0.9917  KDDTest+ 0.7472
+2026-10-31 21:10:36    task1 lstm_rows     seed 46: internal 0.9942  KDDTest+ 0.7564
+2026-10-31 21:10:38    task1 transformer   seed 42: internal 0.9964  KDDTest+ 0.7922
+2026-10-31 21:10:40    task1 transformer   seed 43: internal 0.9959  KDDTest+ 0.7658
+2026-10-31 21:10:42    task1 transformer   seed 44: internal 0.9960  KDDTest+ 0.8077
+2026-10-31 21:10:44    task1 transformer   seed 45: internal 0.9963  KDDTest+ 0.7977
+2026-10-31 21:10:45    task1 transformer   seed 46: internal 0.9933  KDDTest+ 0.8115
+2026-10-31 21:10:51    task1 no_cfe        seed 42: internal 0.9981  KDDTest+ 0.7844
+2026-10-31 21:10:57    task1 no_cfe        seed 43: internal 0.9978  KDDTest+ 0.7838
+2026-10-31 21:11:03    task1 no_cfe        seed 44: internal 0.9974  KDDTest+ 0.8200
+2026-10-31 21:11:13    task1 no_cfe        seed 45: internal 0.9970  KDDTest+ 0.8019
+2026-10-31 21:11:22    task1 no_cfe        seed 46: internal 0.9980  KDDTest+ 0.7852
+2026-10-31 21:11:30    task1 no_pwp        seed 42: internal 0.9978  KDDTest+ 0.7797
+2026-10-31 21:11:39    task1 no_pwp        seed 43: internal 0.9975  KDDTest+ 0.7770
+2026-10-31 21:11:48    task1 no_pwp        seed 44: internal 0.9962  KDDTest+ 0.7672
+2026-10-31 21:11:57    task1 no_pwp        seed 45: internal 0.9972  KDDTest+ 0.7821
+2026-10-31 21:12:06    task1 no_pwp        seed 46: internal 0.9980  KDDTest+ 0.7882
+2026-10-31 21:12:09    task1 single_branch seed 42: internal 0.9966  KDDTest+ 0.7910
+2026-10-31 21:12:12    task1 single_branch seed 43: internal 0.9975  KDDTest+ 0.7794
+2026-10-31 21:12:15    task1 single_branch seed 44: internal 0.9971  KDDTest+ 0.7985
+2026-10-31 21:12:18    task1 single_branch seed 45: internal 0.9957  KDDTest+ 0.7748
+2026-10-31 21:12:21    task1 single_branch seed 46: internal 0.9974  KDDTest+ 0.7814
+2026-10-31 21:12:29    task2 full          seed 42: internal 0.9806  KDDTest+ 0.6910
+2026-10-31 21:12:34    task2 full          seed 43: internal 0.9664  KDDTest+ 0.6151
+2026-10-31 21:12:38    task2 full          seed 44: internal 0.9793  KDDTest+ 0.6587
+2026-10-31 21:12:45    task2 full          seed 45: internal 0.9724  KDDTest+ 0.6704
+2026-10-31 21:12:49    task2 full          seed 46: internal 0.9786  KDDTest+ 0.6166
+2026-10-31 21:12:50    task2 mlp           seed 42: internal 0.9655  KDDTest+ 0.6401
+2026-10-31 21:12:50    task2 mlp           seed 43: internal 0.9745  KDDTest+ 0.6314
+2026-10-31 21:12:50    task2 mlp           seed 44: internal 0.9733  KDDTest+ 0.6468
+2026-10-31 21:12:50    task2 mlp           seed 45: internal 0.9674  KDDTest+ 0.6343
+2026-10-31 21:12:50    task2 mlp           seed 46: internal 0.9717  KDDTest+ 0.6112
+2026-10-31 21:12:51    task2 cnn           seed 42: internal 0.9835  KDDTest+ 0.6577
+2026-10-31 21:12:51    task2 cnn           seed 43: internal 0.9867  KDDTest+ 0.6671
+2026-10-31 21:12:51    task2 cnn           seed 44: internal 0.9850  KDDTest+ 0.6396
+2026-10-31 21:12:52    task2 cnn           seed 45: internal 0.9853  KDDTest+ 0.6186
+2026-10-31 21:12:52    task2 cnn           seed 46: internal 0.9835  KDDTest+ 0.6415
+2026-10-31 21:12:52    task2 lstm_rows     seed 42: internal 0.9039  KDDTest+ 0.6023
+2026-10-31 21:12:53    task2 lstm_rows     seed 43: internal 0.8947  KDDTest+ 0.5661
+2026-10-31 21:12:53    task2 lstm_rows     seed 44: internal 0.9032  KDDTest+ 0.5774
+2026-10-31 21:12:53    task2 lstm_rows     seed 45: internal 0.8714  KDDTest+ 0.5678
+2026-10-31 21:12:53    task2 lstm_rows     seed 46: internal 0.8971  KDDTest+ 0.5862
+2026-10-31 21:12:55    task2 transformer   seed 42: internal 0.9549  KDDTest+ 0.6517
+2026-10-31 21:12:57    task2 transformer   seed 43: internal 0.9186  KDDTest+ 0.5627
+2026-10-31 21:12:59    task2 transformer   seed 44: internal 0.9355  KDDTest+ 0.6427
+2026-10-31 21:13:01    task2 transformer   seed 45: internal 0.9148  KDDTest+ 0.6550
+2026-10-31 21:13:03    task2 transformer   seed 46: internal 0.9055  KDDTest+ 0.5863
+2026-10-31 21:13:09    task2 no_cfe        seed 42: internal 0.9468  KDDTest+ 0.6180
+2026-10-31 21:13:15    task2 no_cfe        seed 43: internal 0.9812  KDDTest+ 0.6624
+2026-10-31 21:13:21    task2 no_cfe        seed 44: internal 0.9758  KDDTest+ 0.6524
+2026-10-31 21:13:27    task2 no_cfe        seed 45: internal 0.9570  KDDTest+ 0.6224
+2026-10-31 21:13:33    task2 no_cfe        seed 46: internal 0.9760  KDDTest+ 0.6073
+2026-10-31 21:13:39    task2 no_pwp        seed 42: internal 0.9819  KDDTest+ 0.6998
+2026-10-31 21:13:45    task2 no_pwp        seed 43: internal 0.9788  KDDTest+ 0.6429
+2026-10-31 21:13:51    task2 no_pwp        seed 44: internal 0.9710  KDDTest+ 0.6258
+2026-10-31 21:13:57    task2 no_pwp        seed 45: internal 0.9341  KDDTest+ 0.5818
+2026-10-31 21:14:03    task2 no_pwp        seed 46: internal 0.9788  KDDTest+ 0.5921
+2026-10-31 21:14:05    task2 single_branch seed 42: internal 0.9756  KDDTest+ 0.6150
+2026-10-31 21:14:07    task2 single_branch seed 43: internal 0.9696  KDDTest+ 0.6237
+2026-10-31 21:14:09    task2 single_branch seed 44: internal 0.8905  KDDTest+ 0.6630
+2026-10-31 21:14:11    task2 single_branch seed 45: internal 0.9678  KDDTest+ 0.5706
+2026-10-31 21:14:13    task2 single_branch seed 46: internal 0.9757  KDDTest+ 0.6223
+2026-10-31 21:14:13  evaluate finished in 278s
+2026-10-31 21:16:47  REPORT: 80 evaluated runs -> deep_baselines_ablations.csv, deep_summary_paired.csv, deep_audit.md
+2026-10-31 21:16:47  report finished in 1s

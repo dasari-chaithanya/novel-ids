@@ -1,0 +1,141 @@
+{
+ "partition": "validation",
+ "sealed_tests_read": false,
+ "inputs": {
+  "m1_nsl": {
+   "rows": 12641,
+   "max_abs_diff": 0.0,
+   "rows_not_bit_identical": 0,
+   "labels_parsed": 12641,
+   "label_binary_agreement": true
+  },
+  "m2_unsw": {
+   "rows": 253105,
+   "max_abs_diff": 0.0,
+   "rows_not_bit_identical": 0,
+   "labels_parsed": 253105,
+   "label_binary_agreement": true
+  },
+  "m3_nsl": {
+   "rows": 12641,
+   "max_abs_diff": 0.0,
+   "rows_not_bit_identical": 0,
+   "labels_parsed": 12641,
+   "label_binary_agreement": true,
+   "mask_identical": true
+  },
+  "m3_unsw": {
+   "rows": 253105,
+   "max_abs_diff": 0.0,
+   "rows_not_bit_identical": 0,
+   "labels_parsed": 253105,
+   "label_binary_agreement": true,
+   "mask_identical": true
+  }
+ },
+ "models": {
+  "task1_m1": {
+   "rows": 12641,
+   "website": {
+    "tp": 5893,
+    "tn": 6728,
+    "fp": 9,
+    "fn": 11
+   },
+   "checkpoint_val": {
+    "tp": 5893,
+    "tn": 6728,
+    "fp": 9,
+    "fn": 11
+   },
+   "match": true
+  },
+  "task2_m1": {
+   "rows": 12641,
+   "website": {
+    "macro_f1": 0.982628,
+    "accuracy": 0.997627
+   },
+   "checkpoint_val": {
+    "macro_f1": 0.982628,
+    "accuracy": 0.997627
+   },
+   "match": true
+  },
+  "task1_m2": {
+   "rows": 253105,
+   "website": {
+    "tp": 29699,
+    "tn": 221386,
+    "fp": 655,
+    "fn": 1365
+   },
+   "checkpoint_val": {
+    "tp": 29699,
+    "tn": 221386,
+    "fp": 655,
+    "fn": 1365
+   },
+   "match": true
+  },
+  "task2_m2": {
+   "rows": 253105,
+   "website": {
+    "macro_f1": 0.636894,
+    "accuracy": 0.977219
+   },
+   "checkpoint_val": {
+    "macro_f1": 0.636894,
+    "accuracy": 0.977219
+   },
+   "match": true
+  },
+  "task1_m3_b1": {
+   "rows": 265746,
+   "website": {
+    "tp": 36725,
+    "tn": 225348,
+    "fp": 3430,
+    "fn": 243
+   },
+   "checkpoint_val": {
+    "tp": 36725,
+    "tn": 225348,
+    "fp": 3430,
+    "fn": 243
+   },
+   "match": true
+  },
+  "task1_m3_b2": {
+   "rows": 265746,
+   "website": {
+    "tp": 36772,
+    "tn": 225316,
+    "fp": 3462,
+    "fn": 196
+   },
+   "checkpoint_val": {
+    "tp": 36772,
+    "tn": 225316,
+    "fp": 3462,
+    "fn": 196
+   },
+   "match": true
+  },
+  "task2_m3": {
+   "rows": 265746,
+   "website": {
+    "macro_f1": 0.708009,
+    "accuracy": 0.975394
+   },
+   "checkpoint_val": {
+    "macro_f1": 0.708009,
+    "accuracy": 0.975394
+   },
+   "match": true
+  }
+ },
+ "device": "cuda",
+ "precision": "bf16-autocast",
+ "tensor_parity": "PASS"
+}

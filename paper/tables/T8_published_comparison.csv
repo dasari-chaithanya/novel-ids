@@ -1,0 +1,11 @@
+Model,Task,Internal test,KDDTest+,Protocol
+IDS-MTran (ours),Task 1,0.9980 ± 0.0004,0.794 ± 0.014,"group-disjoint split, 5 seeds"
+IDS-MTran (ours),Task 2,0.9755 ± 0.0059,0.650 ± 0.034,"group-disjoint split, 5 seeds"
+CNN (ours),Task 1,0.9982 ± 0.0002,0.793 ± 0.014,"group-disjoint split, 5 seeds"
+CNN (ours),Task 2,0.9848 ± 0.0014,0.645 ± 0.019,"group-disjoint split, 5 seeds"
+MLP (ours),Task 1,0.9981 ± 0.0004,0.788 ± 0.007,"group-disjoint split, 5 seeds"
+MLP (ours),Task 2,0.9705 ± 0.0039,0.633 ± 0.013,"group-disjoint split, 5 seeds"
+IDS-MTran (Xi et al. 2024),NSL-KDD binary,F1 99.05%,—,split not stated; single run
+IDS-MTran (Xi et al. 2024),NSL-KDD 5-class,F1 99.09%,—,split not stated; single run
+IDS-MTran (Xi et al. 2024),UNSW-NB15 multiclass,F1 99.1%,—,split not stated; single run
+IDS-MTran (ours),UNSW-NB15 (M2) Task 2,0.6518,—,"group-disjoint split, 1 seed"

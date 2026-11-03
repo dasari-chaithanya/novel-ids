@@ -1,0 +1,116 @@
+{
+ "checks": [
+  {
+   "check": "KDDTest+ task1 full IDS-MTran seed 42 reproduces Stage 4",
+   "got": 0.779435,
+   "stage4": 0.779435,
+   "pass": true
+  },
+  {
+   "check": "KDDTest+ task2 full IDS-MTran seed 42 reproduces Stage 4",
+   "got": 0.691039,
+   "stage4": 0.691039,
+   "pass": true
+  },
+  {
+   "check": "full IDS-MTran task1 seed 42 present",
+   "pass": true
+  },
+  {
+   "check": "full IDS-MTran task1 seed 43 present",
+   "pass": true
+  },
+  {
+   "check": "full IDS-MTran task1 seed 44 present",
+   "pass": true
+  },
+  {
+   "check": "full IDS-MTran task1 seed 45 present",
+   "pass": true
+  },
+  {
+   "check": "full IDS-MTran task1 seed 46 present",
+   "pass": true
+  },
+  {
+   "check": "full IDS-MTran task2 seed 42 present",
+   "pass": true
+  },
+  {
+   "check": "full IDS-MTran task2 seed 43 present",
+   "pass": true
+  },
+  {
+   "check": "full IDS-MTran task2 seed 44 present",
+   "pass": true
+  },
+  {
+   "check": "full IDS-MTran task2 seed 45 present",
+   "pass": true
+  },
+  {
+   "check": "full IDS-MTran task2 seed 46 present",
+   "pass": true
+  }
+ ],
+ "kddtest": {
+  "rows": 22544,
+  "sha256": "fa46b0935342616aa83b7c2578db355b6a7aaabbc492248172c7a1e8b7ab8f84",
+  "class_counts": {
+   "Normal": 9711,
+   "DoS/DDoS": 7460,
+   "Recon": 2421,
+   "Exploits": 2952
+  },
+  "duplicates": {
+   "rows": 22544,
+   "feature_match_in_KDDTrain+": 664,
+   "feature_and_label_match_in_KDDTrain+": 617,
+   "feature_match_in_M1_train_partition": 521,
+   "share_feature_match_KDDTrain+": 0.029454,
+   "rows_with_unseen_categories": 0,
+   "class_counts": {
+    "Normal": 9711,
+    "DoS/DDoS": 7460,
+    "Recon": 2421,
+    "Exploits": 2952
+   }
+  },
+  "label_handling": "all 38 KDDTest+ attack names map to the four V2 families present in training (unseen attack types such as mscan, apache2, snmpguess join their family); no row excluded; macro-F1 over the 4 classes, all present"
+ },
+ "variants": {
+  "full": {
+   "params_binary": 317986,
+   "note": ""
+  },
+  "mlp": {
+   "params_binary": 70274,
+   "note": ""
+  },
+  "cnn": {
+   "params_binary": 56194,
+   "note": ""
+  },
+  "lstm_rows": {
+   "params_binary": 53378,
+   "note": ""
+  },
+  "transformer": {
+   "params_binary": 100226,
+   "note": ""
+  },
+  "no_cfe": {
+   "params_binary": 305506,
+   "note": "CFE (concat + linear + LayerNorm + residual) replaced by the plain mean of the three branch outputs; removes the fusion layer's parameters."
+  },
+  "no_pwp": {
+   "params_binary": 317986,
+   "note": "PwP (avg-pool + upsample residual, 0 parameters) removed from all three branches; parameter count unchanged."
+  },
+  "single_branch": {
+   "params_binary": 115074,
+   "note": "Only the P2 path (3x3 dilated conv + PwP) and one Transformer branch; no top-down fusion, no CFE; about one third of the encoder parameters."
+  }
+ },
+ "all_pass": true
+}

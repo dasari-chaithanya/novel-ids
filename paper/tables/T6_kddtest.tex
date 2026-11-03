@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Official NSL-KDD KDDTest+ (M1 models): macro-F1 and Task 1 detection of seen vs unseen attack types}
+\label{tab:T6_kddtest}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Model & T1 macro-F1 & T2 macro-F1 & Detect seen types & Detect unseen types & False alarms \\
+\midrule
+IDS-MTran & 0.794 $\pm$ 0.014 & 0.650 $\pm$ 0.034 & 0.784 & 0.428 & 5.6\% \\
+MLP & 0.788 $\pm$ 0.007 & 0.633 $\pm$ 0.013 & 0.786 & 0.434 & 7.4\% \\
+CNN & 0.793 $\pm$ 0.014 & 0.645 $\pm$ 0.019 & 0.796 & 0.437 & 7.3\% \\
+LSTM (rows) & 0.752 $\pm$ 0.008 & 0.580 $\pm$ 0.015 & 0.770 & 0.268 & 7.6\% \\
+Plain Transformer & 0.795 $\pm$ 0.018 & 0.620 $\pm$ 0.042 & 0.801 & 0.451 & 7.8\% \\
+IDS-MTran w/o CFE & 0.795 $\pm$ 0.016 & 0.632 $\pm$ 0.024 & 0.789 & 0.456 & 6.8\% \\
+IDS-MTran w/o PwP & 0.779 $\pm$ 0.008 & 0.628 $\pm$ 0.047 & 0.769 & 0.377 & 5.6\% \\
+IDS-MTran single branch & 0.785 $\pm$ 0.010 & 0.619 $\pm$ 0.033 & 0.776 & 0.399 & 5.7\% \\
+XGBoost & 0.796 $\pm$ 0.002 & 0.634 $\pm$ 0.001 & 0.774 & 0.395 & 2.8\% \\
+Random forest & 0.772 $\pm$ 0.008 & 0.606 $\pm$ 0.002 & 0.768 & 0.267 & 2.7\% \\
+Logistic regression & 0.745 & 0.608 & --- & --- & --- \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\footnotesize 3,750 of 12,833 attack rows are 17 types absent from KDDTrain+; 664 rows (2.9\%) duplicate KDDTrain+ inputs. Results describe performance under the distribution shift KDDTest+ represents.
+\end{table}

@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Leakage study (XGBoost, train+val rows only, 3 re-splits): random row split vs group-disjoint split}
+\label{tab:T4_leakage}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Input & Task & Dev-test rows seen in train (random) & Random split & Group split & Inflation \\
+\midrule
+M1 & 1 & 0.0\% & 0.9990 $\pm$ 0.0001 & 0.9990 $\pm$ 0.0002 & -0.0000 \\
+M1 & 2 & 0.0\% & 0.9940 $\pm$ 0.0034 & 0.9941 $\pm$ 0.0011 & -0.0002 \\
+M2 & 1 & 22.2\% & 0.9902 $\pm$ 0.0002 & 0.9888 $\pm$ 0.0001 & +0.0014 \\
+M2 & 2 & 22.2\% & 0.6628 $\pm$ 0.0051 & 0.6677 $\pm$ 0.0106 & -0.0049 \\
+M3 & 1 & 54.0\% & 0.9832 $\pm$ 0.0005 & 0.9873 $\pm$ 0.0055 & -0.0041 \\
+M3 & 2 & 54.0\% & 0.7322 $\pm$ 0.0049 & 0.6698 $\pm$ 0.0377 & +0.0624 \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\footnotesize The sealed test was not used. Inflation = random $-$ group macro-F1.
+\end{table}

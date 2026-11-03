@@ -1,0 +1,25 @@
+{
+ "phase": "sealed_test_one_time",
+ "variant": "transformer",
+ "task": 1,
+ "seed": 45,
+ "test_sha256": "9e7f9f59eb73175e12d14a3ebca23f7729e14527d42ff09f74c232e7d403b46b",
+ "evaluated": "2026-10-31 21:10:43",
+ "checkpoint_epoch": 9,
+ "test_metrics": {
+  "tp": 5713,
+  "tn": 6801,
+  "fp": 9,
+  "fn": 37,
+  "accuracy": 0.996338,
+  "precision_malicious": 0.998427,
+  "recall_malicious": 0.993565,
+  "f1_malicious": 0.99599,
+  "precision_normal": 0.994589,
+  "recall_normal": 0.998678,
+  "f1_normal": 0.99663,
+  "macro_f1": 0.99631,
+  "fpr": 0.001322,
+  "pred_malicious_frac": 0.455573
+ }
+}

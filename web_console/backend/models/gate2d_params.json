@@ -1,0 +1,1317 @@
+{
+ "classes": [
+  "Normal",
+  "DoS/DDoS",
+  "Recon",
+  "Exploits",
+  "Backdoors",
+  "Generic/Fuzzers"
+ ],
+ "m1": {
+  "bad_range_cells": 0,
+  "grid": 144,
+  "numeric": [
+   {
+    "clip_hi": 10.59814757134568,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 10.59814757134568,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 14.601519468775356,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 14.601519468775356,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 12.33275011650065,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 12.33275011650065,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.0,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": true,
+    "log1p": true,
+    "max": 0.0,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 1.3862943611198906,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 1.3862943611198906,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.0,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": true,
+    "log1p": true,
+    "max": 0.0,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 3.4339872044851463,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 3.4339872044851463,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.16843476487759987,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.16843476487759987,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 1.791759469228055,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 1.791759469228055,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.0,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": true,
+    "log1p": true,
+    "max": 0.0,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 2.302585092994046,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 2.302585092994046,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 1.0986122886681098,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 1.0986122886681098,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.0,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": true,
+    "log1p": true,
+    "max": 0.0,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.0,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": true,
+    "log1p": true,
+    "max": 0.0,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.0,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": true,
+    "log1p": true,
+    "max": 0.0,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 6.238324625039508,
+    "clip_lo": 0.6931471805599453,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 6.238324625039508,
+    "min": 0.6931471805599453
+   },
+   {
+    "clip_hi": 6.238324625039508,
+    "clip_lo": 0.6931471805599453,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 6.238324625039508,
+    "min": 0.6931471805599453
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 5.545177444479562,
+    "clip_lo": 0.6931471805599453,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 5.545177444479562,
+    "min": 0.6931471805599453
+   },
+   {
+    "clip_hi": 5.545177444479562,
+    "clip_lo": 0.6931471805599453,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 5.545177444479562,
+    "min": 0.6931471805599453
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   }
+  ],
+  "offsets": {
+   "flag": 73,
+   "numeric": 84,
+   "proto": 0,
+   "service": 3
+  },
+  "pad": 22,
+  "params_sha256": "0b098f7c13f43566438a24632064d4af8a326f140b52a82a217af9ffc31f5b01",
+  "unseen_counts": {
+   "flag_test": 0,
+   "flag_train": 0,
+   "flag_val": 0,
+   "proto_test": 0,
+   "proto_train": 0,
+   "proto_val": 0,
+   "service_test": 0,
+   "service_train": 0,
+   "service_val": 0
+  },
+  "vocabs": {
+   "flag": [
+    "OTH",
+    "REJ",
+    "RSTO",
+    "RSTOS0",
+    "RSTR",
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "SF",
+    "SH"
+   ],
+   "protocol_type": [
+    "icmp",
+    "tcp",
+    "udp"
+   ],
+   "service": [
+    "IRC",
+    "X11",
+    "Z39_50",
+    "aol",
+    "auth",
+    "bgp",
+    "courier",
+    "csnet_ns",
+    "ctf",
+    "daytime",
+    "discard",
+    "domain",
+    "domain_u",
+    "echo",
+    "eco_i",
+    "ecr_i",
+    "efs",
+    "exec",
+    "finger",
+    "ftp",
+    "ftp_data",
+    "gopher",
+    "harvest",
+    "hostnames",
+    "http",
+    "http_2784",
+    "http_443",
+    "http_8001",
+    "imap4",
+    "iso_tsap",
+    "klogin",
+    "kshell",
+    "ldap",
+    "link",
+    "login",
+    "mtp",
+    "name",
+    "netbios_dgm",
+    "netbios_ns",
+    "netbios_ssn",
+    "netstat",
+    "nnsp",
+    "nntp",
+    "ntp_u",
+    "other",
+    "pm_dump",
+    "pop_2",
+    "pop_3",
+    "printer",
+    "private",
+    "red_i",
+    "remote_job",
+    "rje",
+    "shell",
+    "smtp",
+    "sql_net",
+    "ssh",
+    "sunrpc",
+    "supdup",
+    "systat",
+    "telnet",
+    "tftp_u",
+    "tim_i",
+    "time",
+    "urh_i",
+    "urp_i",
+    "uucp",
+    "uucp_path",
+    "vmnet",
+    "whois"
+   ]
+  },
+  "width": 122
+ },
+ "m2": {
+  "bad_range_cells": 0,
+  "grid": 225,
+  "indicators": [
+   "ct_flw_http_mthd",
+   "is_ftp_login",
+   "ct_ftp_cmd"
+  ],
+  "missing_transformed": {
+   "30": 0.0,
+   "31": 0.0,
+   "32": 0.0
+  },
+  "numeric": [
+   {
+    "clip_hi": 3.959095609613179,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 3.959095609613179,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 11.452859869327128,
+    "clip_lo": 3.8501476017100584,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 11.452859869327128,
+    "min": 3.8501476017100584
+   },
+   {
+    "clip_hi": 14.274330358623176,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 14.274330358623176,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 5.541263545158426,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 5.541263545158426,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 5.53338948872752,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 5.53338948872752,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 4.6160269281134845,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 4.6160269281134845,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 6.324358962381311,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 6.324358962381311,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 20.77775402317745,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 20.77775402317745,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 16.64347411443766,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 16.64347411443766,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 6.466144724237619,
+    "clip_lo": 0.6931471805599453,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 6.466144724237619,
+    "min": 0.6931471805599453
+   },
+   {
+    "clip_hi": 7.117205503164344,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 7.117205503164344,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 5.545177444479562,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 5.545177444479562,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 5.545177444479562,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 5.545177444479562,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 22.178994457808987,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 22.178994457808987,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 22.179005688149996,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 22.179005688149996,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 7.069023426578259,
+    "clip_lo": 3.367295829986474,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 7.069023426578259,
+    "min": 3.367295829986474
+   },
+   {
+    "clip_hi": 7.285506548522785,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 7.285506548522785,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 1.0986122886681098,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 1.0986122886681098,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 13.169798337985775,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 13.169798337985775,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 10.915731722473557,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 10.915731722473557,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 9.819389237699395,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 9.819389237699395,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 21.07691963371239,
+    "clip_lo": 21.075279129753564,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 21.07691963371239,
+    "min": 21.075279129753564
+   },
+   {
+    "clip_hi": 21.07691963371239,
+    "clip_lo": 21.075279129753564,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 21.07691963371239,
+    "min": 21.075279129753564
+   },
+   {
+    "clip_hi": 11.002127770501712,
+    "clip_lo": 0.0009995003805335345,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 11.002127770501712,
+    "min": 0.0009995003805335345
+   },
+   {
+    "clip_hi": 10.31413387205032,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 10.31413387205032,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.3522263813833983,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.3522263813833983,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.19717645484200041,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.19717645484200041,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.18093940709185863,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.18093940709185863,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 1.9459101490553132,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 1.9459101490553132,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 1.9459101490553132,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 1.9459101490553132,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 0.6931471805599453,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 0.6931471805599453,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 1.0986122886681098,
+    "clip_lo": 0.0,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 1.0986122886681098,
+    "min": 0.0
+   },
+   {
+    "clip_hi": 4.060443010546419,
+    "clip_lo": 0.6931471805599453,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 4.060443010546419,
+    "min": 0.6931471805599453
+   },
+   {
+    "clip_hi": 4.060443010546419,
+    "clip_lo": 0.6931471805599453,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 4.060443010546419,
+    "min": 0.6931471805599453
+   },
+   {
+    "clip_hi": 4.007333185232471,
+    "clip_lo": 0.6931471805599453,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 4.007333185232471,
+    "min": 0.6931471805599453
+   },
+   {
+    "clip_hi": 4.007333185232471,
+    "clip_lo": 0.6931471805599453,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 4.007333185232471,
+    "min": 0.6931471805599453
+   },
+   {
+    "clip_hi": 4.007333185232471,
+    "clip_lo": 0.6931471805599453,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 4.007333185232471,
+    "min": 0.6931471805599453
+   },
+   {
+    "clip_hi": 3.6635616461296463,
+    "clip_lo": 0.6931471805599453,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 3.6635616461296463,
+    "min": 0.6931471805599453
+   },
+   {
+    "clip_hi": 4.060443010546419,
+    "clip_lo": 0.6931471805599453,
+    "degenerate_zero_range": false,
+    "log1p": true,
+    "max": 4.060443010546419,
+    "min": 0.6931471805599453
+   }
+  ],
+  "offsets": {
+   "indicators": 204,
+   "numeric": 164,
+   "proto": 0,
+   "service": 151,
+   "state": 135
+  },
+  "pad": 18,
+  "params_sha256": "89d5df8eadb72d36eb00f954488c44df96f55ed681c480996e76d07cf3b2e6e9",
+  "unseen_counts": {
+   "proto_test": 0,
+   "proto_train": 0,
+   "proto_val": 0,
+   "service_test": 0,
+   "service_train": 0,
+   "service_val": 0,
+   "state_test": 0,
+   "state_train": 0,
+   "state_val": 0
+  },
+  "vocabs": {
+   "proto": [
+    "3pc",
+    "a/n",
+    "aes-sp3-d",
+    "any",
+    "argus",
+    "aris",
+    "arp",
+    "ax.25",
+    "bbn-rcc",
+    "bna",
+    "br-sat-mon",
+    "cbt",
+    "cftp",
+    "chaos",
+    "compaq-peer",
+    "cphb",
+    "cpnx",
+    "crtp",
+    "crudp",
+    "dcn",
+    "ddp",
+    "ddx",
+    "dgp",
+    "egp",
+    "eigrp",
+    "emcon",
+    "encap",
+    "esp",
+    "etherip",
+    "fc",
+    "fire",
+    "ggp",
+    "gmtp",
+    "gre",
+    "hmp",
+    "i-nlsp",
+    "iatp",
+    "ib",
+    "icmp",
+    "idpr",
+    "idpr-cmtp",
+    "idrp",
+    "ifmp",
+    "igmp",
+    "igp",
+    "il",
+    "ip",
+    "ipcomp",
+    "ipcv",
+    "ipip",
+    "iplt",
+    "ipnip",
+    "ippc",
+    "ipv6",
+    "ipv6-frag",
+    "ipv6-no",
+    "ipv6-opts",
+    "ipv6-route",
+    "ipx-n-ip",
+    "irtp",
+    "isis",
+    "iso-ip",
+    "iso-tp4",
+    "kryptolan",
+    "l2tp",
+    "larp",
+    "leaf-1",
+    "leaf-2",
+    "merit-inp",
+    "mfe-nsp",
+    "mhrp",
+    "micp",
+    "mobile",
+    "mtp",
+    "mux",
+    "narp",
+    "netblt",
+    "nsfnet-igp",
+    "nvp",
+    "ospf",
+    "pgm",
+    "pim",
+    "pipe",
+    "pnni",
+    "pri-enc",
+    "prm",
+    "ptp",
+    "pup",
+    "pvp",
+    "qnx",
+    "rdp",
+    "rsvp",
+    "rtp",
+    "rvd",
+    "sat-expak",
+    "sat-mon",
+    "sccopmce",
+    "scps",
+    "sctp",
+    "sdrp",
+    "secure-vmtp",
+    "sep",
+    "skip",
+    "sm",
+    "smp",
+    "snp",
+    "sprite-rpc",
+    "sps",
+    "srp",
+    "st2",
+    "stp",
+    "sun-nd",
+    "swipe",
+    "tcf",
+    "tcp",
+    "tlsp",
+    "tp++",
+    "trunk-1",
+    "trunk-2",
+    "ttp",
+    "udp",
+    "udt",
+    "unas",
+    "uti",
+    "vines",
+    "visa",
+    "vmtp",
+    "vrrp",
+    "wb-expak",
+    "wb-mon",
+    "wsn",
+    "xnet",
+    "xns-idp",
+    "xtp",
+    "zero"
+   ],
+   "service": [
+    "-",
+    "dhcp",
+    "dns",
+    "ftp",
+    "ftp-data",
+    "http",
+    "irc",
+    "pop3",
+    "radius",
+    "smtp",
+    "snmp",
+    "ssh",
+    "ssl"
+   ],
+   "state": [
+    "ACC",
+    "CLO",
+    "CON",
+    "ECO",
+    "ECR",
+    "FIN",
+    "INT",
+    "MAS",
+    "PAR",
+    "REQ",
+    "RST",
+    "TST",
+    "TXD",
+    "URH",
+    "URN",
+    "no"
+   ]
+  },
+  "width": 207
+ },
+ "m3": {
+  "bad_mask_rows": 0,
+  "bad_range_rows": 0,
+  "columns": [
+   "flow_duration",
+   "src_bytes",
+   "dst_bytes",
+   "protocol",
+   "src_byte_rate",
+   "dst_byte_rate",
+   "total_bytes",
+   "src_byte_ratio",
+   "dst_byte_ratio",
+   "src_packets",
+   "dst_packets",
+   "service"
+  ],
+  "log1p_cols": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "masks": {
+   "nsl": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "unsw": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "params": [
+   {
+    "clip_hi": 1370.0099999969825,
+    "clip_lo": 0.0,
+    "log1p": true,
+    "max": 7.223302973479537,
+    "min": 0.0,
+    "span": 7.223302973479537
+   },
+   {
+    "clip_hi": 129682.16399995051,
+    "clip_lo": 0.0,
+    "log1p": true,
+    "max": 11.77284955463097,
+    "min": 0.0,
+    "span": 11.77284955463097
+   },
+   {
+    "clip_hi": 1551472.0,
+    "clip_lo": 0.0,
+    "log1p": true,
+    "max": 14.25471536020545,
+    "min": 0.0,
+    "span": 14.25471536020545
+   },
+   {
+    "clip_hi": 3.0,
+    "clip_lo": 0.0,
+    "log1p": false,
+    "max": 3.0,
+    "min": 0.0,
+    "span": 3.0
+   },
+   {
+    "clip_hi": 264000000.6665359,
+    "clip_lo": 0.0,
+    "log1p": true,
+    "max": 19.391459667423227,
+    "min": 0.0,
+    "span": 19.391459667423227
+   },
+   {
+    "clip_hi": 2167565.5510165724,
+    "clip_lo": 0.0,
+    "log1p": true,
+    "max": 14.58911569121003,
+    "min": 0.0,
+    "span": 14.58911569121003
+   },
+   {
+    "clip_hi": 1677082.0,
+    "clip_lo": 0.0,
+    "log1p": true,
+    "max": 14.332566532723117,
+    "min": 0.0,
+    "span": 14.332566532723117
+   },
+   {
+    "clip_hi": 1.0,
+    "clip_lo": 0.0,
+    "log1p": false,
+    "max": 1.0,
+    "min": 0.0,
+    "span": 1.0
+   },
+   {
+    "clip_hi": 0.9906934466390017,
+    "clip_lo": 0.0,
+    "log1p": false,
+    "max": 0.9906934466390017,
+    "min": 0.0,
+    "span": 0.9906934466390017
+   },
+   {
+    "clip_hi": 642.0,
+    "clip_lo": 1.0,
+    "log1p": true,
+    "max": 6.466144724237619,
+    "min": 0.6931471805599453,
+    "span": 5.772997543677674
+   },
+   {
+    "clip_hi": 1232.0,
+    "clip_lo": 0.0,
+    "log1p": true,
+    "max": 7.117205503164344,
+    "min": 0.0,
+    "span": 7.117205503164344
+   },
+   {
+    "denom": 80.0,
+    "kind": "service_affine"
+   }
+  ],
+  "params_sha256": "410ef064def7fb181c68aebcd814f6254cca51d10c1bd15ba1ad4bbb6233ebc1",
+  "service_policy": {
+   "affine_denom": 80,
+   "feature_transform": "x = code / (K + 1); fixed affine",
+   "fit_scope": "m3 train-partition rows only (NSL + UNSW)",
+   "known_code_base": 2,
+   "missing_code": 1,
+   "missing_token": "<missing>",
+   "ordering": "ascending Unicode code point (sorted stripped tokens)",
+   "rare_bucket": "none",
+   "retention": "full; no cap (B1 supersedes Gate 2B cap 64)",
+   "unknown_code": 0
+  },
+  "service_routing": {
+   "nsl": {
+    "test": {
+     "known": 12560,
+     "missing": 0,
+     "unknown": 0
+    },
+    "total": {
+     "known": 125959,
+     "missing": 0,
+     "unknown": 0
+    },
+    "train": {
+     "known": 100758,
+     "missing": 0,
+     "unknown": 0
+    },
+    "val": {
+     "known": 12641,
+     "missing": 0,
+     "unknown": 0
+    }
+   },
+   "unsw": {
+    "test": {
+     "known": 254743,
+     "missing": 0,
+     "unknown": 0
+    },
+    "total": {
+     "known": 2539757,
+     "missing": 0,
+     "unknown": 0
+    },
+    "train": {
+     "known": 2031909,
+     "missing": 0,
+     "unknown": 0
+    },
+    "val": {
+     "known": 253105,
+     "missing": 0,
+     "unknown": 0
+    }
+   }
+  },
+  "service_vocab": [
+   "-",
+   "IRC",
+   "X11",
+   "Z39_50",
+   "aol",
+   "auth",
+   "bgp",
+   "courier",
+   "csnet_ns",
+   "ctf",
+   "daytime",
+   "dhcp",
+   "discard",
+   "dns",
+   "domain",
+   "domain_u",
+   "echo",
+   "eco_i",
+   "ecr_i",
+   "efs",
+   "exec",
+   "finger",
+   "ftp",
+   "ftp-data",
+   "ftp_data",
+   "gopher",
+   "harvest",
+   "hostnames",
+   "http",
+   "http_2784",
+   "http_443",
+   "http_8001",
+   "imap4",
+   "irc",
+   "iso_tsap",
+   "klogin",
+   "kshell",
+   "ldap",
+   "link",
+   "login",
+   "mtp",
+   "name",
+   "netbios_dgm",
+   "netbios_ns",
+   "netbios_ssn",
+   "netstat",
+   "nnsp",
+   "nntp",
+   "ntp_u",
+   "other",
+   "pm_dump",
+   "pop3",
+   "pop_2",
+   "pop_3",
+   "printer",
+   "private",
+   "radius",
+   "red_i",
+   "remote_job",
+   "rje",
+   "shell",
+   "smtp",
+   "snmp",
+   "sql_net",
+   "ssh",
+   "ssl",
+   "sunrpc",
+   "supdup",
+   "systat",
+   "telnet",
+   "tftp_u",
+   "tim_i",
+   "time",
+   "urh_i",
+   "urp_i",
+   "uucp",
+   "uucp_path",
+   "vmnet",
+   "whois"
+  ],
+  "service_vocab_size": 79
+ },
+ "nsl_label_map": {
+  "apache2": 1,
+  "back": 1,
+  "buffer_overflow": 3,
+  "ftp_write": 3,
+  "guess_passwd": 3,
+  "httptunnel": 3,
+  "imap": 3,
+  "ipsweep": 2,
+  "land": 1,
+  "loadmodule": 3,
+  "mailbomb": 1,
+  "mscan": 2,
+  "multihop": 3,
+  "named": 3,
+  "neptune": 1,
+  "nmap": 2,
+  "normal": 0,
+  "perl": 3,
+  "phf": 3,
+  "pod": 1,
+  "portsweep": 2,
+  "processtable": 1,
+  "ps": 3,
+  "rootkit": 3,
+  "saint": 2,
+  "satan": 2,
+  "sendmail": 3,
+  "smurf": 1,
+  "snmpgetattack": 3,
+  "snmpguess": 3,
+  "spy": 3,
+  "sqlattack": 3,
+  "teardrop": 1,
+  "udpstorm": 1,
+  "warezclient": 3,
+  "warezmaster": 3,
+  "worm": 1,
+  "xlock": 3,
+  "xsnoop": 3,
+  "xterm": 3
+ },
+ "source": {
+  "m2_val_sha256": "2f9a84d258d1633d7ac3a2fa8c0952f15067408977927ac16c9acd7fae9209ee",
+  "manifest": "C:\\IDS_task1_binary\\phase2_gate2d_materialized_r2\\manifest.json",
+  "manifest_sha256": "a5c42d70fe697a136235ac1c2c131b6764e9615b9b28835de59c335e0fff3d16",
+  "note": "Gate 2D r2 train-fitted parameters; sealed test files are not read."
+ },
+ "unsw_label_map": {
+  "": 0,
+  "analysis": 2,
+  "backdoor": 4,
+  "backdoors": 4,
+  "benign": 0,
+  "dos": 1,
+  "exploits": 3,
+  "fuzzers": 5,
+  "generic": 5,
+  "normal": 0,
+  "reconnaissance": 2,
+  "shellcode": 3,
+  "worms": 3
+ }
+}

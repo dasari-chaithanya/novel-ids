@@ -1,0 +1,88 @@
+{
+  "m1": {
+    "Normal": {
+      "support": 53789,
+      "ceiling_recall": 1.0,
+      "ceiling_precision": 1.0
+    },
+    "DoS/DDoS": {
+      "support": 36771,
+      "ceiling_recall": 1.0,
+      "ceiling_precision": 1.0
+    },
+    "Recon": {
+      "support": 9354,
+      "ceiling_recall": 1.0,
+      "ceiling_precision": 1.0
+    },
+    "Exploits": {
+      "support": 844,
+      "ceiling_recall": 1.0,
+      "ceiling_precision": 1.0
+    }
+  },
+  "m2": {
+    "Normal": {
+      "support": 1773462,
+      "ceiling_recall": 1.0,
+      "ceiling_precision": 1.0
+    },
+    "DoS/DDoS": {
+      "support": 13023,
+      "ceiling_recall": 0.5698,
+      "ceiling_precision": 0.5115
+    },
+    "Recon": {
+      "support": 13318,
+      "ceiling_recall": 0.745,
+      "ceiling_precision": 0.9935
+    },
+    "Exploits": {
+      "support": 37008,
+      "ceiling_recall": 0.8869,
+      "ceiling_precision": 0.7493
+    },
+    "Backdoors": {
+      "support": 1865,
+      "ceiling_recall": 0.1523,
+      "ceiling_precision": 0.9103
+    },
+    "Generic/Fuzzers": {
+      "support": 193233,
+      "ceiling_recall": 0.9809,
+      "ceiling_precision": 0.9984
+    }
+  },
+  "m3": {
+    "Normal": {
+      "support": 1827251,
+      "ceiling_recall": 0.9996,
+      "ceiling_precision": 0.9982
+    },
+    "DoS/DDoS": {
+      "support": 49794,
+      "ceiling_recall": 0.7825,
+      "ceiling_precision": 0.9219
+    },
+    "Recon": {
+      "support": 22672,
+      "ceiling_recall": 0.7343,
+      "ceiling_precision": 0.9888
+    },
+    "Exploits": {
+      "support": 37852,
+      "ceiling_recall": 0.9848,
+      "ceiling_precision": 0.6722
+    },
+    "Backdoors": {
+      "support": 1865,
+      "ceiling_recall": 0.1523,
+      "ceiling_precision": 0.9103
+    },
+    "Generic/Fuzzers": {
+      "support": 193233,
+      "ceiling_recall": 0.969,
+      "ceiling_precision": 0.9961
+    }
+  }
+}

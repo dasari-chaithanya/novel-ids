@@ -1,0 +1,77 @@
+{
+ "task": 1,
+ "model": "M3",
+ "algo": "lr",
+ "name": "Logistic regression",
+ "seed": 42,
+ "hyperparameters": {
+  "C": 1.0,
+  "max_iter": 300,
+  "solver": "lbfgs"
+ },
+ "input": "flattened Gate 2D tensor (12 harmonised features, B1)",
+ "sampling": "natural prevalence",
+ "n_classes": 2,
+ "train_rows": 2132667,
+ "train_identity": {
+  "data_sha256": "667c815b070b7f3f559c915b46ad531fbe94f3326eb45266366e7013deabe329",
+  "labels_sha256": "b733fa199c3f995d246853412138b21df3147b032c825111a78bd6317337f13d"
+ },
+ "val_identity": {
+  "data_sha256": "2acf0130dc7abca85dbe20d9c30b24ece3a75b1b86de4f29e81e88d0696cc65b",
+  "labels_sha256": "287a3bb80103d3e16c888c56352e5b559052d185ed163b518ce6cace5fe7756a"
+ },
+ "fit_seconds": 7.5,
+ "val_predict_rows_per_s": 10630610,
+ "best_iteration": null,
+ "validation_metrics": {
+  "tp": 29875,
+  "tn": 226132,
+  "fp": 2646,
+  "fn": 7093,
+  "accuracy": 0.963352,
+  "precision_malicious": 0.918637,
+  "recall_malicious": 0.808131,
+  "f1_malicious": 0.859848,
+  "precision_normal": 0.969587,
+  "recall_normal": 0.988434,
+  "f1_normal": 0.97892,
+  "macro_f1": 0.919384,
+  "fpr": 0.011566,
+  "pred_malicious_frac": 0.122376,
+  "nsl": {
+   "rows": 12641,
+   "tp": 5428,
+   "tn": 5837,
+   "fp": 900,
+   "fn": 476,
+   "accuracy": 0.891148,
+   "precision_malicious": 0.857775,
+   "recall_malicious": 0.919377,
+   "f1_malicious": 0.887508,
+   "precision_normal": 0.9246,
+   "recall_normal": 0.866409,
+   "f1_normal": 0.894559,
+   "macro_f1": 0.891034,
+   "fpr": 0.133591,
+   "pred_malicious_frac": 0.500593
+  },
+  "unsw": {
+   "rows": 253105,
+   "tp": 24447,
+   "tn": 220295,
+   "fp": 1746,
+   "fn": 6617,
+   "accuracy": 0.966958,
+   "precision_malicious": 0.933341,
+   "recall_malicious": 0.786988,
+   "f1_malicious": 0.853939,
+   "precision_normal": 0.970839,
+   "recall_normal": 0.992137,
+   "f1_normal": 0.981372,
+   "macro_f1": 0.917656,
+   "fpr": 0.007863,
+   "pred_malicious_frac": 0.103487
+  }
+ }
+}

@@ -1,0 +1,82 @@
+{
+  "experiment_id": "m2_bf16_fast_v2",
+  "run": "clip_cosine_lr5e4",
+  "phase": "sealed_test_one_time",
+  "evaluated": "2026-10-25 01:22:16",
+  "test_path": "C:\\IDS_task1_binary\\phase2_gate2d_materialized_r2\\m2_test.npz",
+  "test_sha256": "80e4aef027b0989eab401a5b4f88e54f14e9da50168db1e14d295f1c31896711",
+  "test_rows": 254743,
+  "test_class_counts": {
+    "normal": 223087,
+    "malicious": 31656
+  },
+  "model": {
+    "file": "C:\\IDS_task1_binary\\m2_fp16_fused_experiment_20261022\\runs\\m2_bf16_fast_v2\\train_clip_cosine_lr5e4\\best.pt",
+    "epoch": 9,
+    "selected_by": "full-validation macro-F1",
+    "validation_metrics": {
+      "val_loss": 0.004033,
+      "tp": 29699,
+      "tn": 221386,
+      "fp": 655,
+      "fn": 1365,
+      "accuracy": 0.992019,
+      "precision_malicious": 0.978421,
+      "recall_malicious": 0.956058,
+      "f1_malicious": 0.967111,
+      "precision_normal": 0.993872,
+      "recall_normal": 0.99705,
+      "f1_normal": 0.995459,
+      "macro_f1": 0.981285,
+      "fpr": 0.00295,
+      "pred_malicious_frac": 0.119927
+    }
+  },
+  "decision_rule": "argmax (no threshold tuning)",
+  "precision": "bf16_autocast eval",
+  "identity": {
+    "experiment_id": "m2_bf16_fast_v2",
+    "schema": 2,
+    "model": "M2",
+    "model_source_sha256": "b93039ea51e98324d27ed0b424cb839283e853eea662f0f2189d37d10a4a256a",
+    "train_sha256": "8b0b71bb72aff1d30f6b1c1d8a0fb2c2070ce5718766be454b8e6218b7b74445",
+    "val_sha256": "2f9a84d258d1633d7ac3a2fa8c0952f15067408977927ac16c9acd7fae9209ee",
+    "precision": "bf16_autocast_fp32_params_fp32_loss",
+    "optimizer": "Adam(fused)",
+    "lr": 0.0005,
+    "betas": [
+      0.99,
+      0.9999
+    ],
+    "weight_decay": 0.0,
+    "clip": 1.0,
+    "batch": 64,
+    "seed": 42,
+    "loss": "focal gamma=2 alpha=None",
+    "lr_schedule": "warmup_cosine",
+    "warmup_batches": 1000,
+    "min_lr_frac": 0.05,
+    "epochs": 10,
+    "shuffle": "np.random.default_rng(SEED + epoch).permutation(N)",
+    "selection": "max full-val macro-F1, ties -> lower val loss; patience=3, min_delta=0.001",
+    "debug_train_rows": 0
+  },
+  "test_metrics": {
+    "val_loss": 0.003977,
+    "tp": 30279,
+    "tn": 222442,
+    "fp": 645,
+    "fn": 1377,
+    "accuracy": 0.992063,
+    "precision_malicious": 0.979142,
+    "recall_malicious": 0.956501,
+    "f1_malicious": 0.967689,
+    "precision_normal": 0.993848,
+    "recall_normal": 0.997109,
+    "f1_normal": 0.995476,
+    "macro_f1": 0.981582,
+    "fpr": 0.002891,
+    "pred_malicious_frac": 0.121393,
+    "balanced_accuracy": 0.976805
+  }
+}

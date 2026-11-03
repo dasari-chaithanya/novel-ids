@@ -1,0 +1,104 @@
+{
+ "task": 2,
+ "model": "M1",
+ "algo": "xgb",
+ "name": "XGBoost",
+ "seed": 42,
+ "hyperparameters": {
+  "n_estimators": 1000,
+  "max_depth": 8,
+  "learning_rate": 0.1,
+  "subsample": 0.8,
+  "colsample_bytree": 0.8,
+  "tree_method": "hist",
+  "device": "cuda",
+  "early_stopping_rounds": 30,
+  "max_bin": 256
+ },
+ "input": "flattened Gate 2D tensor",
+ "sampling": "natural prevalence",
+ "n_classes": 4,
+ "train_rows": 100758,
+ "train_identity": {
+  "data_sha256": "f16a9104805fbb25daa9793405d41712dc208a73886b6c06fcb130ea329d7c23",
+  "labels_sha256": "593c312fe4b50caa2427ebbe620f13e5bad7cea1af741da67d458a5981cfc371"
+ },
+ "val_identity": {
+  "data_sha256": "9f059c0ae4c4cd103bbfe7f44b5384a13be90834ed658a0b32c4b300ad907565",
+  "labels_sha256": "71eb8e36c1278ab56501ef4f4814fd987a668ec53b0f8dd8f7ff7df38247d063"
+ },
+ "fit_seconds": 5.4,
+ "val_predict_rows_per_s": 120623,
+ "best_iteration": 254,
+ "validation_metrics": {
+  "accuracy": 0.999209,
+  "macro_f1": 0.99301,
+  "weighted_f1": 0.999206,
+  "supported_classes": 4,
+  "per_class": {
+   "Normal": {
+    "support": 6737,
+    "predicted": 6745,
+    "precision": 0.998666,
+    "recall": 0.999852,
+    "f1": 0.999258
+   },
+   "DoS/DDoS": {
+    "support": 4605,
+    "predicted": 4605,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "Recon": {
+    "support": 1198,
+    "predicted": 1193,
+    "precision": 1.0,
+    "recall": 0.995826,
+    "f1": 0.997909
+   },
+   "Exploits": {
+    "support": 101,
+    "predicted": 98,
+    "precision": 0.989796,
+    "recall": 0.960396,
+    "f1": 0.974874
+   }
+  },
+  "confusion_matrix": [
+   [
+    6736,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    4605,
+    0,
+    0
+   ],
+   [
+    5,
+    0,
+    1193,
+    0
+   ],
+   [
+    4,
+    0,
+    0,
+    97
+   ]
+  ],
+  "attack_vs_normal": {
+   "precision": 0.99983,
+   "recall": 0.998476,
+   "fpr": 0.000148,
+   "tp": 5895,
+   "fp": 1,
+   "fn": 9,
+   "tn": 6736
+  }
+ }
+}

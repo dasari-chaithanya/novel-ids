@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Identical-input ceilings within each partition (Task 2): accuracy ceiling and majority-vote oracle}
+\label{tab:T3c_ceiling}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Input & Partition & Rows & Conflicting inputs & Rows affected & Accuracy ceiling & Oracle macro-F1 & Oracle F1 Backdoors & Oracle F1 DoS \\
+\midrule
+M1 & train & 100,758 & 0 & 0 & 1.0000 & 1.0000 & --- & 1.000 \\
+ & validation & 12,641 & 0 & 0 & 1.0000 & 1.0000 & --- & 1.000 \\
+M2 & train & 2,031,909 & 1,841 & 32,433 & 0.9909 & 0.7430 & 0.257 & 0.547 \\
+ & validation & 253,105 & 222 & 3,950 & 0.9912 & 0.7446 & 0.261 & 0.544 \\
+M3 & train & 2,132,667 & 1,176 & 96,528 & 0.9879 & 0.7877 & 0.257 & 0.847 \\
+ & validation & 265,746 & 170 & 8,827 & 0.9886 & 0.7916 & 0.261 & 0.852 \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\footnotesize Conflicts counted within each partition only (M2 validation: 3,950 rows; 3,971 when labels in training are also counted). Accuracy ceiling: exact upper bound for any classifier that is a function of the input (Eq. 1). Oracle macro-F1: the majority-vote oracle of Eq. 2, a reference point, not a strict upper bound on macro-F1. Ties broken by lowest class index.
+\end{table}

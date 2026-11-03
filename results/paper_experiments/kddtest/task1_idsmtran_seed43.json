@@ -1,0 +1,58 @@
+{
+ "task": 1,
+ "algo": "idsmtran",
+ "seed": 43,
+ "model_dir": "C:\\IDS_task1_binary\\ids_v2_framework\\runs\\task1_binary\\M1\\train_clip_cosine_lr5e4_seed43",
+ "kddtest_sha256": "fa46b0935342616aa83b7c2578db355b6a7aaabbc492248172c7a1e8b7ab8f84",
+ "evaluated": "2026-10-29 00:53:47",
+ "metrics": {
+  "full": {
+   "tp": 8762,
+   "tn": 9465,
+   "fp": 246,
+   "fn": 4071,
+   "accuracy": 0.808508,
+   "precision_malicious": 0.972691,
+   "recall_malicious": 0.682771,
+   "f1_malicious": 0.802344,
+   "precision_normal": 0.699246,
+   "recall_normal": 0.974668,
+   "f1_normal": 0.814299,
+   "macro_f1": 0.808321,
+   "fpr": 0.025332,
+   "pred_malicious_frac": 0.399574
+  },
+  "unseen_inputs_only": {
+   "tp": 8234,
+   "tn": 9378,
+   "fp": 228,
+   "fn": 4040,
+   "accuracy": 0.804936,
+   "precision_malicious": 0.973056,
+   "recall_malicious": 0.670849,
+   "f1_malicious": 0.794174,
+   "precision_normal": 0.698912,
+   "recall_normal": 0.976265,
+   "f1_normal": 0.814628,
+   "macro_f1": 0.804401,
+   "fpr": 0.023735,
+   "pred_malicious_frac": 0.386746
+  },
+  "duplicate_inputs_only": {
+   "tp": 528,
+   "tn": 87,
+   "fp": 18,
+   "fn": 31,
+   "accuracy": 0.926205,
+   "precision_malicious": 0.967033,
+   "recall_malicious": 0.944544,
+   "f1_malicious": 0.955656,
+   "precision_normal": 0.737288,
+   "recall_normal": 0.828571,
+   "f1_normal": 0.780269,
+   "macro_f1": 0.867963,
+   "fpr": 0.171429,
+   "pred_malicious_frac": 0.822289
+  }
+ }
+}

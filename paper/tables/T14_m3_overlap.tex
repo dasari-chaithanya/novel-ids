@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\small
+\caption{M3 sealed test split by whether a row's encoded input occurs in training, with macro-F1 on each subset}
+\label{tab:T14_m3_overlap}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+Task & Subset & Rows & Share & Unique inputs & IDS-MTran & XGBoost & Random forest \\
+\midrule
+1 & Input not in training & 126,287 & 47.2\% & 121,820 & 0.9124 & 0.9400 & 0.9420 \\
+ & In training, same label only & 136,327 & 51.0\% & 33,605 & 0.9984 & 0.9986 & 0.9997 \\
+ & In training, another label too & 4,689 & 1.8\% & 229 & 0.6642 & 0.8105 & 0.8172 \\
+ & All test rows & 267,303 & 100\% & 155,647 & 0.9728 & 0.9821 & 0.9832 \\
+2 & Input not in training & 126,287 & 47.2\% & 121,820 & 0.5739 & 0.6832 & 0.6769 \\
+ & In training, same label only & 129,797 & 48.6\% & 33,493 & 0.8750 & 0.9142 & 0.9896 \\
+ & In training, another label too & 11,219 & 4.2\% & 340 & 0.5601 & 0.5845 & 0.5851 \\
+ & All test rows & 267,303 & 100\% & 155,647 & 0.7103 & 0.7371 & 0.7406 \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\footnotesize Seed 42 models; predictions regenerated from the frozen models and checked against the stored one-time scores. Labels compared at the task's own granularity (binary for Task 1, family for Task 2). Subsets differ in class mix. Rows add up to the total; unique inputs do not, because 7 (Task 1) and 6 (Task 2) test inputs have rows with different labels and so appear in both 'in training' subsets.
+\end{table}

@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Cost of M1 models: parameters, FLOPs per flow, throughput, latency, training time}
+\label{tab:T7_efficiency}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & Params & MFLOPs/flow & GPU rows/s & CPU rows/s & CPU latency (ms) & Train s/epoch (T1) \\
+\midrule
+IDS-MTran & 317,986 & 122.94 & 7,492 & 363 & 13.782 & 49.6 \\
+MLP & 70,274 & 0.14 & 380,425 & 228,371 & 0.521 & 12.8 \\
+CNN & 56,194 & 8.05 & 188,188 & 3,954 & 1.057 & 7.9 \\
+LSTM (rows) & 53,378 & 1.25 & 257,721 & 27,129 & 1.37 & 11.7 \\
+Plain Transformer & 100,226 & 38.95 & 8,665 & 603 & 4.49 & 16.7 \\
+IDS-MTran w/o CFE & 305,506 & 119.40 & 3,449 & 83 & 21.535 & 48.7 \\
+IDS-MTran w/o PwP & 317,986 & 122.94 & 7,464 & 164 & 13.108 & 45.2 \\
+IDS-MTran single branch & 115,074 & 39.60 & 23,959 & 612 & 2.918 & 16.8 \\
+XGBoost & --- & --- & --- & 234,772 & 0.895 & fit 2.3 s \\
+Random forest & --- & --- & --- & 214,721 & 34.708 & fit 2.5 s \\
+Logistic regression & --- & --- & --- & 1,383,713 & 0.09 & fit 1.1 s \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\footnotesize NVIDIA GeForce RTX 3050 Laptop GPU, PyTorch 2.3.0+cu121. GPU: BF16, batch 1024; CPU: FP32, batch 1024. Laptop timings are indicative (thermal throttling); FLOPs and parameters are exact.
+\end{table}

@@ -1,0 +1,17 @@
+Input,Model,Seeds,Macro-F1
+M1,IDS-MTran,5,0.9980 ± 0.0004
+M1,MLP,5,0.9981 ± 0.0004
+M1,CNN,5,0.9982 ± 0.0002
+M1,LSTM (rows),5,0.9924 ± 0.0010
+M1,Plain Transformer,5,0.9956 ± 0.0013
+,Logistic regression,1,0.9846
+,Random forest,5,0.9995 ± 0.0001
+,XGBoost,5,0.9998 ± 0.0000
+M2,IDS-MTran,1,0.9816
+,Logistic regression,1,0.9776
+,Random forest,5,0.9866 ± 0.0001
+,XGBoost,5,0.9890 ± 0.0002
+M3,IDS-MTran,1,0.9728
+,Logistic regression,1,0.9191
+,Random forest,5,0.9832 ± 0.0001
+,XGBoost,5,0.9822 ± 0.0001

@@ -1,0 +1,41 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Identical inputs with conflicting family labels: validation macro-F1 on clean vs conflicting rows}
+\label{tab:T3b_conflict_ceiling}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+Input & Predictor & Subset & Normal rows in subset & Macro-F1 \\
+\midrule
+M2 & xgb\_full\_train & all & 222041 & 0.665 \\
+M2 & xgb\_full\_train & clean & 222023 & 0.804 \\
+M2 & xgb\_full\_train & conflicting & 18 & 0.231 \\
+M2 & idsmtran\_full\_train & all & 222041 & 0.637 \\
+M2 & idsmtran\_full\_train & clean & 222023 & 0.682 \\
+M2 & idsmtran\_full\_train & conflicting & 18 & 0.255 \\
+M2 & xgb\_clean\_train & all & 222041 & 0.616 \\
+M2 & xgb\_clean\_train & clean & 222023 & 0.809 \\
+M2 & xgb\_clean\_train & conflicting & 18 & 0.056 \\
+M3 & xgb\_full\_train & all & 228778 & 0.735 \\
+M3 & xgb\_full\_train & clean & 227913 & 0.850 \\
+M3 & xgb\_full\_train & conflicting & 865 & 0.580 \\
+M3 & xgb\_full\_train & unsw\_all & 222041 & 0.622 \\
+M3 & xgb\_full\_train & unsw\_clean & 221502 & 0.804 \\
+M3 & xgb\_full\_train & unsw\_conflicting & 539 & 0.452 \\
+M3 & idsmtran\_full\_train & all & 228778 & 0.708 \\
+M3 & idsmtran\_full\_train & clean & 227913 & 0.766 \\
+M3 & idsmtran\_full\_train & conflicting & 865 & 0.551 \\
+M3 & idsmtran\_full\_train & unsw\_all & 222041 & 0.574 \\
+M3 & idsmtran\_full\_train & unsw\_clean & 221502 & 0.660 \\
+M3 & idsmtran\_full\_train & unsw\_conflicting & 539 & 0.399 \\
+M3 & xgb\_clean\_train & all & 228778 & 0.549 \\
+M3 & xgb\_clean\_train & clean & 227913 & 0.852 \\
+M3 & xgb\_clean\_train & conflicting & 865 & 0.170 \\
+M3 & xgb\_clean\_train & unsw\_all & 222041 & 0.581 \\
+M3 & xgb\_clean\_train & unsw\_clean & 221502 & 0.808 \\
+M3 & xgb\_clean\_train & unsw\_conflicting & 539 & 0.161 \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\footnotesize UNSW validation rows whose input also carries another label anywhere in train+validation: 3,971 with native features (M2), 6,612 with the 12 harmonised features (M3); harmonisation adds 2,641. Diagnostic only.
+\end{table}

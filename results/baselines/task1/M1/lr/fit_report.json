@@ -1,0 +1,43 @@
+{
+ "task": 1,
+ "model": "M1",
+ "algo": "lr",
+ "name": "Logistic regression",
+ "seed": 42,
+ "hyperparameters": {
+  "C": 1.0,
+  "max_iter": 300,
+  "solver": "lbfgs"
+ },
+ "input": "flattened Gate 2D tensor",
+ "sampling": "natural prevalence",
+ "n_classes": 2,
+ "train_rows": 100758,
+ "train_identity": {
+  "data_sha256": "f16a9104805fbb25daa9793405d41712dc208a73886b6c06fcb130ea329d7c23",
+  "labels_sha256": "593c312fe4b50caa2427ebbe620f13e5bad7cea1af741da67d458a5981cfc371"
+ },
+ "val_identity": {
+  "data_sha256": "9f059c0ae4c4cd103bbfe7f44b5384a13be90834ed658a0b32c4b300ad907565",
+  "labels_sha256": "71eb8e36c1278ab56501ef4f4814fd987a668ec53b0f8dd8f7ff7df38247d063"
+ },
+ "fit_seconds": 1.1,
+ "val_predict_rows_per_s": 1804083,
+ "best_iteration": null,
+ "validation_metrics": {
+  "tp": 5774,
+  "tn": 6657,
+  "fp": 80,
+  "fn": 130,
+  "accuracy": 0.983387,
+  "precision_malicious": 0.986334,
+  "recall_malicious": 0.977981,
+  "f1_malicious": 0.98214,
+  "precision_normal": 0.980846,
+  "recall_normal": 0.988125,
+  "f1_normal": 0.984472,
+  "macro_f1": 0.983306,
+  "fpr": 0.011875,
+  "pred_malicious_frac": 0.463096
+ }
+}

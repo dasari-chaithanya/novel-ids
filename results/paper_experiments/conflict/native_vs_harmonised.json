@@ -1,0 +1,23 @@
+{
+ "unsw_val_rows": 253105,
+ "conflict_native_M2": 3971,
+ "conflict_M3": 6612,
+ "conflict_in_M3_only (added by harmonisation)": 2641,
+ "conflict_in_M2_only (resolved by harmonisation)": 0,
+ "added_by_class": {
+  "Normal": 521,
+  "DoS/DDoS": 13,
+  "Recon": 357,
+  "Exploits": 48,
+  "Backdoors": 0,
+  "Generic/Fuzzers": 1702
+ },
+ "native_by_class": {
+  "Normal": 18,
+  "DoS/DDoS": 1219,
+  "Recon": 411,
+  "Exploits": 1655,
+  "Backdoors": 187,
+  "Generic/Fuzzers": 481
+ }
+}

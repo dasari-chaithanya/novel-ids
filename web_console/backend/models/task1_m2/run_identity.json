@@ -1,0 +1,30 @@
+{
+  "identity": {
+    "experiment_id": "m2_bf16_fast_v2",
+    "schema": 2,
+    "model": "M2",
+    "model_source_sha256": "b93039ea51e98324d27ed0b424cb839283e853eea662f0f2189d37d10a4a256a",
+    "train_sha256": "8b0b71bb72aff1d30f6b1c1d8a0fb2c2070ce5718766be454b8e6218b7b74445",
+    "val_sha256": "2f9a84d258d1633d7ac3a2fa8c0952f15067408977927ac16c9acd7fae9209ee",
+    "precision": "bf16_autocast_fp32_params_fp32_loss",
+    "optimizer": "Adam(fused)",
+    "lr": 0.0005,
+    "betas": [
+      0.99,
+      0.9999
+    ],
+    "weight_decay": 0.0,
+    "clip": 1.0,
+    "batch": 64,
+    "seed": 42,
+    "loss": "focal gamma=2 alpha=None",
+    "lr_schedule": "warmup_cosine",
+    "warmup_batches": 1000,
+    "min_lr_frac": 0.05,
+    "epochs": 10,
+    "shuffle": "np.random.default_rng(SEED + epoch).permutation(N)",
+    "selection": "max full-val macro-F1, ties -> lower val loss; patience=3, min_delta=0.001",
+    "debug_train_rows": 0
+  },
+  "created": "2026-10-24 17:43:13"
+}

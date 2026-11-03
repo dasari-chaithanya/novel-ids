@@ -1,0 +1,33 @@
+{
+  "note": "Gate 2D models. Task 1 = binary (Normal vs Attack), Task 2 = attack family. 'run_dir' is where the files were copied from (tools/collect_runs.py).",
+  "models": [
+    {"id": "task1_m1", "task": 1, "input": "M1", "source": "nsl", "role": "specialist", "variant": null, "in_channels": 1,
+     "name": "M1 binary · NSL-KDD", "classes": ["Normal", "Attack"],
+     "run_dir": "C:\\IDS_task1_binary\\ids_v2_framework\\runs\\task1_binary\\M1\\train_clip_cosine_lr5e4",
+     "sha256": "30b72251ae2122300d18f083b134f96205a914defd228ab1475ba3000b036e1f"},
+    {"id": "task1_m2", "task": 1, "input": "M2", "source": "unsw", "role": "specialist", "variant": null, "in_channels": 1,
+     "name": "M2 binary · UNSW-NB15", "classes": ["Normal", "Attack"],
+     "run_dir": "C:\\IDS_task1_binary\\m2_fp16_fused_experiment_20261022\\runs\\m2_bf16_fast_v2\\train_clip_cosine_lr5e4",
+     "sha256": "00a368c20c23a4bd9b4f73614c9e9c59b98a6b8360f7c4d007590b41a531c86c"},
+    {"id": "task1_m3_b1", "task": 1, "input": "M3", "source": "both", "role": "pooled", "variant": "B1", "in_channels": 1,
+     "name": "M3 binary · pooled (B1, features only)", "classes": ["Normal", "Attack"],
+     "run_dir": "C:\\IDS_task1_binary\\ids_v2_framework\\runs\\task1_binary\\M3\\train_b1_equal25_clip_cosine_lr5e4",
+     "sha256": "65f60c6a32d4c8f81e2bb7a03fe9ae60df2b4cd8d4195dea182c1f5872d3d356"},
+    {"id": "task1_m3_b2", "task": 1, "input": "M3", "source": "both", "role": "ablation", "variant": "B2", "in_channels": 2,
+     "name": "M3 binary · pooled (B2, features + mask)", "classes": ["Normal", "Attack"],
+     "run_dir": "C:\\IDS_task1_binary\\ids_v2_framework\\runs\\task1_binary\\M3\\train_b2_equal25_clip_cosine_lr5e4",
+     "sha256": "bfc6d9cde956a269d6b902f66e03010b22ee48ee1e5fd42b235977939b195192"},
+    {"id": "task2_m1", "task": 2, "input": "M1", "source": "nsl", "role": "specialist", "variant": null, "in_channels": 1,
+     "name": "M1 attack family · NSL-KDD", "classes": ["Normal", "DoS/DDoS", "Recon", "Exploits"],
+     "run_dir": "C:\\IDS_task1_binary\\ids_v2_framework\\runs\\task2_multiclass\\M1\\train_clip_cosine_lr5e4",
+     "sha256": "8a769a51443ce945c6a6cb7632598592cf4740a74eaee5615bfd241fb24e5717"},
+    {"id": "task2_m2", "task": 2, "input": "M2", "source": "unsw", "role": "specialist", "variant": null, "in_channels": 1,
+     "name": "M2 attack family · UNSW-NB15", "classes": ["Normal", "DoS/DDoS", "Recon", "Exploits", "Backdoors", "Generic/Fuzzers"],
+     "run_dir": "C:\\IDS_task1_binary\\ids_v2_framework\\runs\\task2_multiclass\\M2\\train_clip_cosine_lr5e4",
+     "sha256": "2a78f2d0a74a8d543852c7263937b6a09b0f4064401ee007bbb5695889576281"},
+    {"id": "task2_m3", "task": 2, "input": "M3", "source": "both", "role": "pooled", "variant": "B1", "in_channels": 1,
+     "name": "M3 attack family · pooled (B1)", "classes": ["Normal", "DoS/DDoS", "Recon", "Exploits", "Backdoors", "Generic/Fuzzers"],
+     "run_dir": "C:\\IDS_task1_binary\\ids_v2_framework\\runs\\task2_multiclass\\M3\\train_b1_natural_clip_cosine_lr5e4",
+     "sha256": "645754580c5d42b28d9d7cc49b4703bb092891b43444e43efabff484cef98bd8"}
+  ]
+}

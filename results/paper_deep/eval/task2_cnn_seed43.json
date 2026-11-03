@@ -1,0 +1,157 @@
+{
+ "variant": "cnn",
+ "task": 2,
+ "seed": 43,
+ "run_dir": "C:\\IDS_task1_binary\\ids_v2_framework\\runs\\task2_multiclass\\M1\\train_paper_cnn_seed43",
+ "selected_epoch": 10,
+ "validation_macro_f1": 0.983881,
+ "params": 56324,
+ "kddtest_sha256": "fa46b0935342616aa83b7c2578db355b6a7aaabbc492248172c7a1e8b7ab8f84",
+ "kddtest": {
+  "accuracy": 0.775373,
+  "macro_f1": 0.667092,
+  "weighted_f1": 0.745696,
+  "supported_classes": 4,
+  "per_class": {
+   "Normal": {
+    "support": 9711,
+    "predicted": 13947,
+    "precision": 0.675916,
+    "recall": 0.970755,
+    "f1": 0.79694
+   },
+   "DoS/DDoS": {
+    "support": 7460,
+    "predicted": 6225,
+    "precision": 0.962731,
+    "recall": 0.803351,
+    "f1": 0.875849
+   },
+   "Recon": {
+    "support": 2421,
+    "predicted": 1966,
+    "precision": 0.842319,
+    "recall": 0.684015,
+    "f1": 0.754958
+   },
+   "Exploits": {
+    "support": 2952,
+    "predicted": 406,
+    "precision": 0.995074,
+    "recall": 0.136856,
+    "f1": 0.240619
+   }
+  },
+  "confusion_matrix": [
+   [
+    9427,
+    71,
+    211,
+    2
+   ],
+   [
+    1424,
+    5993,
+    43,
+    0
+   ],
+   [
+    604,
+    161,
+    1656,
+    0
+   ],
+   [
+    2492,
+    0,
+    56,
+    404
+   ]
+  ],
+  "attack_vs_normal": {
+   "precision": 0.966965,
+   "recall": 0.647783,
+   "fpr": 0.029245,
+   "tp": 8313,
+   "fp": 284,
+   "fn": 4520,
+   "tn": 9427
+  }
+ },
+ "kddtest_rows_per_s": 221240,
+ "internal_test": {
+  "accuracy": 0.999124,
+  "macro_f1": 0.986664,
+  "weighted_f1": 0.999104,
+  "supported_classes": 4,
+  "per_class": {
+   "Normal": {
+    "support": 6810,
+    "predicted": 6821,
+    "precision": 0.998387,
+    "recall": 1.0,
+    "f1": 0.999193
+   },
+   "DoS/DDoS": {
+    "support": 4546,
+    "predicted": 4546,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "Recon": {
+    "support": 1103,
+    "predicted": 1102,
+    "precision": 1.0,
+    "recall": 0.999093,
+    "f1": 0.999546
+   },
+   "Exploits": {
+    "support": 101,
+    "predicted": 91,
+    "precision": 1.0,
+    "recall": 0.90099,
+    "f1": 0.947917
+   }
+  },
+  "confusion_matrix": [
+   [
+    6810,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    4546,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    1102,
+    0
+   ],
+   [
+    10,
+    0,
+    0,
+    91
+   ]
+  ],
+  "attack_vs_normal": {
+   "precision": 1.0,
+   "recall": 0.998087,
+   "fpr": 0.0,
+   "tp": 5739,
+   "fp": 0,
+   "fn": 11,
+   "tn": 6810
+  }
+ },
+ "train_seconds": 78.3,
+ "epochs_trained": 10,
+ "peak_gpu_memory_mb": 126.9,
+ "single_flow_latency_ms": 0.685
+}

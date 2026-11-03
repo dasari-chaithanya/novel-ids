@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Our results next to the original IDS-MTran results (different protocols; not directly comparable)}
+\label{tab:T8_published_comparison}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+Model & Task & Internal test & KDDTest+ & Protocol \\
+\midrule
+IDS-MTran (ours) & Task 1 & 0.9980 $\pm$ 0.0004 & 0.794 $\pm$ 0.014 & group-disjoint split, 5 seeds \\
+IDS-MTran (ours) & Task 2 & 0.9755 $\pm$ 0.0059 & 0.650 $\pm$ 0.034 & group-disjoint split, 5 seeds \\
+CNN (ours) & Task 1 & 0.9982 $\pm$ 0.0002 & 0.793 $\pm$ 0.014 & group-disjoint split, 5 seeds \\
+CNN (ours) & Task 2 & 0.9848 $\pm$ 0.0014 & 0.645 $\pm$ 0.019 & group-disjoint split, 5 seeds \\
+MLP (ours) & Task 1 & 0.9981 $\pm$ 0.0004 & 0.788 $\pm$ 0.007 & group-disjoint split, 5 seeds \\
+MLP (ours) & Task 2 & 0.9705 $\pm$ 0.0039 & 0.633 $\pm$ 0.013 & group-disjoint split, 5 seeds \\
+IDS-MTran (Xi et al. 2024) & NSL-KDD binary & F1 99.05\% & --- & split not stated; single run \\
+IDS-MTran (Xi et al. 2024) & NSL-KDD 5-class & F1 99.09\% & --- & split not stated; single run \\
+IDS-MTran (Xi et al. 2024) & UNSW-NB15 multiclass & F1 99.1\% & --- & split not stated; single run \\
+IDS-MTran (ours) & UNSW-NB15 (M2) Task 2 & 0.6518 & --- & group-disjoint split, 1 seed \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\footnotesize Original numbers are F1 in \% as reported (averaging and split not stated; NSL-KDD 5-class includes U2R/R2L classes that our 4-family mapping merges). Ours are macro-F1.
+\end{table}

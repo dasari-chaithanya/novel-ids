@@ -1,0 +1,44 @@
+{
+ "note": "Data audit (no model is run, no metric computed): how many validation / test rows of the real Gate 2D partitions have",
+ "partitions": {
+  "m1": {
+   "train_unique_inputs": 100751,
+   "val": {
+    "rows": 12641,
+    "rows_input_seen_in_train": 0,
+    "share": 0.0
+   },
+   "test": {
+    "rows": 12560,
+    "rows_input_seen_in_train": 0,
+    "share": 0.0
+   }
+  },
+  "m2": {
+   "train_unique_inputs": 1635107,
+   "val": {
+    "rows": 253105,
+    "rows_input_seen_in_train": 3257,
+    "share": 0.012868
+   },
+   "test": {
+    "rows": 254743,
+    "rows_input_seen_in_train": 3489,
+    "share": 0.013696
+   }
+  },
+  "m3": {
+   "train_unique_inputs": 1074651,
+   "val": {
+    "rows": 265746,
+    "rows_input_seen_in_train": 139223,
+    "share": 0.523895
+   },
+   "test": {
+    "rows": 267303,
+    "rows_input_seen_in_train": 141016,
+    "share": 0.527551
+   }
+  }
+ }
+}

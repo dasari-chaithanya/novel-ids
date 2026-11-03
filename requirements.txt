@@ -1,0 +1,13 @@
+# Exact versions used for every result in the paper (Python 3.10.11, Windows 11, CUDA 12.1).
+# Install PyTorch from its CUDA index, e.g.:
+#   pip install torch==2.3.0 --index-url https://download.pytorch.org/whl/cu121
+torch==2.3.0
+numpy==1.26.4
+scikit-learn==1.4.2
+xgboost==3.2.0
+scipy==1.15.3
+matplotlib==3.8.4
+# web console only
+fastapi==0.143.3
+uvicorn==0.54.0
+python-multipart

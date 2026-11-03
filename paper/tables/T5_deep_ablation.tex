@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\small
+\caption{M1 deep baselines and ablations, 5 seeds: macro-F1 and paired difference IDS-MTran minus model}
+\label{tab:T5_deep_ablation}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Model & Params & T1 internal & T1 KDDTest+ & T2 internal & T2 KDDTest+ \\
+\midrule
+IDS-MTran & 317,986 & 0.9980 & 0.7936 & 0.9755 & 0.6504 \\
+MLP & 70,274 & 0.9981 (-0.0001$\pm$0.0007) & 0.7879 (+0.0056$\pm$0.0245) & 0.9705 (+0.0050$\pm$0.0103) & 0.6327 (+0.0176$\pm$0.0328) \\
+CNN & 56,194 & 0.9982 (-0.0002$\pm$0.0003) & 0.7930 (+0.0005$\pm$0.0167) & 0.9848 (-0.0093$\pm$0.0089*) & 0.6449 (+0.0055$\pm$0.0532) \\
+LSTM (rows) & 53,378 & 0.9924 (+0.0056$\pm$0.0013*) & 0.7524 (+0.0411$\pm$0.0197*) & 0.8941 (+0.0814$\pm$0.0142*) & 0.5799 (+0.0704$\pm$0.0370*) \\
+Plain Transformer & 100,226 & 0.9956 (+0.0024$\pm$0.0017*) & 0.7950 (-0.0014$\pm$0.0311) & 0.9259 (+0.0496$\pm$0.0217*) & 0.6197 (+0.0307$\pm$0.0196*) \\
+IDS-MTran w/o CFE & 305,506 & 0.9976 (+0.0004$\pm$0.0003*) & 0.7951 (-0.0015$\pm$0.0279) & 0.9674 (+0.0081$\pm$0.0223) & 0.6325 (+0.0179$\pm$0.0569) \\
+IDS-MTran w/o PwP & 317,986 & 0.9973 (+0.0007$\pm$0.0009) & 0.7788 (+0.0147$\pm$0.0211) & 0.9689 (+0.0065$\pm$0.0239) & 0.6285 (+0.0219$\pm$0.0555) \\
+IDS-MTran single branch & 115,074 & 0.9969 (+0.0012$\pm$0.0007*) & 0.7850 (+0.0085$\pm$0.0207) & 0.9558 (+0.0196$\pm$0.0482) & 0.6189 (+0.0314$\pm$0.0649) \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\footnotesize In brackets: mean seed-paired difference (IDS-MTran $-$ model) $\pm$ t-based 95\% half-width; * = interval excludes zero. Positive = IDS-MTran better. One fixed recipe for all models, no per-model tuning.
+\end{table}

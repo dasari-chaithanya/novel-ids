@@ -1,0 +1,9 @@
+Task,Subset,Rows,Share,Unique inputs,IDS-MTran,XGBoost,Random forest
+1,Input not in training,"126,287",47.2%,"121,820",0.9124,0.9400,0.9420
+,"In training, same label only","136,327",51.0%,"33,605",0.9984,0.9986,0.9997
+,"In training, another label too","4,689",1.8%,229,0.6642,0.8105,0.8172
+,All test rows,"267,303",100%,"155,647",0.9728,0.9821,0.9832
+2,Input not in training,"126,287",47.2%,"121,820",0.5739,0.6832,0.6769
+,"In training, same label only","129,797",48.6%,"33,493",0.8750,0.9142,0.9896
+,"In training, another label too","11,219",4.2%,340,0.5601,0.5845,0.5851
+,All test rows,"267,303",100%,"155,647",0.7103,0.7371,0.7406

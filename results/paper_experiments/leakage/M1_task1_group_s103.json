@@ -1,0 +1,65 @@
+{
+ "model": "M1",
+ "task": 1,
+ "split": "group",
+ "split_seed": 103,
+ "algo": "xgb",
+ "tree_seed": 42,
+ "hyperparameters": {
+  "n_estimators": 1000,
+  "max_depth": 8,
+  "learning_rate": 0.1,
+  "subsample": 0.8,
+  "colsample_bytree": 0.8,
+  "tree_method": "hist",
+  "device": "cuda",
+  "early_stopping_rounds": 30,
+  "max_bin": 256
+ },
+ "rows": {
+  "train": 90774,
+  "val": 11333,
+  "dev_test": 11292
+ },
+ "overlap": {
+  "dev_test_rows": 11292,
+  "rows_with_input_seen_in_train": 0,
+  "share_input_seen": 0.0,
+  "rows_with_input_and_label_seen_in_train": 0
+ },
+ "fit_seconds": 3.1,
+ "predict_rows_per_s": 147816,
+ "best_iteration": 595,
+ "dev_test_metrics": {
+  "tp": 5287,
+  "tn": 5992,
+  "fp": 5,
+  "fn": 8,
+  "accuracy": 0.998849,
+  "precision_malicious": 0.999055,
+  "recall_malicious": 0.998489,
+  "f1_malicious": 0.998772,
+  "precision_normal": 0.998667,
+  "recall_normal": 0.999166,
+  "f1_normal": 0.998916,
+  "macro_f1": 0.998844,
+  "fpr": 0.000834,
+  "pred_malicious_frac": 0.46865
+ },
+ "dev_test_metrics_unseen_inputs_only": {
+  "tp": 5287,
+  "tn": 5992,
+  "fp": 5,
+  "fn": 8,
+  "accuracy": 0.998849,
+  "precision_malicious": 0.999055,
+  "recall_malicious": 0.998489,
+  "f1_malicious": 0.998772,
+  "precision_normal": 0.998667,
+  "recall_normal": 0.999166,
+  "f1_normal": 0.998916,
+  "macro_f1": 0.998844,
+  "fpr": 0.000834,
+  "pred_malicious_frac": 0.46865
+ }
+}

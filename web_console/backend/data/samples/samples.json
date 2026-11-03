@@ -1,0 +1,56 @@
+{
+ "files": [
+  {
+   "name": "nsl_validation_sample.csv",
+   "title": "NSL-KDD \u00b7 balanced validation sample",
+   "description": "Up to 120 validation rows per attack family, raw NSL-KDD format, labels included.",
+   "rows": 461,
+   "class_counts": {
+    "Normal": 120,
+    "DoS/DDoS": 120,
+    "Recon": 120,
+    "Exploits": 101
+   }
+  },
+  {
+   "name": "nsl_validation_natural.csv",
+   "title": "NSL-KDD \u00b7 natural-mix validation sample",
+   "description": "2,000 random validation rows at the dataset's real class mix, raw NSL-KDD format, labels included.",
+   "rows": 2000,
+   "class_counts": {
+    "Normal": 1104,
+    "DoS/DDoS": 682,
+    "Recon": 193,
+    "Exploits": 21
+   }
+  },
+  {
+   "name": "unsw_validation_sample.csv",
+   "title": "UNSW-NB15 \u00b7 balanced validation sample",
+   "description": "Up to 150 validation rows per attack family, raw UNSW-NB15 format, labels included.",
+   "rows": 900,
+   "class_counts": {
+    "Normal": 150,
+    "DoS/DDoS": 150,
+    "Recon": 150,
+    "Exploits": 150,
+    "Backdoors": 150,
+    "Generic/Fuzzers": 150
+   }
+  },
+  {
+   "name": "unsw_validation_natural.csv",
+   "title": "UNSW-NB15 \u00b7 natural-mix validation sample",
+   "description": "5,000 random validation rows at the dataset's real class mix, raw UNSW-NB15 format, labels included.",
+   "rows": 5000,
+   "class_counts": {
+    "Normal": 4411,
+    "DoS/DDoS": 24,
+    "Recon": 34,
+    "Exploits": 88,
+    "Backdoors": 4,
+    "Generic/Fuzzers": 439
+   }
+  }
+ ]
+}

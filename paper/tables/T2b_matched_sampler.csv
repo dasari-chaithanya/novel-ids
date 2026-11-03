@@ -1,0 +1,5 @@
+Model,Sampling,Seeds,Macro-F1,NSL rows,UNSW rows,UNSW attack precision
+IDS-MTran B1 (features),equal25 sampler,1,0.9728,0.9841,0.9705,0.9045
+IDS-MTran B2 (features + mask),equal25 sampler,1,0.9722,0.9835,0.9698,0.9016
+XGBoost,equal25 weights,5,0.9758 ± 0.0002,0.9847 ± 0.0000,0.9738 ± 0.0002,0.9148 ± 0.0009
+Random forest,equal25 weights,5,0.9820 ± 0.0001,0.9848 ± 0.0000,0.9808 ± 0.0001,0.9614 ± 0.0005

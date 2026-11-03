@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\small
+\caption{M3 Task 1 with matched sampling: every model trained with the equal25 source$\times$label balance}
+\label{tab:T2b_matched_sampler}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & Sampling & Seeds & Macro-F1 & NSL rows & UNSW rows & UNSW attack precision \\
+\midrule
+IDS-MTran B1 (features) & equal25 sampler & 1 & 0.9728 & 0.9841 & 0.9705 & 0.9045 \\
+IDS-MTran B2 (features + mask) & equal25 sampler & 1 & 0.9722 & 0.9835 & 0.9698 & 0.9016 \\
+XGBoost & equal25 weights & 5 & 0.9758 $\pm$ 0.0002 & 0.9847 $\pm$ 0.0000 & 0.9738 $\pm$ 0.0002 & 0.9148 $\pm$ 0.0009 \\
+Random forest & equal25 weights & 5 & 0.9820 $\pm$ 0.0001 & 0.9848 $\pm$ 0.0000 & 0.9808 $\pm$ 0.0001 & 0.9614 $\pm$ 0.0005 \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\footnotesize Trees reproduce IDS-MTran's sampler through sample weights (25\% of total weight per source$\times$label stratum). Under matched sampling both tree models remain ahead of IDS-MTran.
+\end{table}

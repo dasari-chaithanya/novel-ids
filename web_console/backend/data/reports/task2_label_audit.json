@@ -1,0 +1,128 @@
+{
+  "taxonomy": [
+    "Normal",
+    "DoS/DDoS",
+    "Recon",
+    "Exploits",
+    "Backdoors",
+    "Generic/Fuzzers"
+  ],
+  "sealed_tests_read": false,
+  "models": {
+    "m1": {
+      "train": {
+        "rows": 100758,
+        "binary_agreement": true,
+        "nsl": {
+          "Normal": 53789,
+          "DoS/DDoS": 36771,
+          "Recon": 9354,
+          "Exploits": 844
+        },
+        "unique_inputs": 100751,
+        "conflicting_input_groups": 0,
+        "rows_in_conflicting_groups": 0,
+        "majority_vote_ceiling_accuracy": 1.0,
+        "top_conflict_pairs": {}
+      },
+      "val": {
+        "rows": 12641,
+        "binary_agreement": true,
+        "nsl": {
+          "Normal": 6737,
+          "DoS/DDoS": 4605,
+          "Recon": 1198,
+          "Exploits": 101
+        }
+      }
+    },
+    "m2": {
+      "train": {
+        "rows": 2031909,
+        "binary_agreement": true,
+        "unsw": {
+          "Normal": 1773462,
+          "DoS/DDoS": 13023,
+          "Recon": 13318,
+          "Exploits": 37008,
+          "Backdoors": 1865,
+          "Generic/Fuzzers": 193233
+        },
+        "unique_inputs": 1635107,
+        "conflicting_input_groups": 1841,
+        "rows_in_conflicting_groups": 32433,
+        "majority_vote_ceiling_accuracy": 0.990893,
+        "top_conflict_pairs": {
+          "DoS/DDoS | Exploits": 9603,
+          "Exploits | Generic/Fuzzers": 3733,
+          "Recon | Exploits": 3389,
+          "DoS/DDoS | Recon": 3343,
+          "DoS/DDoS | Generic/Fuzzers": 3248,
+          "Recon | Generic/Fuzzers": 3162
+        }
+      },
+      "val": {
+        "rows": 253105,
+        "binary_agreement": true,
+        "unsw": {
+          "Normal": 222041,
+          "DoS/DDoS": 1607,
+          "Recon": 1644,
+          "Exploits": 4582,
+          "Backdoors": 220,
+          "Generic/Fuzzers": 23011
+        }
+      }
+    },
+    "m3": {
+      "train": {
+        "rows": 2132667,
+        "binary_agreement": true,
+        "nsl": {
+          "Normal": 53789,
+          "DoS/DDoS": 36771,
+          "Recon": 9354,
+          "Exploits": 844
+        },
+        "unsw": {
+          "Normal": 1773462,
+          "DoS/DDoS": 13023,
+          "Recon": 13318,
+          "Exploits": 37008,
+          "Backdoors": 1865,
+          "Generic/Fuzzers": 193233
+        },
+        "unique_inputs": 1074651,
+        "conflicting_input_groups": 1176,
+        "rows_in_conflicting_groups": 96528,
+        "majority_vote_ceiling_accuracy": 0.987902,
+        "top_conflict_pairs": {
+          "DoS/DDoS | Exploits": 10006,
+          "DoS/DDoS | Recon": 6000,
+          "Exploits | Generic/Fuzzers": 3909,
+          "DoS/DDoS | Generic/Fuzzers": 3594,
+          "Recon | Exploits": 3400,
+          "Recon | Generic/Fuzzers": 3297
+        }
+      },
+      "val": {
+        "rows": 265746,
+        "binary_agreement": true,
+        "nsl": {
+          "Normal": 6737,
+          "DoS/DDoS": 4605,
+          "Recon": 1198,
+          "Exploits": 101
+        },
+        "unsw": {
+          "Normal": 222041,
+          "DoS/DDoS": 1607,
+          "Recon": 1644,
+          "Exploits": 4582,
+          "Backdoors": 220,
+          "Generic/Fuzzers": 23011
+        }
+      }
+    }
+  }
+}

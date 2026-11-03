@@ -1,0 +1,20 @@
+\begin{table}[h!]
+\centering
+\small
+\caption{Mapping of original attack labels to the shared attack-family taxonomy}
+\label{tab:T12_label_map}
+
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.5\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}}
+\toprule
+Family & NSL-KDD labels & UNSW-NB15 attack\_cat \\
+\midrule
+Normal & normal & benign, normal \\
+DoS/DDoS & apache2, back, land, mailbomb, neptune, pod, processtable, smurf, teardrop, udpstorm, worm & dos \\
+Recon & ipsweep, mscan, nmap, portsweep, saint, satan & analysis, reconnaissance \\
+Exploits & buffer\_overflow, ftp\_write, guess\_passwd, httptunnel, imap, loadmodule, multihop, named, perl, phf, ps, rootkit, sendmail, snmpgetattack, snmpguess, spy, sqlattack, warezclient, warezmaster, xlock, xsnoop, xterm & exploits, shellcode, worms \\
+Backdoors & --- & backdoor, backdoors \\
+Generic/Fuzzers & --- & fuzzers, generic \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\footnotesize Exact strings as matched (lower-case). NSL-KDD R2L and U2R attacks map to Exploits; NSL-KDD worm maps to DoS/DDoS. UNSW-NB15 Analysis maps to Recon, Worms and Shellcode to Exploits, and Generic and Fuzzers share one family.
+\end{table}

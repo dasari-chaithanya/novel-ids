@@ -1,0 +1,109 @@
+{
+  "taxonomy": [
+    "Normal",
+    "DoS/DDoS",
+    "Recon",
+    "Exploits",
+    "Backdoors",
+    "Generic/Fuzzers"
+  ],
+  "mapping_source": "D:\\AI_projects\\cyber\\IDS\\V2_SOURCE_LABEL_MAPPING.md",
+  "raw_sources": [
+    "...\\NSL-KDD\\KDDTrain+.txt (label col 41)",
+    "...\\UNSW-NB15\\UNSW-NB15_{1..4}.csv (attack_cat col 47)"
+  ],
+  "files": {
+    "m1_train_y6.npy": {
+      "sha256": "593c312fe4b50caa2427ebbe620f13e5bad7cea1af741da67d458a5981cfc371",
+      "source_npz": "m1_train.npz",
+      "source_npz_sha256": "f16a9104805fbb25daa9793405d41712dc208a73886b6c06fcb130ea329d7c23",
+      "row_id_sha256": "583fbbfc4dd3d44e84e54c37a882a93f3e60b63b809443007303e720c673f373",
+      "rows": 100758,
+      "binary_agreement": true,
+      "class_counts": {
+        "Normal": 53789,
+        "DoS/DDoS": 36771,
+        "Recon": 9354,
+        "Exploits": 844
+      }
+    },
+    "m1_val_y6.npy": {
+      "sha256": "71eb8e36c1278ab56501ef4f4814fd987a668ec53b0f8dd8f7ff7df38247d063",
+      "source_npz": "m1_val.npz",
+      "source_npz_sha256": "9f059c0ae4c4cd103bbfe7f44b5384a13be90834ed658a0b32c4b300ad907565",
+      "row_id_sha256": "83db5946a550104ac8430de71717994431832b5dd8c1d13dc3051cc589133efc",
+      "rows": 12641,
+      "binary_agreement": true,
+      "class_counts": {
+        "Normal": 6737,
+        "DoS/DDoS": 4605,
+        "Recon": 1198,
+        "Exploits": 101
+      }
+    },
+    "m2_train_y6.npy": {
+      "sha256": "2b8fe83fc5718e70a91f207027313e616a2309f5b9ddf35706f54b03ec9846c5",
+      "source_npz": "m2_train.npz",
+      "source_npz_sha256": "8b0b71bb72aff1d30f6b1c1d8a0fb2c2070ce5718766be454b8e6218b7b74445",
+      "row_id_sha256": "f5d0bc442c46e0e85a85beb474408fcd6ae84041dafd837c8f5d464cbe2669a9",
+      "rows": 2031909,
+      "binary_agreement": true,
+      "class_counts": {
+        "Normal": 1773462,
+        "DoS/DDoS": 13023,
+        "Recon": 13318,
+        "Exploits": 37008,
+        "Backdoors": 1865,
+        "Generic/Fuzzers": 193233
+      }
+    },
+    "m2_val_y6.npy": {
+      "sha256": "6b18b7a613bf055e1be97cec9b54973ed44b0defe4466b1bb56da2da510f7ee5",
+      "source_npz": "m2_val.npz",
+      "source_npz_sha256": "2f9a84d258d1633d7ac3a2fa8c0952f15067408977927ac16c9acd7fae9209ee",
+      "row_id_sha256": "72b384dac680cdfac7a9a49eee5ef0c2c46eac48d96b0991118bc37024c07b9e",
+      "rows": 253105,
+      "binary_agreement": true,
+      "class_counts": {
+        "Normal": 222041,
+        "DoS/DDoS": 1607,
+        "Recon": 1644,
+        "Exploits": 4582,
+        "Backdoors": 220,
+        "Generic/Fuzzers": 23011
+      }
+    },
+    "m3_train_y6.npy": {
+      "sha256": "b733fa199c3f995d246853412138b21df3147b032c825111a78bd6317337f13d",
+      "source_npz": "m3_train.npz",
+      "source_npz_sha256": "667c815b070b7f3f559c915b46ad531fbe94f3326eb45266366e7013deabe329",
+      "row_id_sha256": "4084c651fa47f2f7fd276b26e7c8d94088e8bf662ba81346962dc91aac6f660b",
+      "rows": 2132667,
+      "binary_agreement": true,
+      "class_counts": {
+        "Normal": 1827251,
+        "DoS/DDoS": 49794,
+        "Recon": 22672,
+        "Exploits": 37852,
+        "Backdoors": 1865,
+        "Generic/Fuzzers": 193233
+      }
+    },
+    "m3_val_y6.npy": {
+      "sha256": "287a3bb80103d3e16c888c56352e5b559052d185ed163b518ce6cace5fe7756a",
+      "source_npz": "m3_val.npz",
+      "source_npz_sha256": "2acf0130dc7abca85dbe20d9c30b24ece3a75b1b86de4f29e81e88d0696cc65b",
+      "row_id_sha256": "1c6abb85be35836f9ec1295f4a15ad9e208e36f1496893339348e5863a08cae7",
+      "rows": 265746,
+      "binary_agreement": true,
+      "class_counts": {
+        "Normal": 228778,
+        "DoS/DDoS": 6212,
+        "Recon": 2842,
+        "Exploits": 4683,
+        "Backdoors": 220,
+        "Generic/Fuzzers": 23011
+      }
+    }
+  }
+}

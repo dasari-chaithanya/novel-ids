@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Task 1 (attack vs normal), sealed internal test, macro-F1 (mean $\pm$ std over seeds)}
+\label{tab:T2_task1}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrr}
+\toprule
+Input & Model & Seeds & Macro-F1 \\
+\midrule
+M1 & IDS-MTran & 5 & 0.9980 $\pm$ 0.0004 \\
+M1 & MLP & 5 & 0.9981 $\pm$ 0.0004 \\
+M1 & CNN & 5 & 0.9982 $\pm$ 0.0002 \\
+M1 & LSTM (rows) & 5 & 0.9924 $\pm$ 0.0010 \\
+M1 & Plain Transformer & 5 & 0.9956 $\pm$ 0.0013 \\
+ & Logistic regression & 1 & 0.9846 \\
+ & Random forest & 5 & 0.9995 $\pm$ 0.0001 \\
+ & XGBoost & 5 & 0.9998 $\pm$ 0.0000 \\
+M2 & IDS-MTran & 1 & 0.9816 \\
+ & Logistic regression & 1 & 0.9776 \\
+ & Random forest & 5 & 0.9866 $\pm$ 0.0001 \\
+ & XGBoost & 5 & 0.9890 $\pm$ 0.0002 \\
+M3 & IDS-MTran & 1 & 0.9728 \\
+ & Logistic regression & 1 & 0.9191 \\
+ & Random forest & 5 & 0.9832 $\pm$ 0.0001 \\
+ & XGBoost & 5 & 0.9822 $\pm$ 0.0001 \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\footnotesize Every model uses the same partitions and fixed settings; nothing was tuned on the test set. M3 IDS-MTran uses the equal25 source$\times$label sampler.
+\end{table}

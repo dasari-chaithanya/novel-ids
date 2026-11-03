@@ -1,0 +1,157 @@
+{
+ "variant": "no_pwp",
+ "task": 2,
+ "seed": 42,
+ "run_dir": "C:\\IDS_task1_binary\\ids_v2_framework\\runs\\task2_multiclass\\M1\\train_paper_no_pwp_seed42",
+ "selected_epoch": 10,
+ "validation_macro_f1": 0.982219,
+ "params": 318116,
+ "kddtest_sha256": "fa46b0935342616aa83b7c2578db355b6a7aaabbc492248172c7a1e8b7ab8f84",
+ "kddtest": {
+  "accuracy": 0.791829,
+  "macro_f1": 0.699779,
+  "weighted_f1": 0.771702,
+  "supported_classes": 4,
+  "per_class": {
+   "Normal": {
+    "support": 9711,
+    "predicted": 12694,
+    "precision": 0.713565,
+    "recall": 0.932757,
+    "f1": 0.80857
+   },
+   "DoS/DDoS": {
+    "support": 7460,
+    "predicted": 6599,
+    "precision": 0.960449,
+    "recall": 0.849598,
+    "f1": 0.901629
+   },
+   "Recon": {
+    "support": 2421,
+    "predicted": 2427,
+    "precision": 0.743717,
+    "recall": 0.74556,
+    "f1": 0.744637
+   },
+   "Exploits": {
+    "support": 2952,
+    "predicted": 824,
+    "precision": 0.788835,
+    "recall": 0.22019,
+    "f1": 0.34428
+   }
+  },
+  "confusion_matrix": [
+   [
+    9058,
+    92,
+    554,
+    7
+   ],
+   [
+    918,
+    6338,
+    37,
+    167
+   ],
+   [
+    448,
+    168,
+    1805,
+    0
+   ],
+   [
+    2270,
+    1,
+    31,
+    650
+   ]
+  ],
+  "attack_vs_normal": {
+   "precision": 0.933706,
+   "recall": 0.716668,
+   "fpr": 0.067243,
+   "tp": 9197,
+   "fp": 653,
+   "fn": 3636,
+   "tn": 9058
+  }
+ },
+ "kddtest_rows_per_s": 7405,
+ "internal_test": {
+  "accuracy": 0.998328,
+  "macro_f1": 0.981871,
+  "weighted_f1": 0.998305,
+  "supported_classes": 4,
+  "per_class": {
+   "Normal": {
+    "support": 6810,
+    "predicted": 6813,
+    "precision": 0.998239,
+    "recall": 0.998678,
+    "f1": 0.998458
+   },
+   "DoS/DDoS": {
+    "support": 4546,
+    "predicted": 4546,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "Recon": {
+    "support": 1103,
+    "predicted": 1109,
+    "precision": 0.993688,
+    "recall": 0.999093,
+    "f1": 0.996383
+   },
+   "Exploits": {
+    "support": 101,
+    "predicted": 92,
+    "precision": 0.978261,
+    "recall": 0.891089,
+    "f1": 0.932642
+   }
+  },
+  "confusion_matrix": [
+   [
+    6801,
+    0,
+    7,
+    2
+   ],
+   [
+    0,
+    4546,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    1102,
+    0
+   ],
+   [
+    11,
+    0,
+    0,
+    90
+   ]
+  ],
+  "attack_vs_normal": {
+   "precision": 0.998434,
+   "recall": 0.997913,
+   "fpr": 0.001322,
+   "tp": 5738,
+   "fp": 9,
+   "fn": 12,
+   "tn": 6801
+  }
+ },
+ "train_seconds": 594.2,
+ "epochs_trained": 10,
+ "peak_gpu_memory_mb": 725.6,
+ "single_flow_latency_ms": 5.963
+}

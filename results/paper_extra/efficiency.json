@@ -1,0 +1,110 @@
+{
+ "hardware": {
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "cpu_threads": 10,
+  "platform": "Windows-10-10.0.26300-SP0",
+  "torch": "2.3.0+cu121"
+ },
+ "rows": 22544,
+ "notes": "GPU: BF16 autocast, batch 1024 (as in evaluation). CPU: FP32, batch 1024. Latency: one flow per call, median of 300 calls after 30 warm-up calls. Laptop GPU; absolute numbers are indicative, ratios matter.",
+ "models": {
+  "full": {
+   "params": 317986,
+   "flops_per_flow": 122941696,
+   "gpu_rows_per_s": 7492,
+   "cpu_rows_per_s": 363,
+   "cpu_latency_ms": 13.782,
+   "gpu_latency_ms": 20.975,
+   "task1_train_s_per_epoch_median": 49.6,
+   "task2_train_s_per_epoch_median": 49.5
+  },
+  "mlp": {
+   "params": 70274,
+   "flops_per_flow": 139776,
+   "gpu_rows_per_s": 380425,
+   "cpu_rows_per_s": 228371,
+   "cpu_latency_ms": 0.521,
+   "gpu_latency_ms": 1.298,
+   "task1_train_s_per_epoch_median": 12.8,
+   "task2_train_s_per_epoch_median": 5.1
+  },
+  "cnn": {
+   "params": 56194,
+   "flops_per_flow": 8045824,
+   "gpu_rows_per_s": 188188,
+   "cpu_rows_per_s": 3954,
+   "cpu_latency_ms": 1.057,
+   "gpu_latency_ms": 2.892,
+   "task1_train_s_per_epoch_median": 7.9,
+   "task2_train_s_per_epoch_median": 7.8
+  },
+  "lstm_rows": {
+   "params": 53378,
+   "flops_per_flow": 1253632,
+   "gpu_rows_per_s": 257721,
+   "cpu_rows_per_s": 27129,
+   "cpu_latency_ms": 1.37,
+   "gpu_latency_ms": 2.978,
+   "task1_train_s_per_epoch_median": 11.7,
+   "task2_train_s_per_epoch_median": 16.2
+  },
+  "transformer": {
+   "params": 100226,
+   "flops_per_flow": 38947072,
+   "gpu_rows_per_s": 8665,
+   "cpu_rows_per_s": 603,
+   "cpu_latency_ms": 4.49,
+   "gpu_latency_ms": 4.357,
+   "task1_train_s_per_epoch_median": 16.7,
+   "task2_train_s_per_epoch_median": 15.5
+  },
+  "no_cfe": {
+   "params": 305506,
+   "flops_per_flow": 119402752,
+   "gpu_rows_per_s": 3449,
+   "cpu_rows_per_s": 83,
+   "cpu_latency_ms": 21.535,
+   "gpu_latency_ms": 27.512,
+   "task1_train_s_per_epoch_median": 48.7,
+   "task2_train_s_per_epoch_median": 44.4
+  },
+  "no_pwp": {
+   "params": 317986,
+   "flops_per_flow": 122941696,
+   "gpu_rows_per_s": 7464,
+   "cpu_rows_per_s": 164,
+   "cpu_latency_ms": 13.108,
+   "gpu_latency_ms": 16.729,
+   "task1_train_s_per_epoch_median": 45.2,
+   "task2_train_s_per_epoch_median": 97.9
+  },
+  "single_branch": {
+   "params": 115074,
+   "flops_per_flow": 39601408,
+   "gpu_rows_per_s": 23959,
+   "cpu_rows_per_s": 612,
+   "cpu_latency_ms": 2.918,
+   "gpu_latency_ms": 3.148,
+   "task1_train_s_per_epoch_median": 16.8,
+   "task2_train_s_per_epoch_median": 22.6
+  },
+  "xgb": {
+   "fit_seconds_task1": 2.3,
+   "trees": 339,
+   "cpu_rows_per_s": 234772,
+   "cpu_latency_ms": 0.895
+  },
+  "rf": {
+   "fit_seconds_task1": 2.5,
+   "trees": 100,
+   "total_nodes": 107954,
+   "cpu_rows_per_s": 214721,
+   "cpu_latency_ms": 34.708
+  },
+  "lr": {
+   "fit_seconds_task1": 1.1,
+   "cpu_rows_per_s": 1383713,
+   "cpu_latency_ms": 0.09
+  }
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "test_rows": 267303,
+ "test_unique_inputs": 155647,
+ "tasks": {
+  "task1": {
+   "subsets": {
+    "unseen": {
+     "rows": 126287,
+     "share": 0.472449,
+     "unique_inputs": 121820,
+     "rows_nsl": 3921,
+     "rows_unsw": 122366
+    },
+    "seen_same_label": {
+     "rows": 136327,
+     "share": 0.510009,
+     "unique_inputs": 33605,
+     "rows_nsl": 5519,
+     "rows_unsw": 130808
+    },
+    "seen_other_label": {
+     "rows": 4689,
+     "share": 0.017542,
+     "unique_inputs": 229,
+     "rows_nsl": 3120,
+     "rows_unsw": 1569
+    }
+   },
+   "scores": {
+    "IDS-MTran": {
+     "all": 0.972828,
+     "unseen": {
+      "macro_f1": 0.912365,
+      "accuracy": 0.978691
+     },
+     "seen_same_label": {
+      "macro_f1": 0.998407,
+      "accuracy": 0.998995
+     },
+     "seen_other_label": {
+      "macro_f1": 0.664201,
+      "accuracy": 0.831734
+     }
+    },
+    "XGBoost": {
+     "all": 0.982096,
+     "unseen": {
+      "macro_f1": 0.940032,
+      "accuracy": 0.987695
+     },
+     "seen_same_label": {
+      "macro_f1": 0.998591,
+      "accuracy": 0.999112
+     },
+     "seen_other_label": {
+      "macro_f1": 0.810529,
+      "accuracy": 0.868202
+     }
+    },
+    "Random forest": {
+     "all": 0.9832,
+     "unseen": {
+      "macro_f1": 0.942001,
+      "accuracy": 0.988019
+     },
+     "seen_same_label": {
+      "macro_f1": 0.99972,
+      "accuracy": 0.999824
+     },
+     "seen_other_label": {
+      "macro_f1": 0.817223,
+      "accuracy": 0.869055
+     }
+    }
+   }
+  },
+  "task2": {
+   "subsets": {
+    "unseen": {
+     "rows": 126287,
+     "share": 0.472449,
+     "unique_inputs": 121820,
+     "rows_nsl": 3921,
+     "rows_unsw": 122366,
+     "by_family": {
+      "Normal": 119341,
+      "DoS/DDoS": 598,
+      "Recon": 942,
+      "Exploits": 3260,
+      "Backdoors": 81,
+      "Generic/Fuzzers": 2065
+     }
+    },
+    "seen_same_label": {
+     "rows": 129797,
+     "share": 0.48558,
+     "unique_inputs": 33493,
+     "rows_nsl": 3639,
+     "rows_unsw": 126158,
+     "by_family": {
+      "Normal": 109640,
+      "DoS/DDoS": 352,
+      "Recon": 689,
+      "Exploits": 54,
+      "Backdoors": 0,
+      "Generic/Fuzzers": 19062
+     }
+    },
+    "seen_other_label": {
+     "rows": 11219,
+     "share": 0.041971,
+     "unique_inputs": 340,
+     "rows_nsl": 5000,
+     "rows_unsw": 6219,
+     "by_family": {
+      "Normal": 916,
+      "DoS/DDoS": 5319,
+      "Recon": 1174,
+      "Exploits": 1407,
+      "Backdoors": 163,
+      "Generic/Fuzzers": 2240
+     }
+    }
+   },
+   "scores": {
+    "IDS-MTran": {
+     "all": 0.710349,
+     "unseen": {
+      "macro_f1": 0.573909,
+      "accuracy": 0.97276
+     },
+     "seen_same_label": {
+      "macro_f1": 0.875024,
+      "accuracy": 0.998598
+     },
+     "seen_other_label": {
+      "macro_f1": 0.56005,
+      "accuracy": 0.72395
+     }
+    },
+    "XGBoost": {
+     "all": 0.737102,
+     "unseen": {
+      "macro_f1": 0.683237,
+      "accuracy": 0.978905
+     },
+     "seen_same_label": {
+      "macro_f1": 0.914175,
+      "accuracy": 0.998467
+     },
+     "seen_other_label": {
+      "macro_f1": 0.584545,
+      "accuracy": 0.734647
+     }
+    },
+    "Random forest": {
+     "all": 0.740597,
+     "unseen": {
+      "macro_f1": 0.676898,
+      "accuracy": 0.978834
+     },
+     "seen_same_label": {
+      "macro_f1": 0.989573,
+      "accuracy": 0.999784
+     },
+     "seen_other_label": {
+      "macro_f1": 0.585052,
+      "accuracy": 0.734736
+     }
+    }
+   }
+  }
+ },
+ "inputs_in_two_subsets": {
+  "task1": 7,
+  "task2": 6
+ }
+}

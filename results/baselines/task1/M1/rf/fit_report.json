@@ -1,0 +1,45 @@
+{
+ "task": 1,
+ "model": "M1",
+ "algo": "rf",
+ "name": "Random forest",
+ "seed": 42,
+ "hyperparameters": {
+  "n_estimators": 100,
+  "max_features": "sqrt",
+  "min_samples_leaf": 1,
+  "max_samples_large": 0.25,
+  "n_jobs": 12
+ },
+ "input": "flattened Gate 2D tensor",
+ "sampling": "natural prevalence",
+ "n_classes": 2,
+ "train_rows": 100758,
+ "train_identity": {
+  "data_sha256": "f16a9104805fbb25daa9793405d41712dc208a73886b6c06fcb130ea329d7c23",
+  "labels_sha256": "593c312fe4b50caa2427ebbe620f13e5bad7cea1af741da67d458a5981cfc371"
+ },
+ "val_identity": {
+  "data_sha256": "9f059c0ae4c4cd103bbfe7f44b5384a13be90834ed658a0b32c4b300ad907565",
+  "labels_sha256": "71eb8e36c1278ab56501ef4f4814fd987a668ec53b0f8dd8f7ff7df38247d063"
+ },
+ "fit_seconds": 2.5,
+ "val_predict_rows_per_s": 279650,
+ "best_iteration": null,
+ "validation_metrics": {
+  "tp": 5892,
+  "tn": 6736,
+  "fp": 1,
+  "fn": 12,
+  "accuracy": 0.998972,
+  "precision_malicious": 0.99983,
+  "recall_malicious": 0.997967,
+  "f1_malicious": 0.998898,
+  "precision_normal": 0.998222,
+  "recall_normal": 0.999852,
+  "f1_normal": 0.999036,
+  "macro_f1": 0.998967,
+  "fpr": 0.000148,
+  "pred_malicious_frac": 0.466181
+ }
+}

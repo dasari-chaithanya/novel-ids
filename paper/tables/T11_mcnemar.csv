@@ -1,0 +1,13 @@
+Task,Test set,Baseline,Seeds IDS-MTran ahead,Seeds significant
+1,internal,CNN,1/5,0/5
+1,internal,MLP,2/5,0/5
+1,internal,XGBoost,0/5,5/5
+1,KDDTest+,CNN,2/5,5/5
+1,KDDTest+,MLP,3/5,5/5
+1,KDDTest+,XGBoost,3/5,4/5
+2,internal,CNN,0/5,3/5
+2,internal,MLP,2/5,0/5
+2,internal,XGBoost,0/5,5/5
+2,KDDTest+,CNN,2/5,4/5
+2,KDDTest+,MLP,5/5,5/5
+2,KDDTest+,XGBoost,2/5,4/5

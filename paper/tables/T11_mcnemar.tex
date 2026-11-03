@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Exact McNemar tests, IDS-MTran vs baseline on identical rows, per seed (Holm over 5 seeds)}
+\label{tab:T11_mcnemar}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+Task & Test set & Baseline & Seeds IDS-MTran ahead & Seeds significant \\
+\midrule
+1 & internal & CNN & 1/5 & 0/5 \\
+1 & internal & MLP & 2/5 & 0/5 \\
+1 & internal & XGBoost & 0/5 & 5/5 \\
+1 & KDDTest+ & CNN & 2/5 & 5/5 \\
+1 & KDDTest+ & MLP & 3/5 & 5/5 \\
+1 & KDDTest+ & XGBoost & 3/5 & 4/5 \\
+2 & internal & CNN & 0/5 & 3/5 \\
+2 & internal & MLP & 2/5 & 0/5 \\
+2 & internal & XGBoost & 0/5 & 5/5 \\
+2 & KDDTest+ & CNN & 2/5 & 4/5 \\
+2 & KDDTest+ & MLP & 5/5 & 5/5 \\
+2 & KDDTest+ & XGBoost & 2/5 & 4/5 \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\footnotesize On KDDTest+ single-seed tests are mostly significant but the winner changes between seeds; the seed-paired intervals of the deep-baseline table are the primary evidence.
+\end{table}

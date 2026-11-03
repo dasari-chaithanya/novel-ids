@@ -1,0 +1,34 @@
+2026-11-03 15:37:17  BOOTSTRAP: paired, groups of identical encoded input, B=2000
+2026-11-03 15:37:51    internal_test task1 full-cnn: -0.0002  seed [-0.000535, 0.00015]  group [-0.00061, 0.000273]  two-level [-0.000754, 0.00037]
+2026-11-03 15:37:51    internal_test task1 full-mlp: -0.0001  seed [-0.000795, 0.000635]  group [-0.000482, 0.000337]  two-level [-0.00072, 0.000592]
+2026-11-03 15:37:51    internal_test task1 full-xgb: -0.0018  seed [-0.002283, -0.001342]  group [-0.002403, -0.001234]  two-level [-0.0025, -0.00114]
+2026-11-03 15:38:02    internal_test task2 full-cnn: -0.0093  seed [-0.018223, -0.00042]  group [-0.01382, -0.005251]  two-level [-0.017159, -0.002232]
+2026-11-03 15:38:02    internal_test task2 full-mlp: +0.0050  seed [-0.005336, 0.015267]  group [-0.002488, 0.013958]  two-level [-0.005706, 0.016129]
+2026-11-03 15:38:02    internal_test task2 full-xgb: -0.0232  seed [-0.030531, -0.015772]  group [-0.032321, -0.015014]  two-level [-0.034321, -0.013557]
+2026-11-03 15:38:07    kddtest task1 full-cnn: +0.0005  seed [-0.016153, 0.017196]  group [-0.001428, 0.002469]  two-level [-0.009801, 0.011278]
+2026-11-03 15:38:07    kddtest task1 full-mlp: +0.0056  seed [-0.018879, 0.030146]  group [0.00397, 0.00731]  two-level [-0.00991, 0.020374]
+2026-11-03 15:38:07    kddtest task1 full-xgb: -0.0022  seed [-0.018809, 0.014401]  group [-0.004256, -0.000186]  two-level [-0.012696, 0.008497]
+2026-11-03 15:38:26    kddtest task2 full-cnn: +0.0055  seed [-0.04768, 0.058637]  group [0.001659, 0.009084]  two-level [-0.029583, 0.038485]
+2026-11-03 15:38:26    kddtest task2 full-mlp: +0.0176  seed [-0.015165, 0.050411]  group [0.013072, 0.021926]  two-level [-0.002134, 0.039018]
+2026-11-03 15:38:26    kddtest task2 full-xgb: +0.0162  seed [-0.026502, 0.058844]  group [0.011748, 0.020605]  two-level [-0.010811, 0.044311]
+2026-11-03 15:38:26  bootstrap finished in 69s
+2026-11-03 15:38:44  M3 OVERLAP: test rows by whether their encoded input occurs in training
+2026-11-03 15:39:17    task1: unseen 126,287 (47.2%)  seen_same_label 136,327 (51.0%)  seen_other_label 4,689 (1.8%)
+2026-11-03 15:39:17      IDS-MTran      all 0.9728  unseen 0.9124  seen_same_label 0.9984  seen_other_label 0.6642
+2026-11-03 15:39:17      XGBoost        all 0.9821  unseen 0.9400  seen_same_label 0.9986  seen_other_label 0.8105
+2026-11-03 15:39:17      Random forest  all 0.9832  unseen 0.9420  seen_same_label 0.9997  seen_other_label 0.8172
+2026-11-03 15:39:40    task2: unseen 126,287 (47.2%)  seen_same_label 129,797 (48.6%)  seen_other_label 11,219 (4.2%)
+2026-11-03 15:39:40      IDS-MTran      all 0.7103  unseen 0.5739  seen_same_label 0.8750  seen_other_label 0.5601
+2026-11-03 15:39:40      XGBoost        all 0.7371  unseen 0.6832  seen_same_label 0.9142  seen_other_label 0.5845
+2026-11-03 15:39:40      Random forest  all 0.7406  unseen 0.6769  seen_same_label 0.9896  seen_other_label 0.5851
+2026-11-03 15:39:40  m3overlap finished in 56s
+2026-11-03 16:01:57  M3 OVERLAP: test rows by whether their encoded input occurs in training
+2026-11-03 16:02:40    task1: unseen 126,287 (47.2%)  seen_same_label 136,327 (51.0%)  seen_other_label 4,689 (1.8%)
+2026-11-03 16:02:40      IDS-MTran      all 0.9728  unseen 0.9124  seen_same_label 0.9984  seen_other_label 0.6642
+2026-11-03 16:02:40      XGBoost        all 0.9821  unseen 0.9400  seen_same_label 0.9986  seen_other_label 0.8105
+2026-11-03 16:02:40      Random forest  all 0.9832  unseen 0.9420  seen_same_label 0.9997  seen_other_label 0.8172
+2026-11-03 16:03:03    task2: unseen 126,287 (47.2%)  seen_same_label 129,797 (48.6%)  seen_other_label 11,219 (4.2%)
+2026-11-03 16:03:03      IDS-MTran      all 0.7103  unseen 0.5739  seen_same_label 0.8750  seen_other_label 0.5601
+2026-11-03 16:03:03      XGBoost        all 0.7371  unseen 0.6832  seen_same_label 0.9142  seen_other_label 0.5845
+2026-11-03 16:03:03      Random forest  all 0.7406  unseen 0.6769  seen_same_label 0.9896  seen_other_label 0.5851
+2026-11-03 16:03:03  m3overlap finished in 66s

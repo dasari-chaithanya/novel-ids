@@ -1,0 +1,58 @@
+{
+ "task": 1,
+ "algo": "lr",
+ "seed": 42,
+ "model_dir": "C:\\IDS_task1_binary\\ids_v2_framework\\runs\\baselines\\task1\\M1\\lr",
+ "kddtest_sha256": "fa46b0935342616aa83b7c2578db355b6a7aaabbc492248172c7a1e8b7ab8f84",
+ "evaluated": "2026-10-29 00:53:56",
+ "metrics": {
+  "full": {
+   "tp": 7850,
+   "tn": 8965,
+   "fp": 746,
+   "fn": 4983,
+   "accuracy": 0.745875,
+   "precision_malicious": 0.913215,
+   "recall_malicious": 0.611704,
+   "f1_malicious": 0.732652,
+   "precision_normal": 0.642744,
+   "recall_normal": 0.92318,
+   "f1_normal": 0.757851,
+   "macro_f1": 0.745252,
+   "fpr": 0.07682,
+   "pred_malicious_frac": 0.381299
+  },
+  "unseen_inputs_only": {
+   "tp": 7322,
+   "tn": 8881,
+   "fp": 725,
+   "fn": 4952,
+   "accuracy": 0.740539,
+   "precision_malicious": 0.909904,
+   "recall_malicious": 0.596546,
+   "f1_malicious": 0.720634,
+   "precision_normal": 0.642015,
+   "recall_normal": 0.924526,
+   "f1_normal": 0.757797,
+   "macro_f1": 0.739215,
+   "fpr": 0.075474,
+   "pred_malicious_frac": 0.367779
+  },
+  "duplicate_inputs_only": {
+   "tp": 528,
+   "tn": 84,
+   "fp": 21,
+   "fn": 31,
+   "accuracy": 0.921687,
+   "precision_malicious": 0.961749,
+   "recall_malicious": 0.944544,
+   "f1_malicious": 0.953069,
+   "precision_normal": 0.730435,
+   "recall_normal": 0.8,
+   "f1_normal": 0.763636,
+   "macro_f1": 0.858352,
+   "fpr": 0.2,
+   "pred_malicious_frac": 0.826807
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "rows": 22544,
+ "feature_match_in_KDDTrain+": 664,
+ "feature_and_label_match_in_KDDTrain+": 617,
+ "feature_match_in_M1_train_partition": 521,
+ "share_feature_match_KDDTrain+": 0.029454,
+ "rows_with_unseen_categories": 0,
+ "class_counts": {
+  "Normal": 9711,
+  "DoS/DDoS": 7460,
+  "Recon": 2421,
+  "Exploits": 2952
+ }
+}

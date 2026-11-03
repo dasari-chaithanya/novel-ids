@@ -1,0 +1,136 @@
+{
+ "task": 2,
+ "model": "M2",
+ "algo": "lr",
+ "name": "Logistic regression",
+ "seed": 42,
+ "hyperparameters": {
+  "C": 1.0,
+  "max_iter": 300,
+  "solver": "lbfgs"
+ },
+ "input": "flattened Gate 2D tensor",
+ "sampling": "natural prevalence",
+ "n_classes": 6,
+ "train_rows": 2031909,
+ "train_identity": {
+  "data_sha256": "8b0b71bb72aff1d30f6b1c1d8a0fb2c2070ce5718766be454b8e6218b7b74445",
+  "labels_sha256": "2b8fe83fc5718e70a91f207027313e616a2309f5b9ddf35706f54b03ec9846c5"
+ },
+ "val_identity": {
+  "data_sha256": "2f9a84d258d1633d7ac3a2fa8c0952f15067408977927ac16c9acd7fae9209ee",
+  "labels_sha256": "6b18b7a613bf055e1be97cec9b54973ed44b0defe4466b1bb56da2da510f7ee5"
+ },
+ "fit_seconds": 135.5,
+ "val_predict_rows_per_s": 1181494,
+ "best_iteration": null,
+ "validation_metrics": {
+  "accuracy": 0.975342,
+  "macro_f1": 0.538837,
+  "weighted_f1": 0.973349,
+  "supported_classes": 6,
+  "per_class": {
+   "Normal": {
+    "support": 222041,
+    "predicted": 222584,
+    "precision": 0.993274,
+    "recall": 0.995703,
+    "f1": 0.994487
+   },
+   "DoS/DDoS": {
+    "support": 1607,
+    "predicted": 206,
+    "precision": 0.315534,
+    "recall": 0.040448,
+    "f1": 0.071704
+   },
+   "Recon": {
+    "support": 1644,
+    "predicted": 1366,
+    "precision": 0.624451,
+    "recall": 0.518856,
+    "f1": 0.566777
+   },
+   "Exploits": {
+    "support": 4582,
+    "predicted": 6622,
+    "precision": 0.56569,
+    "recall": 0.817547,
+    "f1": 0.66869
+   },
+   "Backdoors": {
+    "support": 220,
+    "predicted": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "Generic/Fuzzers": {
+    "support": 23011,
+    "predicted": 22327,
+    "precision": 0.945626,
+    "recall": 0.917518,
+    "f1": 0.93136
+   }
+  },
+  "confusion_matrix": [
+   [
+    221087,
+    2,
+    173,
+    145,
+    0,
+    634
+   ],
+   [
+    56,
+    65,
+    28,
+    1331,
+    0,
+    127
+   ],
+   [
+    173,
+    21,
+    853,
+    524,
+    0,
+    73
+   ],
+   [
+    233,
+    94,
+    162,
+    3746,
+    0,
+    347
+   ],
+   [
+    8,
+    6,
+    12,
+    161,
+    0,
+    33
+   ],
+   [
+    1027,
+    18,
+    138,
+    715,
+    0,
+    21113
+   ]
+  ],
+  "attack_vs_normal": {
+   "precision": 0.968743,
+   "recall": 0.951809,
+   "fpr": 0.004297,
+   "tp": 29567,
+   "fp": 954,
+   "fn": 1497,
+   "tn": 221087
+  }
+ }
+}
