@@ -1,4 +1,69 @@
-# How Reliable Are Multi-Scale Transformer Intrusion Detectors?
+<div align="center">
+
+# 🛡️ NOVEL-IDS
+
+### How Reliable Are Multi-Scale Transformer Intrusion Detectors?
+
+*A group-disjoint, multi-seed re-evaluation of IDS-MTran on NSL-KDD and UNSW-NB15*
+
+![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.3-EE4C2C?logo=pytorch&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-app-FF4B4B?logo=streamlit&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-console-009688?logo=fastapi&logoColor=white)
+![Team](https://img.shields.io/badge/Team-G1518-1B2A4A)
+
+</div>
+
+---
+
+## At a glance
+
+| | |
+|---|---|
+| **Base paper** | IDS-MTran — Xi, Wang & Wang, *Scientific Reports* (2024) |
+| **Datasets** | NSL-KDD, UNSW-NB15 |
+| **Tasks** | Task 1: Normal vs Attack · Task 2: attack family |
+| **Split** | Gate 2D group-disjoint partitions M1 (12×12), M2 (15×15), M3 (9×9 shared features) |
+| **Key finding** | On unseen M3 inputs IDS-MTran scores 0.574 macro-F1 vs 0.683 for XGBoost and 0.677 for random forest, at ~15× the CNN's compute |
+
+<p align="center"><img src="paper/figures/F1_pipeline.png" width="760" alt="End-to-end pipeline"></p>
+
+## 🚀 Live demo app
+
+An interactive Streamlit app serves the seven trained checkpoints (SHA-256 checked) through the exact training
+preprocessing:
+
+- **Analyze traffic**: validation samples, CSV upload or pasted rows; attack-family breakdown and confusion table
+- **Inspect one flow**: verdict, per-model probabilities, occlusion explanation, the 12 shared M3 features
+- **Attack families**, **Results** (sealed-test metrics, training curves, parity report) and **Architecture**
+
+Run locally:
+
+```
+pip install -r web_console/requirements.txt
+streamlit run web_console/streamlit_app.py
+```
+
+Deployed on Streamlit Community Cloud from this repository (main file `web_console/streamlit_app.py`, Python 3.10).
+
+## 🧠 Model architecture (as implemented)
+
+`src/ids_mtran_binary_gj.py` → `IDSMTranBinary`
+
+```
+input grid ─► multi-scale CNN ─► PwP + top-down fusion ─► tokens + sinusoidal PE ─► 3 × Transformer ─► CFE ─► head
+              P1 1×1                avg-pool → upsample      Linear 32 → 64          2 layers, 4 heads    concat 3×64   Task 1 / Task 2
+              P2 3×3 dil 2          + residual, P1 → P2/P3                            FF 256, dropout 0.2  Linear + LN
+              P3 3×3 dil 2 ‖ dil 3 → 1×1
+```
+
+## 👥 Team
+
+D. Chaithanya Sidhartha · S. Lasya Priya · Ch. Varsha Reddy · M. Kiran — Keshav Memorial College of Engineering
+
+---
+
+## Paper release
 
 Code, data split and every result of the paper *"How Reliable Are Multi-Scale Transformer Intrusion Detectors? A
 Group-Disjoint, Multi-Seed Re-Evaluation of IDS-MTran on NSL-KDD and UNSW-NB15"* (Dasari Chaithanya Sidhartha,
