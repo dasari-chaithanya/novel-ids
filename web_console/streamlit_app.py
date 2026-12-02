@@ -247,8 +247,11 @@ with tab_res:
     ep = eng.models[pick].epochs
     if ep:
         df = pd.DataFrame(ep)
-        cols = [c for c in df.columns if c not in ("epoch",) and df[c].dtype != object]
-        st.line_chart(df.set_index("epoch")[cols] if "epoch" in df else df[cols], height=280)
+        if "type" in df:
+            df = df[df["type"] == "epoch"]
+        cols = [c for c in ("train_loss", "val_loss", "macro_f1", "accuracy") if c in df]
+        if "epoch" in df and cols:
+            st.line_chart(df.set_index("epoch")[cols].astype(float), height=280)
     pr = REPORTS / "parity_report.json"
     if pr.exists():
         with st.expander("Parity check (console vs training)"):
