@@ -1,6 +1,10 @@
 [theme]
-base = "light"
-primaryColor = "#2e5e9e"
+# Opens in dark mode; viewers can switch to Light or "Use system setting" under ⋮ → Settings → Theme.
+base = "dark"
+primaryColor = "#4c8bf5"
+backgroundColor = "#0e1424"
+secondaryBackgroundColor = "#172036"
+textColor = "#e6ebf5"
 
 [server]
 maxUploadSize = 50

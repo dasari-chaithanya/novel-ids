@@ -36,10 +36,10 @@ FAMILY_INFO = {
 st.set_page_config(page_title="NOVEL-IDS · IDS-MTran", page_icon="🛡️", layout="wide")
 st.markdown("""<style>
 .block-container {padding-top: 1.6rem;}
-div[data-testid="stMetric"] {background: #f5f8fc; border: 1px solid #d6e0ec; border-radius: 10px; padding: 10px 14px;}
+div[data-testid="stMetric"] {background: rgba(76, 139, 245, 0.08); border: 1px solid rgba(76, 139, 245, 0.28); border-radius: 10px; padding: 10px 14px;}
 .verdict {border-radius: 12px; padding: 16px 20px; font-size: 1.35rem; font-weight: 700;}
-.v-attack {background: #fdecea; color: #a12a1b; border: 1px solid #f3b8ae;}
-.v-normal {background: #e8f6ef; color: #17663f; border: 1px solid #a9dcc0;}
+.v-attack {background: rgba(220, 70, 50, 0.14); color: #e0533f; border: 1px solid rgba(220, 70, 50, 0.45);}
+.v-normal {background: rgba(40, 170, 100, 0.14); color: #2fae6b; border: 1px solid rgba(40, 170, 100, 0.45);}
 </style>""", unsafe_allow_html=True)
 
 
