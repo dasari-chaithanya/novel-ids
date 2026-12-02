@@ -1,7 +1,9 @@
-# Streamlit Community Cloud (CPU). PyTorch CPU wheels keep the image small.
+# Streamlit Community Cloud (CPU). CPU-only PyTorch wheels keep the image small.
+# Versions are left open so the app installs on whatever Python the host runs (3.10-3.14);
+# the model file is plain torch.nn and loads on any torch >= 2.3.
 --extra-index-url https://download.pytorch.org/whl/cpu
-torch==2.3.0
-numpy==1.26.4
+torch>=2.3
+numpy
 pandas
 streamlit>=1.38
 matplotlib
