@@ -24,7 +24,8 @@
 | **Datasets** | NSL-KDD, UNSW-NB15 |
 | **Tasks** | Task 1: Normal vs Attack · Task 2: attack family |
 | **Split** | Gate 2D group-disjoint partitions M1 (12×12), M2 (15×15), M3 (9×9 shared features) |
-| **Key finding** | On unseen M3 inputs IDS-MTran scores 0.574 macro-F1 vs 0.683 for XGBoost and 0.677 for random forest, at ~15× the CNN's compute |
+| **Key finding** | On unseen M3 inputs IDS-MTran scores 0.574 macro-F1 vs 0.683 for XGBoost and 0.677 for random forest (Task 2, attack family). Each of these scores comes from a single training run (seed 42), so run-to-run variation is not measured. On M1, IDS-MTran needs ~15× the CNN's compute |
+| **Live app** | [novel-ids.streamlit.app](https://novel-ids.streamlit.app/) (if it is asleep, press the wake-up button and wait about a minute) |
 
 <p align="center"><img src="paper/figures/F1_pipeline.png" width="760" alt="End-to-end pipeline"></p>
 
@@ -44,7 +45,7 @@ pip install -r web_console/requirements.txt
 streamlit run web_console/streamlit_app.py
 ```
 
-Deployed on Streamlit Community Cloud from this repository (main file `web_console/streamlit_app.py`, Python 3.10).
+Deployed at [novel-ids.streamlit.app](https://novel-ids.streamlit.app/) on Streamlit Community Cloud from this repository (main file `web_console/streamlit_app.py`, Python 3.10).
 
 ## 🧠 Model architecture (as implemented)
 
@@ -60,6 +61,15 @@ input grid ─► multi-scale CNN ─► PwP + top-down fusion ─► tokens + s
 ## 👥 Team
 
 D. Chaithanya Sidhartha · S. Lasya Priya · Ch. Varsha Reddy · M. Kiran — Keshav Memorial College of Engineering
+
+Contributions, as stated in the paper:
+
+| Member | Role |
+|---|---|
+| **Dasari Chaithanya Sidhartha** (corresponding author) | Study design and methodology, model architecture, software, experiments, formal analysis, paper drafting and editing, project administration |
+| Chitla Sri Sai Varsha Reddy | Pipeline and result validation, model evaluation analysis, drafting of results and discussion |
+| Mulukuntla Kiran | Feature mapping and preprocessing, literature review, baseline benchmarking, performance charts |
+| Sabavath Lasya Priya | Label audit and duplicate census, statistical verification across seeds, scorecard and tables |
 
 ---
 
