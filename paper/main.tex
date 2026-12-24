@@ -35,7 +35,7 @@ paired group-level bootstrap of the test set; and baselines trained with the sam
 is methodological: deduplicating raw records does not deduplicate model inputs. After harmonising the two datasets to
 their 12 shared features, 52.8\% of pooled test rows share an encoded input with training, predominantly with a
 consistent label. On the observed subset of 47.2\% of pooled test rows whose encoded inputs were not observed during
-training, attack-family macro-F1 falls from 0.71--0.74 to 0.57--0.68; this subset has a different class distribution
+training, attack-family macro-F1 falls from 0.71--0.74 to 0.57--0.68 (one training run per model); this subset has a different class distribution
 from the full test set. Our
 second finding concerns the architecture. On NSL-KDD attack detection IDS-MTran (macro-F1 0.998) is matched by a
 56k-parameter CNN, a small MLP and XGBoost, at about 15 times the CNN's computation per flow; tree ensembles score
@@ -45,7 +45,7 @@ ablations changes KDDTest+ performance significantly. Every model detects fewer 
 absent from training, and models trained on one dataset fall to near chance or below on the other. On UNSW-NB15
 attack families, all models stay at 0.65--0.74 macro-F1, against 99\% reported for IDS-MTran: identical inputs with
 different family labels bound accuracy at 0.991 on the M2 validation partition, where even a majority-vote oracle
-reaches only 0.745 macro-F1. The split, hashes, code and all per-seed results will be released publicly with the paper.
+reaches only 0.745 macro-F1. The split, hashes, code and all per-seed results are publicly available.
 \end{abstract}
 
 \noindent\textbf{Keywords:} intrusion detection; evaluation methodology; data leakage; Transformer; NSL-KDD; UNSW-NB15;
@@ -87,7 +87,7 @@ Our contributions are:
 harmonisation, half of the pooled test rows share an encoded input with training, and models score substantially lower
 on the observed test subset whose encoded inputs were absent from training. With it, a group-disjoint protocol
 (``Gate 2D'') with full row accounting, a sealed, hash-pinned test set evaluated once per configuration, and an audit of
-residual overlap, to be released for reuse.
+residual overlap, released for reuse.
 \item A formal account of how identical inputs with different attack-family labels bound UNSW-NB15 multiclass
 performance (an exact accuracy ceiling and a majority-vote oracle reference for macro-F1), and evidence that class
 re-weighting cannot move this bound.
@@ -130,7 +130,11 @@ provide modern traffic and attack families \citep{moustafa2015unsw}. A recent su
 catalogues recurring data limitations \citep{goldschmidt2025datasets}, and labelling and flow-construction errors have
 been documented in detail for CICIDS2017 \citep{engelen2021troubleshooting}. For UNSW-NB15, class imbalance and class
 overlap have been identified as the main obstacles to classification \citep{zoghi2021unswvis}; we show that part of
-this overlap consists of byte-identical inputs with different labels, and measure its effect.
+this overlap consists of byte-identical inputs with different labels, and measure its effect. In concurrent work,
+\citet{li2026priorshift} find that 13--44\% of test flows copy training flows when three flow datasets are not
+de-duplicated, and remove feature vectors that occur with more than one label. They study data augmentation for rare
+attacks; we keep family-conflicting inputs to measure the bound they set, and show that inputs can coincide again after
+feature harmonisation even when raw records are group-disjoint.
 
 \paragraph{Evaluation methodology.}
 \citet{arp2022dos} list pitfalls of machine learning in security, including data snooping, sampling bias and
@@ -490,7 +494,8 @@ Of those 11,219 Task 2 rows, 5,000 are NSL-KDD rows whose 12-feature input coinc
 different family, a direct product of the cross-dataset harmonisation. Overlap and label conflict are therefore distinct:
 the first lets a model score by recall of seen inputs, the second caps what any model can score.
 
-Scores differ sharply between the subsets. On inputs never seen in training, Task 2 macro-F1 falls to 0.574
+Scores differ sharply between the subsets. All subset scores come from a single training run per model (seed 42), so
+their run-to-run variance is not measured. On inputs never seen in training, Task 2 macro-F1 falls to 0.574
 (IDS-MTran), 0.683 (XGBoost) and 0.677 (random forest), against 0.71--0.74 on all rows; on seen inputs with a consistent
 label, random forest reaches 0.990, XGBoost 0.914 and IDS-MTran 0.875. Scores on seen-consistent inputs are
 substantially higher than on unseen inputs for all three models. This pattern indicates that residual input overlap
@@ -696,18 +701,17 @@ identical-input problem requires additional discriminative information, such as 
 payload features, while conflicting labels require better labelling or additional information that separates the
 affected cases. Attack types unseen in training call for anomaly or open-set detection alongside the classifier, rather
 than simply a larger classifier. The protocol,
-code and all per-seed results will be released publicly with the paper, so that new architectures can be compared
+code and all per-seed results are public, so that new architectures can be compared
 under the same conditions.
 
 % =====================================================================================================================
 \clearpage  % flush all remaining tables and figures before the back matter
 \section*{Code and data availability}
-All code and results are packaged for release: the Gate 2D split code, specification, row accounting and group
+All code and results are in a public GitHub repository
+(\url{https://github.com/dasari-chaithanya/novel-ids}): the Gate 2D split code, specification, row accounting and group
 registry; the IDS-MTran re-implementation and all training, evaluation and analysis scripts; every model checkpoint,
 epoch log and one-time sealed-test report; all result tables and saved predictions; the scripts that generate every
-table and figure of this paper; and SHA-256 checksums of every file. The package will be deposited in a public
-repository with a persistent identifier on publication, and is available from the corresponding author on request
-until then. The raw NSL-KDD and UNSW-NB15 files are not redistributed; they are available from their publishers and
+table and figure of this paper; and SHA-256 checksums of every file. The raw NSL-KDD and UNSW-NB15 files are not redistributed; they are available from their publishers and
 are identified by the SHA-256 hashes in the released specification.
 
 \section*{Author contributions}
